@@ -1,0 +1,152 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#06162E;color:#fff;font-family:Inter,sans-serif}
+.bgl{position:absolute;inset:-80px;opacity:1}
+.panel{position:absolute;inset:0;z-index:2}
+.pin{position:absolute;inset:0}
+.abs{position:absolute}
+.kick{font:700 22px/1 Inter;letter-spacing:.24em;text-transform:uppercase;color:#2BD46A}
+.h0{font:800 118px/0.98 Montserrat;letter-spacing:-.025em}
+.h1{font:800 78px/1.04 Montserrat;letter-spacing:-.02em}
+.h2{font:800 54px/1.08 Montserrat;letter-spacing:-.015em}
+.h3{font:700 36px/1.15 Montserrat}
+.bd{font:400 30px/1.42 Inter;color:#C7D5EA}
+.sm{font:400 25px/1.35 Inter;color:#A9BCD6}
+.src{position:absolute;left:120px;bottom:180px;font:400 20px/1 Inter;color:#7F95B5;letter-spacing:.02em}
+.g{color:#2BD46A}.a{color:#FFB547}.r{color:#FF5C61}.c{color:#5CC8F0}.mut{color:#8DA2C0}
+.card{position:absolute;background:rgba(255,255,255,.055);border:1.5px solid rgba(255,255,255,.13);border-radius:22px}
+.cardg{border-color:rgba(43,212,106,.55);background:rgba(43,212,106,.08)}
+.carda{border-color:rgba(255,181,71,.6);background:rgba(255,181,71,.08)}
+.cardr{border-color:rgba(255,92,97,.55);background:rgba(255,92,97,.08)}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18);font:700 24px/1 Inter;white-space:nowrap}
+.chipg{background:#2BD46A;color:#04210F;border-color:#2BD46A}
+.chipa{background:rgba(255,181,71,.14);border-color:#FFB547;color:#FFD08A}
+.chipr{background:rgba(255,92,97,.14);border-color:#FF5C61;color:#FFB3B5}
+.ib{display:flex;align-items:center;justify-content:center;border-radius:22px;background:rgba(43,212,106,.12);border:1.5px solid rgba(43,212,106,.5);color:#2BD46A}
+.row{display:flex;align-items:center}
+.col{display:flex;flex-direction:column}
+.ctr{display:flex;align-items:center;justify-content:center;text-align:center}
+.stroke{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.hdr{position:absolute;left:96px;top:56px;right:96px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.hing{display:flex;gap:10px}
+.hing span{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat;color:#5B7395;border:1.5px solid #233C60}
+.hing span.on{background:#2BD46A;color:#04210F;border-color:#2BD46A}
+.hing span.done{color:#2BD46A;border-color:rgba(43,212,106,.45)}
+.sect{font:700 20px Inter;letter-spacing:.2em;text-transform:uppercase;color:#9DB1CE;margin-left:22px}
+.ptag{display:flex;align-items:center;gap:14px;font:600 21px Inter;color:#C7D5EA}
+.ptag b{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#12305A;border:1.5px solid #2BD46A;align-items:center;justify-content:center;font:800 18px Montserrat;color:#2BD46A}
+.prop{position:absolute;left:50%;top:120px;margin-left:-330px;width:660px;height:46px;border-radius:999px;border:1.5px dashed #FFB547;color:#FFD08A;font:700 20px/46px Inter;letter-spacing:.2em;text-align:center;background:rgba(255,181,71,.08)}
+.vbox{position:absolute;overflow:hidden;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.55);border:1.5px solid rgba(255,255,255,.16);background:#000}
+.vbox video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.vlab{position:absolute;font:600 20px/1 Inter;color:#8DA2C0;letter-spacing:.04em}
+.node{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:22px;background:#0D2648;border:2px solid #284A78;color:#fff;font:700 24px/1.2 Inter;padding:14px}
+.node.on{border-color:#2BD46A;background:#0F3A3A;box-shadow:0 0 0 6px rgba(43,212,106,.14)}
+.qopt{position:absolute;left:300px;width:1320px;height:84px;border-radius:18px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.16);display:flex;align-items:center;font:600 32px Inter;padding-left:28px}
+.qopt b{display:inline-flex;width:52px;height:52px;border-radius:14px;background:#12305A;align-items:center;justify-content:center;font:800 26px Montserrat;margin-right:26px;color:#9DB1CE}
+.qok{background:rgba(43,212,106,.18);border-color:#2BD46A}
+.qok b{background:#2BD46A;color:#04210F}
+.tbl{position:absolute;border-collapse:separate;border-spacing:0}
+</style>
+  <div id="root" data-composition-id="s1" data-width="1920" data-height="1080" data-layout-allow-overflow>
+    <svg id="s1-bg" class="bgl" width="2080" height="1240" viewBox="-80 -80 2080 1240"><defs><pattern id="s1-grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="rgba(120,160,220,.07)" stroke-width="1"/></pattern><radialGradient id="s1-vig" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#0B2A52" stop-opacity=".9"/><stop offset="1" stop-color="#030B18" stop-opacity="1"/></radialGradient></defs><rect x="-80" y="-80" width="2080" height="1240" fill="url(#s1-vig)"/><rect x="-80" y="-80" width="2080" height="1240" fill="url(#s1-grid)"/><path d="M-40 160 C 400 70, 800 270, 1200 130 S 1900 220, 2100 140" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 310 C 400 220, 800 420, 1200 280 S 1900 370, 2100 290" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 460 C 400 370, 800 570, 1200 430 S 1900 520, 2100 440" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 610 C 400 520, 800 720, 1200 580 S 1900 670, 2100 590" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 760 C 400 670, 800 870, 1200 730 S 1900 820, 2100 740" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 910 C 400 820, 800 1020, 1200 880 S 1900 970, 2100 890" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 1060 C 400 970, 800 1170, 1200 1030 S 1900 1120, 2100 1040" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><polygon points="120,640 420,560 520,760 240,880" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="560,520 820,470 900,700 610,760" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="980,600 1260,560 1300,820 1010,850" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="1340,480 1640,440 1720,690 1400,740" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="200,260 460,210 520,420 230,470" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="1460,180 1760,150 1800,360 1500,390" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="700,180 960,140 1010,360 760,400" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/></svg>
+    <div class="hdr" id="s1-hdr"><div class="row"><div class="hing"><span class="">H</span><span class="">I</span><span class="">N</span><span class="">G</span></div><div class="sect">Introduction</div></div><div class="ptag"><b>P1</b>Presenter 1 · Introduction & Horizon Scanning</div></div><div id="s1-hook" class="clip panel" data-start="0.000" data-duration="16.074" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-hook-p"><div class="abs" style="left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,rgba(3,11,24,.88),rgba(3,11,24,.35) 70%,rgba(3,11,24,.2))"></div><div class="abs" style="left:140px;top:190px"><div class="kick" id="s1-hk">One Land Health Assessment · end to end</div><div class="row" style="margin-top:26px;align-items:baseline"><div id="s1-hn" style="font:900 220px/1 Montserrat;letter-spacing:-.04em">0.0</div><div id="s1-hu" style="font:800 80px Montserrat;margin-left:26px">HOURS</div></div><div class="bd" id="s1-hs" style="margin-top:6px">desk → field → final report · <span class="a">manual method</span></div><div class="row" id="s1-hb" style="margin-top:44px;gap:18px"><span class="chip chipg" style="font-size:34px;padding:16px 30px">−83%</span><span class="chip" style="font-size:26px">now with LMU-MoWA</span></div><div class="h2" id="s1-hq1" style="margin-top:44px">What changed?</div><div class="h2 g" id="s1-hq2">What should change next?</div></div><div class="src" id="s1-hsrc">Source: LMU-PSD, LMU-MoWA project briefing (TNB, 2025) · as reported</div></div></div><div id="s1-title" class="clip panel" data-start="15.874" data-duration="9.282" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-title-p"><svg class="abs" style="left:0;top:0" width="1920" height="1080"><polygon class="stroke" id="s1-tp0" pathLength="1" points="260,690 520,640 590,830 300,880" stroke="#2BD46A" stroke-width="3" fill="rgba(43,212,106,.07)"/><polygon class="stroke" id="s1-tp1" pathLength="1" points="620,610 900,580 960,790 660,840" stroke="#2BD46A" stroke-width="3" fill="rgba(43,212,106,.07)"/><polygon class="stroke" id="s1-tp2" pathLength="1" points="1000,640 1270,610 1300,830 1030,860" stroke="#2BD46A" stroke-width="3" fill="rgba(43,212,106,.07)"/><polygon class="stroke" id="s1-tp3" pathLength="1" points="1330,600 1640,560 1690,790 1370,830" stroke="#2BD46A" stroke-width="3" fill="rgba(43,212,106,.07)"/></svg><div class="abs ctr col" style="left:0;top:250px;width:1920px"><div class="kick" id="s1-tk">BTM532 · Management of Digital Transformation</div><div class="h0" id="s1-t1" style="margin-top:34px">DIGITAL TRANSFORMATION</div><div class="h0 g" id="s1-t2">IN LAND DATA COLLECTION</div><div class="h3" id="s1-t3" style="margin-top:34px;color:#C7D5EA;font-weight:600">A Case Study of TNB Land Management / LWM-PSD</div></div></div></div><div id="s1-course" class="clip panel" data-start="24.756" data-duration="17.686" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-course-p"><div class="abs" style="left:140px;top:250px;width:1640px"><div class="kick" id="s1-ck">Assignment 2 · Video Presentation</div><div class="h1" id="s1-c1" style="margin-top:24px">BTM532</div><div class="h2" id="s1-c2" style="color:#C7D5EA">Management of Digital Transformation</div><div class="row" style="gap:22px;margin-top:60px"><div class="card" id="s1-c3" style="position:relative;padding:30px 36px;width:780px"><div class="kick">Topic</div><div class="h3" style="margin-top:14px">Digital Transformation in Land Data Collection</div></div><div class="card cardg" id="s1-c4" style="position:relative;padding:30px 36px;width:780px"><div class="kick">Case study</div><div class="h3" style="margin-top:14px">TNB Land Management · LMU-PSD</div></div></div></div></div></div><div id="s1-infra" class="clip panel" data-start="42.442" data-duration="16.452" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-infra-p"><div class="abs" style="left:140px;top:200px"><div class="kick" id="s1-ik">What TNB land carries</div><div class="h1" id="s1-it" style="margin-top:20px;width:1500px">Land &amp; buildings across Malaysia</div></div><svg class="abs" style="left:0;top:0" width="1920" height="1080"><path id="s1-il" class="stroke" pathLength="1" d="M330 640 H1590" stroke="#2BD46A" stroke-width="4" stroke-dasharray="1"/><path id="s1-ig" class="stroke" pathLength="1" d="M180 820 L1740 820" stroke="rgba(92,200,240,.5)" stroke-width="2"/></svg><div class="abs ctr col" id="s1-i0" style="left:230px;top:520px;width:320px"><div class="ib" style="width:200px;height:200px;background:#0D2648"><svg class="ic " width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21V10l6 4V10l6 4V6h4v15z"/><path d="M2 21h20"/></svg></div><div class="h3" style="margin-top:28px">Power stations</div></div><div class="abs ctr col" id="s1-i1" style="left:790px;top:520px;width:320px"><div class="ib" style="width:200px;height:200px;background:#0D2648"><svg class="ic " width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div class="h3" style="margin-top:28px">Substations</div></div><div class="abs ctr col" id="s1-i2" style="left:1350px;top:520px;width:320px"><div class="ib" style="width:200px;height:200px;background:#0D2648"><svg class="ic " width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l-5 20M12 2l5 20M8.5 15h7M9.6 10h4.8M4 6h16M7 22h10"/></svg></div><div class="h3" style="margin-top:28px">Transmission lines</div></div></div></div><div id="s1-lha" class="clip panel" data-start="58.894" data-duration="18.483" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-lha-p"><div class="abs" style="left:120px;top:210px;width:820px"><div class="kick" id="s1-lk">Land Health Assessment (LHA)</div><div class="h2" id="s1-lt" style="margin-top:20px">An on-ground inspection to confirm illegal use of TNB land</div><div class="row" style="gap:14px;margin-top:40px"><span class="chip chipr" id="s1-l1">Occupying</span><span class="chip chipr" id="s1-l2">Using</span><span class="chip chipr" id="s1-l3">Developing</span></div><div class="bd" id="s1-l4" style="margin-top:34px">…land that belongs to TNB, or is <span class="g">reserved for its infrastructure</span>.</div></div><svg class="abs" style="left:1000px;top:200px" width="820" height="640" viewBox="0 0 820 640"><polygon id="s1-lp" class="stroke" pathLength="1" points="120,90 640,60 720,520 160,580" stroke="#2BD46A" stroke-width="5" fill="rgba(43,212,106,.10)"/><text x="170" y="140" fill="#2BD46A" font-family="Inter" font-weight="700" font-size="26">TNB LAND PARCEL</text><g id="s1-le"><polygon points="470,330 700,300 760,470 520,520" fill="rgba(255,92,97,.25)" stroke="#FF5C61" stroke-width="4" stroke-dasharray="14 10"/><text x="520" y="560" fill="#FF8A8E" font-family="Inter" font-weight="700" font-size="24">SUSPECTED ENCROACHMENT</text></g><g id="s1-lm"><circle cx="300" cy="330" r="80" fill="rgba(255,255,255,.06)" stroke="#fff" stroke-width="6"/><path d="M357 387 L430 460" stroke="#fff" stroke-width="14" stroke-linecap="round"/></g></svg></div></div><div id="s1-data" class="clip panel" data-start="77.377" data-duration="12.115" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-data-p"><div class="abs ctr col" style="left:0;top:220px;width:1920px"><div class="row" style="gap:40px"><div class="h1" id="s1-d1">Good land data</div><div class="h1 g" id="s1-d2">→</div><div class="h1" id="s1-d3">Good decisions</div></div><div class="row" style="gap:20px;margin-top:90px"><span class="chip chipr" id="s1-d4"><svg class="ic " width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Late</span><span class="chip chipr" id="s1-d5"><svg class="ic " width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Incomplete</span><span class="chip chipr" id="s1-d6"><svg class="ic " width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></svg>Inaccurate</span></div><div class="h3" id="s1-d7" style="margin-top:56px;color:#FFB3B5">→ encroachment goes unnoticed · enforcement gets harder</div></div></div></div><div id="s1-shift" class="clip panel" data-start="89.492" data-duration="14.589" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-shift-p"><div class="abs ctr" style="left:0;top:210px;width:1920px;gap:70px"><div class="ctr col" id="s1-p1"><div class="ib" style="width:220px;height:220px;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547"><svg class="ic " width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7z"/><path d="M4 6h3M4 18h3M10 8h4M10 12h4M10 16h2"/></svg></div><div class="h3" style="margin-top:22px">Paper</div></div><div class="h0 g" id="s1-p2">→</div><div class="ctr col" id="s1-p3"><div class="ib" style="width:220px;height:220px"><svg class="ic " width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="h3" style="margin-top:22px">Digital, GIS-based</div></div></div><div class="abs ctr" style="left:0;top:650px;width:1920px;gap:30px"><div class="card cardg" id="s1-p4" style="position:relative;padding:26px 40px"><div class="h2">MoWA</div><div class="sm">Mobile and Web Application</div></div><div class="card" id="s1-p5" style="position:relative;padding:26px 40px"><div class="h2">SmartView</div><div class="sm">GIS view / Lite Editor</div></div></div></div></div><div id="s1-hinge" class="clip panel" data-start="104.081" data-duration="10.847" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s1-hinge-p"><div class="abs ctr col" style="left:0;top:180px;width:1920px"><div class="kick" id="s1-gk">Framework</div><div class="h1" id="s1-gt" style="margin-top:16px">The HINGE approach</div></div><div class="card" id="s1-g0" style="left:150px;top:420px;width:380px;height:360px;padding:34px"><div style="font:900 130px/1 Montserrat;color:#2BD46A">H</div><div class="h3" style="margin-top:20px">Horizon Scanning</div><div class="sm" style="margin-top:16px">Presenter 1</div></div><div class="card" id="s1-g1" style="left:560px;top:420px;width:380px;height:360px;padding:34px"><div style="font:900 130px/1 Montserrat;color:#2BD46A">I</div><div class="h3" style="margin-top:20px">Internal Audit</div><div class="sm" style="margin-top:16px">Presenter 2</div></div><div class="card" id="s1-g2" style="left:970px;top:420px;width:380px;height:360px;padding:34px"><div style="font:900 130px/1 Montserrat;color:#2BD46A">N</div><div class="h3" style="margin-top:20px">New Model Generation</div><div class="sm" style="margin-top:16px">Presenter 3</div></div><div class="card" id="s1-g3" style="left:1380px;top:420px;width:380px;height:360px;padding:34px"><div style="font:900 130px/1 Montserrat;color:#2BD46A">G</div><div class="h3" style="margin-top:20px">Gap Analysis</div><div class="sm" style="margin-top:16px">Presenter 4</div></div></div></div>
+    <div id="s1-v1-w" class="vbox" style="left:-240px;top:-150px;width:2400px;height:1380px;border-radius:0;border:0;z-index:1"><video id="s1-v1" class="clip" src="assets/footage/hook_earth.mp4" muted playsinline data-start="0.000" data-duration="5.000" data-media-start="0" data-track-index="1"></video></div><div id="s1-v2-w" class="vbox" style="left:-240px;top:-150px;width:2400px;height:1380px;border-radius:0;border:0;z-index:1"><video id="s1-v2" class="clip" src="assets/footage/hook_sat.mp4" muted playsinline data-start="5.000" data-duration="13.574" data-media-start="0" data-track-index="1"></video></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const $ = (s) => document.querySelector(s);
+    const F = (s,t,d,y,x) => tl.fromTo(s,{opacity:0,y:y,x:x},{opacity:1,y:0,x:0,duration:d,ease:"power3.out"},t);
+    const P = (s,t,sc) => tl.fromTo(s,{opacity:0,scale:sc},{opacity:1,scale:1,duration:0.55,ease:"back.out(2.2)"},t);
+    const D = (s,t,d) => tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d,ease:"power2.inOut"},t);
+    const X = (s,t,d) => tl.to(s,{opacity:0,duration:d,ease:"power2.in"},t);
+    const C = (s,a,b,t,d,dec,pre,suf) => { const o={v:a}; tl.fromTo(o,{v:a},{v:b,duration:d,ease:"power2.out",onUpdate:()=>{const el=$(s); if(el) el.textContent=pre+o.v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;}},t); };
+    const CD = (s,t,n) => { const o={v:n}; tl.fromTo(o,{v:n},{v:0.001,duration:n,ease:"none",onUpdate:()=>{const el=$(s); if(el) el.textContent=String(Math.ceil(o.v));}},t); };
+    tl.fromTo("#s1-bg",{x:0,y:0},{x:-70,y:-30,duration:114.928,ease:"none"},0);
+    tl.fromTo("#s1-v1-w",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},0.000);
+tl.to("#s1-v1-w",{opacity:0,duration:0.4,ease:"power1.in"},4.580);
+tl.fromTo("#s1-v1",{scale:1.0},{scale:1.06,duration:5.000,ease:"none"},0.000);
+tl.fromTo("#s1-v2-w",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},5.000);
+tl.to("#s1-v2-w",{opacity:0,duration:0.4,ease:"power1.in"},18.154);
+tl.fromTo("#s1-v2",{scale:1.0},{scale:1.06,duration:13.574,ease:"none"},5.000);
+tl.fromTo("#s1-hook-p",{opacity:0},{opacity:1,duration:0.3,ease:"power1.out"},0.000);
+tl.to("#s1-hook-p",{opacity:0,duration:0.45,ease:"power1.in"},15.614);
+F("#s1-hk",0.500,0.6,26,0);
+F("#s1-hn",0.550,0.5,0,0);
+C("#s1-hn",0,4.9,0.550,1.2,1,"","");
+F("#s1-hu",1.560,0.4,0,-20);
+F("#s1-hs",6.560,0.5,26,0);
+F("#s1-hsrc",1.000,0.6,26,0);
+C("#s1-hn",4.9,0.84,11.636,1.1,2,"","");
+tl.to("#s1-hn",Object.assign({"color": "#2BD46A"},{duration:0.6,ease:"power2.out"}),11.636);
+tl.set("#s1-hs",{"innerHTML": "same assessment \u00b7 <span class=\"g\">today, with LMU-MoWA</span>"},11.736);
+P("#s1-hb",12.636,0.7);
+X("#s1-hsrc",13.043,0.3);
+F("#s1-hq1",13.343,0.6,26,0);
+F("#s1-hq2",14.583,0.6,26,0);
+tl.fromTo("#s1-title-p",{opacity:0},{opacity:1,duration:0.6,ease:"power1.out"},15.874);
+tl.to("#s1-title-p",{opacity:0,duration:0.45,ease:"power1.in"},24.696);
+F("#s1-tk",16.174,0.6,26,0);
+tl.fromTo("#s1-t1",{"opacity": 0, "y": 40, "scale": 1.08},Object.assign({"opacity": 1, "y": 0, "scale": 1},{duration:1.1,ease:"expo.out"}),16.374);
+tl.fromTo("#s1-t2",{"opacity": 0, "y": 40, "scale": 1.08},Object.assign({"opacity": 1, "y": 0, "scale": 1},{duration:1.1,ease:"expo.out"}),16.724);
+F("#s1-t3",17.474,0.6,26,0);
+D("#s1-tp0",17.674,1.2);
+D("#s1-tp1",18.074,1.2);
+D("#s1-tp2",18.474,1.2);
+D("#s1-tp3",18.874,1.2);
+tl.fromTo("#s1-course-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},24.756);
+tl.to("#s1-course-p",{opacity:0,duration:0.45,ease:"power1.in"},41.982);
+F("#s1-ck",24.956,0.6,26,0);
+F("#s1-c1",27.156,0.6,26,0);
+F("#s1-c2",30.016,0.6,26,0);
+F("#s1-c3",32.936,0.6,26,0);
+F("#s1-c4",36.976,0.6,26,0);
+tl.fromTo("#s1-infra-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},42.442);
+tl.to("#s1-infra-p",{opacity:0,duration:0.45,ease:"power1.in"},58.434);
+F("#s1-ik",42.642,0.6,26,0);
+F("#s1-it",43.942,0.6,26,0);
+D("#s1-ig",46.702,1.2);
+P("#s1-i0",50.442,0.7);
+P("#s1-i1",51.982,0.7);
+P("#s1-i2",53.122,0.7);
+D("#s1-il",54.722,1.4);
+tl.fromTo("#s1-lha-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},58.894);
+tl.to("#s1-lha-p",{opacity:0,duration:0.45,ease:"power1.in"},76.917);
+F("#s1-lk",61.994,0.6,26,0);
+F("#s1-lt",65.614,0.6,26,0);
+D("#s1-lp",59.134,1.4);
+tl.fromTo("#s1-lm",{"opacity": 0, "x": -120},Object.assign({"opacity": 1, "x": 0},{duration:1.0,ease:"power2.out"}),65.614);
+tl.to("#s1-lm",Object.assign({"x": 230, "y": 40},{duration:1.2,ease:"power2.inOut"}),68.094);
+tl.fromTo("#s1-le",{"opacity": 0, "scale": 0.8, "transformOrigin": "600px 420px"},Object.assign({"opacity": 1, "scale": 1},{duration:0.6,ease:"back.out(2)"}),68.554);
+P("#s1-l1",68.554,0.7);
+P("#s1-l2",69.794,0.7);
+P("#s1-l3",70.734,0.7);
+F("#s1-l4",71.974,0.6,26,0);
+tl.fromTo("#s1-data-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},77.377);
+tl.to("#s1-data-p",{opacity:0,duration:0.45,ease:"power1.in"},89.032);
+F("#s1-d1",77.477,0.6,26,0);
+F("#s1-d2",78.817,0.4,0,-30);
+F("#s1-d3",79.537,0.6,26,0);
+P("#s1-d4",81.957,0.7);
+P("#s1-d5",82.637,0.7);
+P("#s1-d6",83.697,0.7);
+F("#s1-d7",84.797,0.6,26,0);
+tl.fromTo("#s1-shift-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},89.492);
+tl.to("#s1-shift-p",{opacity:0,duration:0.45,ease:"power1.in"},103.621);
+P("#s1-p1",94.052,0.7);
+F("#s1-p2",94.412,0.5,0,-40);
+P("#s1-p3",95.172,0.7);
+F("#s1-p4",99.692,0.6,26,0);
+F("#s1-p5",102.172,0.6,26,0);
+tl.fromTo("#s1-hinge-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},104.081);
+tl.to("#s1-hinge-p",{opacity:0,duration:0.45,ease:"power1.in"},114.468);
+F("#s1-gk",104.181,0.6,26,0);
+F("#s1-gt",104.701,0.6,26,0);
+F("#s1-g0",106.201,0.6,60,0);
+F("#s1-g1",107.281,0.6,60,0);
+F("#s1-g2",108.241,0.6,60,0);
+F("#s1-g3",109.621,0.6,60,0);
+tl.to("#s1-g0",Object.assign({"borderColor": "#2BD46A", "backgroundColor": "rgba(43,212,106,.12)"},{duration:0.4,ease:"power2.out"}),113.561);
+tl.fromTo("#s1-hdr",{opacity:0,y:-16},{opacity:1,y:0,duration:0.6,ease:"power2.out"},0.2);
+    window.__timelines["s1"] = tl;
+  </script>
+</template>

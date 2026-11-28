@@ -1,0 +1,8 @@
+node_modules/
+.hyperframes/
+.cache/
+renders/
+tools/out/wav/
+# TNB footage & music are not redistributed in the repo: run tools/fetch_footage.sh
+assets/footage/
+assets/music/

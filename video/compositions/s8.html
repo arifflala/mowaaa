@@ -1,0 +1,99 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#06162E;color:#fff;font-family:Inter,sans-serif}
+.bgl{position:absolute;inset:-80px;opacity:1}
+.panel{position:absolute;inset:0;z-index:2}
+.pin{position:absolute;inset:0}
+.abs{position:absolute}
+.kick{font:700 22px/1 Inter;letter-spacing:.24em;text-transform:uppercase;color:#2BD46A}
+.h0{font:800 118px/0.98 Montserrat;letter-spacing:-.025em}
+.h1{font:800 78px/1.04 Montserrat;letter-spacing:-.02em}
+.h2{font:800 54px/1.08 Montserrat;letter-spacing:-.015em}
+.h3{font:700 36px/1.15 Montserrat}
+.bd{font:400 30px/1.42 Inter;color:#C7D5EA}
+.sm{font:400 25px/1.35 Inter;color:#A9BCD6}
+.src{position:absolute;left:120px;bottom:180px;font:400 20px/1 Inter;color:#7F95B5;letter-spacing:.02em}
+.g{color:#2BD46A}.a{color:#FFB547}.r{color:#FF5C61}.c{color:#5CC8F0}.mut{color:#8DA2C0}
+.card{position:absolute;background:rgba(255,255,255,.055);border:1.5px solid rgba(255,255,255,.13);border-radius:22px}
+.cardg{border-color:rgba(43,212,106,.55);background:rgba(43,212,106,.08)}
+.carda{border-color:rgba(255,181,71,.6);background:rgba(255,181,71,.08)}
+.cardr{border-color:rgba(255,92,97,.55);background:rgba(255,92,97,.08)}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18);font:700 24px/1 Inter;white-space:nowrap}
+.chipg{background:#2BD46A;color:#04210F;border-color:#2BD46A}
+.chipa{background:rgba(255,181,71,.14);border-color:#FFB547;color:#FFD08A}
+.chipr{background:rgba(255,92,97,.14);border-color:#FF5C61;color:#FFB3B5}
+.ib{display:flex;align-items:center;justify-content:center;border-radius:22px;background:rgba(43,212,106,.12);border:1.5px solid rgba(43,212,106,.5);color:#2BD46A}
+.row{display:flex;align-items:center}
+.col{display:flex;flex-direction:column}
+.ctr{display:flex;align-items:center;justify-content:center;text-align:center}
+.stroke{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.hdr{position:absolute;left:96px;top:56px;right:96px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.hing{display:flex;gap:10px}
+.hing span{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat;color:#5B7395;border:1.5px solid #233C60}
+.hing span.on{background:#2BD46A;color:#04210F;border-color:#2BD46A}
+.hing span.done{color:#2BD46A;border-color:rgba(43,212,106,.45)}
+.sect{font:700 20px Inter;letter-spacing:.2em;text-transform:uppercase;color:#9DB1CE;margin-left:22px}
+.ptag{display:flex;align-items:center;gap:14px;font:600 21px Inter;color:#C7D5EA}
+.ptag b{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#12305A;border:1.5px solid #2BD46A;align-items:center;justify-content:center;font:800 18px Montserrat;color:#2BD46A}
+.prop{position:absolute;left:50%;top:120px;margin-left:-330px;width:660px;height:46px;border-radius:999px;border:1.5px dashed #FFB547;color:#FFD08A;font:700 20px/46px Inter;letter-spacing:.2em;text-align:center;background:rgba(255,181,71,.08)}
+.vbox{position:absolute;overflow:hidden;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.55);border:1.5px solid rgba(255,255,255,.16);background:#000}
+.vbox video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.vlab{position:absolute;font:600 20px/1 Inter;color:#8DA2C0;letter-spacing:.04em}
+.node{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:22px;background:#0D2648;border:2px solid #284A78;color:#fff;font:700 24px/1.2 Inter;padding:14px}
+.node.on{border-color:#2BD46A;background:#0F3A3A;box-shadow:0 0 0 6px rgba(43,212,106,.14)}
+.qopt{position:absolute;left:300px;width:1320px;height:84px;border-radius:18px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.16);display:flex;align-items:center;font:600 32px Inter;padding-left:28px}
+.qopt b{display:inline-flex;width:52px;height:52px;border-radius:14px;background:#12305A;align-items:center;justify-content:center;font:800 26px Montserrat;margin-right:26px;color:#9DB1CE}
+.qok{background:rgba(43,212,106,.18);border-color:#2BD46A}
+.qok b{background:#2BD46A;color:#04210F}
+.tbl{position:absolute;border-collapse:separate;border-spacing:0}
+</style>
+  <div id="root" data-composition-id="s8" data-width="1920" data-height="1080" data-layout-allow-overflow>
+    <svg id="s8-bg" class="bgl" width="2080" height="1240" viewBox="-80 -80 2080 1240"><defs><pattern id="s8-grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="rgba(120,160,220,.07)" stroke-width="1"/></pattern><radialGradient id="s8-vig" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#0B2A52" stop-opacity=".9"/><stop offset="1" stop-color="#030B18" stop-opacity="1"/></radialGradient></defs><rect x="-80" y="-80" width="2080" height="1240" fill="url(#s8-vig)"/><rect x="-80" y="-80" width="2080" height="1240" fill="url(#s8-grid)"/><path d="M-40 300 C 400 210, 800 410, 1200 270 S 1900 360, 2100 280" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 450 C 400 360, 800 560, 1200 420 S 1900 510, 2100 430" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 600 C 400 510, 800 710, 1200 570 S 1900 660, 2100 580" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 750 C 400 660, 800 860, 1200 720 S 1900 810, 2100 730" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 900 C 400 810, 800 1010, 1200 870 S 1900 960, 2100 880" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 1050 C 400 960, 800 1160, 1200 1020 S 1900 1110, 2100 1030" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 1200 C 400 1110, 800 1310, 1200 1170 S 1900 1260, 2100 1180" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><polygon points="120,640 420,560 520,760 240,880" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="560,520 820,470 900,700 610,760" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="980,600 1260,560 1300,820 1010,850" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="1340,480 1640,440 1720,690 1400,740" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="200,260 460,210 520,420 230,470" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="1460,180 1760,150 1800,360 1500,390" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="700,180 960,140 1010,360 760,400" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/></svg>
+    <div class="hdr" id="s8-hdr"><div class="row"><div class="hing"><span class="done">H</span><span class="done">I</span><span class="done">N</span><span class="on">G</span></div><div class="sect">Benefits & Challenges</div></div><div class="ptag"><b>P4</b>Presenter 4 · Gap Analysis & Conclusion</div></div><div id="s8-bc" class="clip panel" data-start="0.200" data-duration="64.214" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s8-bc-p"><div class="abs" style="left:96px;top:170px;width:820px"><div class="h2 g" id="s8-bh">BENEFITS</div></div><div class="abs" style="left:1000px;top:170px;width:820px"><div class="h2 a" id="s8-ch">CHALLENGES</div></div><div class="abs" id="s8-div" style="left:958px;top:180px;width:3px;height:640px;background:rgba(255,255,255,.15)"></div><div class="row" id="s8-b0" style="position:absolute;left:96px;top:280px;gap:24px"><div class="ib" style="width:100px;height:100px;flex:none"><svg class="ic " width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><div class="h3">Operational efficiency</div></div><div class="row" id="s8-b1" style="position:absolute;left:96px;top:415px;gap:24px"><div class="ib" style="width:100px;height:100px;flex:none"><svg class="ic " width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><div class="h3">Better data quality</div></div><div class="row" id="s8-b2" style="position:absolute;left:96px;top:550px;gap:24px"><div class="ib" style="width:100px;height:100px;flex:none"><svg class="ic " width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div class="h3">Improved productivity</div></div><div class="row" id="s8-b3" style="position:absolute;left:96px;top:685px;gap:24px"><div class="ib" style="width:100px;height:100px;flex:none"><svg class="ic " width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></div><div class="h3">Better decision-making</div></div><div class="row" id="s8-c0" style="position:absolute;left:1000px;top:262px;gap:24px"><div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547"><svg class="ic " width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v.01M18 15v.01"/></svg></div><div><div class="h3">Implementation costs</div><div class="sm g" id="s8-mt0" style="color:#2BD46A;font-weight:700;margin-top:6px">→ phased budget tied to the pilot</div></div></div><div class="row" id="s8-c1" style="position:absolute;left:1000px;top:380px;gap:24px"><div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547"><svg class="ic " width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0120 0M5 12a10 10 0 0114 0M8.5 15.5a5 5 0 017 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/></svg></div><div><div class="h3">Internet connectivity</div><div class="sm g" id="s8-mt1" style="color:#2BD46A;font-weight:700;margin-top:6px">→ offline-first forms</div></div></div><div class="row" id="s8-c2" style="position:absolute;left:1000px;top:498px;gap:24px"><div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547"><svg class="ic " width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div><div><div class="h3">Cybersecurity</div><div class="sm g" id="s8-mt2" style="color:#2BD46A;font-weight:700;margin-top:6px">→ role-based access + encryption</div></div></div><div class="row" id="s8-c3" style="position:absolute;left:1000px;top:616px;gap:24px"><div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547"><svg class="ic " width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg></div><div><div class="h3">Employee training</div><div class="sm g" id="s8-mt3" style="color:#2BD46A;font-weight:700;margin-top:6px">→ structured training plan</div></div></div><div class="row" id="s8-c4" style="position:absolute;left:1000px;top:734px;gap:24px"><div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547"><svg class="ic " width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></div><div><div class="h3">System integration</div><div class="sm g" id="s8-mt4" style="color:#2BD46A;font-weight:700;margin-top:6px">→ integration roadmap with GIS core team</div></div></div><div class="abs ctr" id="s8-m" style="left:360px;top:400px;width:1200px;height:240px;border-radius:30px;background:#0D2648;border:3px solid #2BD46A"><div class="row" style="gap:30px"><svg class="ic " width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z"/></svg><div><div class="h2">Manageable</div><div class="bd">— if planned for from the beginning</div></div></div></div></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const $ = (s) => document.querySelector(s);
+    const F = (s,t,d,y,x) => tl.fromTo(s,{opacity:0,y:y,x:x},{opacity:1,y:0,x:0,duration:d,ease:"power3.out"},t);
+    const P = (s,t,sc) => tl.fromTo(s,{opacity:0,scale:sc},{opacity:1,scale:1,duration:0.55,ease:"back.out(2.2)"},t);
+    const D = (s,t,d) => tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d,ease:"power2.inOut"},t);
+    const X = (s,t,d) => tl.to(s,{opacity:0,duration:d,ease:"power2.in"},t);
+    const C = (s,a,b,t,d,dec,pre,suf) => { const o={v:a}; tl.fromTo(o,{v:a},{v:b,duration:d,ease:"power2.out",onUpdate:()=>{const el=$(s); if(el) el.textContent=pre+o.v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;}},t); };
+    const CD = (s,t,n) => { const o={v:n}; tl.fromTo(o,{v:n},{v:0.001,duration:n,ease:"none",onUpdate:()=>{const el=$(s); if(el) el.textContent=String(Math.ceil(o.v));}},t); };
+    tl.fromTo("#s8-bg",{x:0,y:0},{x:-70,y:-30,duration:64.414,ease:"none"},0);
+    tl.fromTo("#s8-bc-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},0.200);
+tl.to("#s8-bc-p",{opacity:0,duration:0.45,ease:"power1.in"},63.954);
+F("#s8-bh",2.320,0.6,26,0);
+F("#s8-ch",3.380,0.6,26,0);
+tl.fromTo("#s8-div",{"scaleY": 0},Object.assign({"scaleY": 1},{duration:0.6,ease:"power2.out"}),2.780);
+F("#s8-b0",5.960,0.5,0,-30);
+F("#s8-b1",8.500,0.5,0,-30);
+F("#s8-b2",10.020,0.5,0,-30);
+F("#s8-b3",11.760,0.5,0,-30);
+tl.fromTo("#s8-ch",{"scale": 1},Object.assign({"scale": 1.12, "transformOrigin": "left center"},{duration:0.3,ease:"back.out(3)"}),14.207);
+tl.to("#s8-ch",Object.assign({"scale": 1},{duration:0.4,ease:"power2.out"}),14.557);
+F("#s8-c0",18.167,0.5,0,30);
+F("#s8-c1",20.927,0.5,0,30);
+F("#s8-c2",24.747,0.5,0,30);
+F("#s8-c3",32.327,0.5,0,30);
+F("#s8-c4",33.967,0.5,0,30);
+F("#s8-mt0",42.252,0.45,0,-20);
+F("#s8-mt1",44.172,0.45,0,-20);
+F("#s8-mt2",46.672,0.45,0,-20);
+F("#s8-mt3",51.092,0.45,0,-20);
+F("#s8-mt4",53.072,0.45,0,-20);
+tl.to("#s8-b0",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-b1",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-b2",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-b3",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-c0",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-c1",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-c2",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-c3",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+tl.to("#s8-c4",Object.assign({"opacity": 0.25},{duration:0.4,ease:"power2.out"}),58.279);
+P("#s8-m",59.739,0.7);
+tl.fromTo("#s8-hdr",{opacity:0,y:-16},{opacity:1,y:0,duration:0.6,ease:"power2.out"},0.2);
+    window.__timelines["s8"] = tl;
+  </script>
+</template>

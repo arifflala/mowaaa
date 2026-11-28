@@ -1,0 +1,199 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#06162E;color:#fff;font-family:Inter,sans-serif}
+.bgl{position:absolute;inset:-80px;opacity:1}
+.panel{position:absolute;inset:0;z-index:2}
+.pin{position:absolute;inset:0}
+.abs{position:absolute}
+.kick{font:700 22px/1 Inter;letter-spacing:.24em;text-transform:uppercase;color:#2BD46A}
+.h0{font:800 118px/0.98 Montserrat;letter-spacing:-.025em}
+.h1{font:800 78px/1.04 Montserrat;letter-spacing:-.02em}
+.h2{font:800 54px/1.08 Montserrat;letter-spacing:-.015em}
+.h3{font:700 36px/1.15 Montserrat}
+.bd{font:400 30px/1.42 Inter;color:#C7D5EA}
+.sm{font:400 25px/1.35 Inter;color:#A9BCD6}
+.src{position:absolute;left:120px;bottom:180px;font:400 20px/1 Inter;color:#7F95B5;letter-spacing:.02em}
+.g{color:#2BD46A}.a{color:#FFB547}.r{color:#FF5C61}.c{color:#5CC8F0}.mut{color:#8DA2C0}
+.card{position:absolute;background:rgba(255,255,255,.055);border:1.5px solid rgba(255,255,255,.13);border-radius:22px}
+.cardg{border-color:rgba(43,212,106,.55);background:rgba(43,212,106,.08)}
+.carda{border-color:rgba(255,181,71,.6);background:rgba(255,181,71,.08)}
+.cardr{border-color:rgba(255,92,97,.55);background:rgba(255,92,97,.08)}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18);font:700 24px/1 Inter;white-space:nowrap}
+.chipg{background:#2BD46A;color:#04210F;border-color:#2BD46A}
+.chipa{background:rgba(255,181,71,.14);border-color:#FFB547;color:#FFD08A}
+.chipr{background:rgba(255,92,97,.14);border-color:#FF5C61;color:#FFB3B5}
+.ib{display:flex;align-items:center;justify-content:center;border-radius:22px;background:rgba(43,212,106,.12);border:1.5px solid rgba(43,212,106,.5);color:#2BD46A}
+.row{display:flex;align-items:center}
+.col{display:flex;flex-direction:column}
+.ctr{display:flex;align-items:center;justify-content:center;text-align:center}
+.stroke{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.hdr{position:absolute;left:96px;top:56px;right:96px;height:48px;display:flex;align-items:center;justify-content:space-between}
+.hing{display:flex;gap:10px}
+.hing span{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:800 24px Montserrat;color:#5B7395;border:1.5px solid #233C60}
+.hing span.on{background:#2BD46A;color:#04210F;border-color:#2BD46A}
+.hing span.done{color:#2BD46A;border-color:rgba(43,212,106,.45)}
+.sect{font:700 20px Inter;letter-spacing:.2em;text-transform:uppercase;color:#9DB1CE;margin-left:22px}
+.ptag{display:flex;align-items:center;gap:14px;font:600 21px Inter;color:#C7D5EA}
+.ptag b{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#12305A;border:1.5px solid #2BD46A;align-items:center;justify-content:center;font:800 18px Montserrat;color:#2BD46A}
+.prop{position:absolute;left:50%;top:120px;margin-left:-330px;width:660px;height:46px;border-radius:999px;border:1.5px dashed #FFB547;color:#FFD08A;font:700 20px/46px Inter;letter-spacing:.2em;text-align:center;background:rgba(255,181,71,.08)}
+.vbox{position:absolute;overflow:hidden;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.55);border:1.5px solid rgba(255,255,255,.16);background:#000}
+.vbox video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.vlab{position:absolute;font:600 20px/1 Inter;color:#8DA2C0;letter-spacing:.04em}
+.node{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:22px;background:#0D2648;border:2px solid #284A78;color:#fff;font:700 24px/1.2 Inter;padding:14px}
+.node.on{border-color:#2BD46A;background:#0F3A3A;box-shadow:0 0 0 6px rgba(43,212,106,.14)}
+.qopt{position:absolute;left:300px;width:1320px;height:84px;border-radius:18px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.16);display:flex;align-items:center;font:600 32px Inter;padding-left:28px}
+.qopt b{display:inline-flex;width:52px;height:52px;border-radius:14px;background:#12305A;align-items:center;justify-content:center;font:800 26px Montserrat;margin-right:26px;color:#9DB1CE}
+.qok{background:rgba(43,212,106,.18);border-color:#2BD46A}
+.qok b{background:#2BD46A;color:#04210F}
+.tbl{position:absolute;border-collapse:separate;border-spacing:0}
+</style>
+  <div id="root" data-composition-id="s3" data-width="1920" data-height="1080" data-layout-allow-overflow>
+    <svg id="s3-bg" class="bgl" width="2080" height="1240" viewBox="-80 -80 2080 1240"><defs><pattern id="s3-grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="rgba(120,160,220,.07)" stroke-width="1"/></pattern><radialGradient id="s3-vig" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#0B2A52" stop-opacity=".9"/><stop offset="1" stop-color="#030B18" stop-opacity="1"/></radialGradient></defs><rect x="-80" y="-80" width="2080" height="1240" fill="url(#s3-vig)"/><rect x="-80" y="-80" width="2080" height="1240" fill="url(#s3-grid)"/><path d="M-40 200 C 400 110, 800 310, 1200 170 S 1900 260, 2100 180" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 350 C 400 260, 800 460, 1200 320 S 1900 410, 2100 330" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 500 C 400 410, 800 610, 1200 470 S 1900 560, 2100 480" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 650 C 400 560, 800 760, 1200 620 S 1900 710, 2100 630" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 800 C 400 710, 800 910, 1200 770 S 1900 860, 2100 780" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 950 C 400 860, 800 1060, 1200 920 S 1900 1010, 2100 930" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><path d="M-40 1100 C 400 1010, 800 1210, 1200 1070 S 1900 1160, 2100 1080" stroke="rgba(255,255,255,.035)" stroke-width="2" fill="none"/><polygon points="120,640 420,560 520,760 240,880" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="560,520 820,470 900,700 610,760" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="980,600 1260,560 1300,820 1010,850" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="1340,480 1640,440 1720,690 1400,740" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="200,260 460,210 520,420 230,470" fill="rgba(43,212,106,0.035)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="1460,180 1760,150 1800,360 1500,390" fill="rgba(43,212,106,0.045)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/><polygon points="700,180 960,140 1010,360 760,400" fill="rgba(43,212,106,0.025)" stroke="rgba(92,200,240,.16)" stroke-width="1.5"/></svg>
+    <div class="hdr" id="s3-hdr"><div class="row"><div class="hing"><span class="done">H</span><span class="on">I</span><span class="">N</span><span class="">G</span></div><div class="sect">Internal Audit · Current Workflow</div></div><div class="ptag"><b>P2</b>Presenter 2 · Internal Audit</div></div><div id="s3-chap" class="clip panel" data-start="0.000" data-duration="14.155" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s3-chap-p"><div class="abs ctr" id="s3-chL" style="left:0;top:210px;width:1920px;height:380px"><div style="font:900 340px/1 Montserrat;color:#2BD46A;letter-spacing:-.04em">I</div></div><div class="abs ctr col" style="left:0;top:600px;width:1920px"><div class="h1" id="s3-chT">Internal Audit</div><div class="bd" id="s3-chS" style="margin-top:20px">What is the workflow today, who does what, and which tools are used?</div><div class="chip" id="s3-chP" style="margin-top:34px"><span class="g">P2</span>Presenter 2 · Internal Audit</div></div></div></div><div id="s3-six" class="clip panel" data-start="15.037" data-duration="13.824" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s3-six-p"><div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="kick" id="s3-sk">Land Health Assessment workflow</div><div class="h1" id="s3-stt" style="margin-top:14px">Six stages</div></div><svg class="abs" style="left:0;top:0" width="1920" height="1080"><path id="s3-sl" class="stroke" pathLength="1" d="M200 560 H1720" stroke="#2BD46A" stroke-width="4"/></svg><div class="abs ctr col" id="s3-s0" style="left:100px;top:470px;width:250px"><div class="ctr" style="width:180px;height:180px;border-radius:50%;background:#0D2648;border:3px solid #2BD46A;font:800 72px Montserrat;color:#2BD46A">1</div><div style="font:700 26px/1.2 Inter;margin-top:22px">Planning &amp; Preparation</div><div class="sm" style="margin-top:10px;font-size:18px">TNB term: Desktop Study · Plan &amp; Navigation</div></div><div class="abs ctr col" id="s3-s1" style="left:390px;top:470px;width:250px"><div class="ctr" style="width:180px;height:180px;border-radius:50%;background:#0D2648;border:3px solid #2BD46A;font:800 72px Montserrat;color:#2BD46A">2</div><div style="font:700 26px/1.2 Inter;margin-top:22px">Site Inspection</div><div class="sm" style="margin-top:10px;font-size:18px">TNB term: Site Data Collection</div></div><div class="abs ctr col" id="s3-s2" style="left:680px;top:470px;width:250px"><div class="ctr" style="width:180px;height:180px;border-radius:50%;background:#0D2648;border:3px solid #2BD46A;font:800 72px Montserrat;color:#2BD46A">3</div><div style="font:700 26px/1.2 Inter;margin-top:22px">Data Collection</div><div class="sm" style="margin-top:10px;font-size:18px">TNB term: Site Data Collection</div></div><div class="abs ctr col" id="s3-s3" style="left:970px;top:470px;width:250px"><div class="ctr" style="width:180px;height:180px;border-radius:50%;background:#0D2648;border:3px solid #2BD46A;font:800 72px Montserrat;color:#2BD46A">4</div><div style="font:700 26px/1.2 Inter;margin-top:22px">Data Verification</div><div class="sm" style="margin-top:10px;font-size:18px">TNB term: Quality Control</div></div><div class="abs ctr col" id="s3-s4" style="left:1260px;top:470px;width:250px"><div class="ctr" style="width:180px;height:180px;border-radius:50%;background:#0D2648;border:3px solid #2BD46A;font:800 72px Montserrat;color:#2BD46A">5</div><div style="font:700 26px/1.2 Inter;margin-top:22px">Reporting</div><div class="sm" style="margin-top:10px;font-size:18px">TNB term: Reporting</div></div><div class="abs ctr col" id="s3-s5" style="left:1550px;top:470px;width:250px"><div class="ctr" style="width:180px;height:180px;border-radius:50%;background:#0D2648;border:3px solid #2BD46A;font:800 72px Montserrat;color:#2BD46A">6</div><div style="font:700 26px/1.2 Inter;margin-top:22px">Data Management</div><div class="sm" style="margin-top:10px;font-size:18px">TNB term: Dashboarding</div></div></div></div><div id="s3-walk" class="clip panel" data-start="28.861" data-duration="91.564" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s3-walk-p"><div class="node" id="s3-st0" style="left:96px;top:140px;width:272px;height:92px;font-size:20px;flex-direction:row;gap:12px"><span style="font:800 30px Montserrat;color:#2BD46A">1</span><span>Planning & Preparation</span></div><div class="node" id="s3-st1" style="left:388px;top:140px;width:272px;height:92px;font-size:20px;flex-direction:row;gap:12px"><span style="font:800 30px Montserrat;color:#2BD46A">2</span><span>Site Inspection</span></div><div class="node" id="s3-st2" style="left:680px;top:140px;width:272px;height:92px;font-size:20px;flex-direction:row;gap:12px"><span style="font:800 30px Montserrat;color:#2BD46A">3</span><span>Data Collection</span></div><div class="node" id="s3-st3" style="left:972px;top:140px;width:272px;height:92px;font-size:20px;flex-direction:row;gap:12px"><span style="font:800 30px Montserrat;color:#2BD46A">4</span><span>Data Verification</span></div><div class="node" id="s3-st4" style="left:1264px;top:140px;width:272px;height:92px;font-size:20px;flex-direction:row;gap:12px"><span style="font:800 30px Montserrat;color:#2BD46A">5</span><span>Reporting</span></div><div class="node" id="s3-st5" style="left:1556px;top:140px;width:272px;height:92px;font-size:20px;flex-direction:row;gap:12px"><span style="font:800 30px Montserrat;color:#2BD46A">6</span><span>Data Management</span></div><div class="abs" id="s3-w0" style="left:110px;top:330px;width:700px"><div class="kick">Stage 1</div><div class="h2" style="margin-top:14px">Planning &amp; preparation</div><div class="row" id="s3-w0b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Controlled master list (nationwide)</span></div><div class="row" id="s3-w0b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Check locations &amp; documents on TNB GIS</span></div><div class="row" id="s3-w0b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Assign work packages to field crews</span></div></div><div class="abs" id="s3-w1" style="left:110px;top:330px;width:700px"><div class="kick">Stage 1</div><div class="h2" style="margin-top:14px">Desktop study &amp; route</div><div class="row" id="s3-w1b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">GIS layers &amp; cadastral maps</span></div><div class="row" id="s3-w1b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Satellite / drone imagery</span></div><div class="row" id="s3-w1b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Cost-effective route plan</span></div></div><div class="abs" id="s3-w2" style="left:110px;top:330px;width:700px"><div class="kick">Stage 2</div><div class="h2" style="margin-top:14px">Site inspection</div><div class="row" id="s3-w2b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Navigate to TNB land</span></div><div class="row" id="s3-w2b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Physical inspection of each parcel</span></div><div class="row" id="s3-w2b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Against a checklist</span></div></div><div class="abs" id="s3-w3" style="left:110px;top:330px;width:700px"><div class="kick">Stage 3</div><div class="h2" style="margin-top:14px">Data collection</div><div class="row" id="s3-w3b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Record locations</span></div><div class="row" id="s3-w3b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Photos · drone images · videos</span></div><div class="row" id="s3-w3b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Interview occupants (if necessary)</span></div></div><div class="abs" id="s3-w4" style="left:110px;top:330px;width:700px"><div class="kick">Stage 4</div><div class="h2" style="margin-top:14px">Data verification</div><div class="row" id="s3-w4b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Quality control (QAQC)</span></div><div class="row" id="s3-w4b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Outcome follows TNB's standard</span></div><div class="row" id="s3-w4b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Identify gaps for improvement</span></div></div><div class="abs" id="s3-w5" style="left:110px;top:330px;width:700px"><div class="kick">Stage 5</div><div class="h2" style="margin-top:14px">Reporting</div><div class="row" id="s3-w5b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Maps · photos · checklists</span></div><div class="row" id="s3-w5b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Finalised LHA findings</span></div><div class="row" id="s3-w5b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Pre-defined report template</span></div></div><div class="abs" id="s3-w6" style="left:110px;top:330px;width:700px"><div class="kick">Stage 6</div><div class="h2" style="margin-top:14px">Data management</div><div class="row" id="s3-w6b0" style="gap:18px;margin-top:34px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Dashboard visualisation</span></div><div class="row" id="s3-w6b1" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Summary reporting</span></div><div class="row" id="s3-w6b2" style="gap:18px;margin-top:20px"><span class="ib" style="width:44px;height:44px;border-radius:12px;flex:none"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="bd" style="color:#fff">Live updates &amp; monitoring</span></div></div><div class="src">Source: LMU-PSD, LMU-MoWA project briefing (TNB, 2025) · as reported · stage names grouped by the team</div></div></div><div id="s3-roles" class="clip panel" data-start="120.425" data-duration="13.025" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s3-roles-p"><div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="kick" id="s3-rk">Roles &amp; people</div><div class="h1" id="s3-rt" style="margin-top:14px">Who does what</div></div><div class="card ctr col" id="s3-r0" style="left:230px;top:410px;width:460px;height:360px"><div class="ib" style="width:150px;height:150px;border-radius:50%"><svg class="ic " width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.2-6 8-6s7 2 8 6"/></svg></div><div class="h3" style="margin-top:26px">Office users</div><div class="bd" style="margin-top:8px">Assign &amp; review work</div></div><div class="card ctr col" id="s3-r1" style="left:750px;top:410px;width:460px;height:360px"><div class="ib" style="width:150px;height:150px;border-radius:50%"><svg class="ic " width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.2c2.3.2 4 1.8 4.5 4.6"/></svg></div><div class="h3" style="margin-top:26px">Field crews</div><div class="bd" style="margin-top:8px">Collect data on site</div></div><div class="card ctr col" id="s3-r2" style="left:1270px;top:410px;width:460px;height:360px"><div class="ib" style="width:150px;height:150px;border-radius:50%"><svg class="ic " width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z"/></svg></div><div class="h3" style="margin-top:26px">QA reviewers</div><div class="bd" style="margin-top:8px">Quality assurance</div></div></div></div><div id="s3-verdict" class="clip panel" data-start="133.450" data-duration="17.601" data-track-index="2" data-layout-allow-overlap><div class="pin" id="s3-verdict-p"><div class="card cardg" id="s3-a1" style="left:140px;top:250px;width:760px;height:500px;padding:44px"><div class="kick">Strength</div><svg class="ic " width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#2BD46A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><div class="h2" style="margin-top:20px">Most LHA stages are already digital</div><div class="bd" style="margin-top:14px">since MoWA was introduced</div></div><div class="abs" style="left:1000px;top:250px;width:800px"><div class="kick a" id="s3-a2" style="color:#FFB547">Where to look next</div><div class="card carda" id="s3-a3" style="position:relative;margin-top:24px;padding:28px 32px;font:700 32px Inter">How well do the systems connect?</div><div class="card carda" id="s3-a4" style="position:relative;margin-top:24px;padding:28px 32px;font:700 32px Inter">How is data checked?</div><div class="card carda" id="s3-a5" style="position:relative;margin-top:24px;padding:28px 32px;font:700 32px Inter">How ready are people to use them?</div></div></div></div>
+    <div id="s3-v1-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v1" class="clip" src="assets/footage/wf_assign.mp4" muted playsinline data-start="28.861" data-duration="9.500" data-media-start="0" data-track-index="1" data-playback-rate="0.432"></video></div><div class="vlab" id="s3-v1-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v2-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v2" class="clip" src="assets/footage/wf_present.mp4" muted playsinline data-start="38.361" data-duration="8.737" data-media-start="0" data-track-index="1" data-playback-rate="0.469"></video></div><div class="vlab" id="s3-v2-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v3-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v3" class="clip" src="assets/footage/wf_route.mp4" muted playsinline data-start="47.098" data-duration="12.040" data-media-start="0" data-track-index="1" data-playback-rate="0.35"></video></div><div class="vlab" id="s3-v3-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v4-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v4" class="clip" src="assets/footage/wf_field.mp4" muted playsinline data-start="59.138" data-duration="10.233" data-media-start="0" data-track-index="1" data-playback-rate="0.35"></video></div><div class="vlab" id="s3-v4-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v5-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v5" class="clip" src="assets/footage/wf_capture.mp4" muted playsinline data-start="69.371" data-duration="10.840" data-media-start="0" data-track-index="1" data-playback-rate="0.544"></video></div><div class="vlab" id="s3-v5-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v6-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v6" class="clip" src="assets/footage/wf_checklist.mp4" muted playsinline data-start="80.211" data-duration="5.722" data-media-start="0" data-track-index="1"></video></div><div class="vlab" id="s3-v6-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v7-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v7" class="clip" src="assets/footage/wf_qa.mp4" muted playsinline data-start="85.933" data-duration="12.748" data-media-start="0" data-track-index="1" data-playback-rate="0.35"></video></div><div class="vlab" id="s3-v7-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v8-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v8" class="clip" src="assets/footage/web_reports.mp4" muted playsinline data-start="98.681" data-duration="11.264" data-media-start="0" data-track-index="1" data-playback-rate="0.35"></video></div><div class="vlab" id="s3-v8-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div><div id="s3-v9-w" class="vbox" style="left:880px;top:300px;width:940px;height:529px;z-index:5"><video id="s3-v9" class="clip" src="assets/footage/wf_dash.mp4" muted playsinline data-start="109.945" data-duration="10.480" data-media-start="0" data-track-index="1" data-playback-rate="0.382"></video></div><div class="vlab" id="s3-v9-l" style="left:880px;top:843px">Footage: LMU-MoWA official videos (TNB LMU-PSD)</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const $ = (s) => document.querySelector(s);
+    const F = (s,t,d,y,x) => tl.fromTo(s,{opacity:0,y:y,x:x},{opacity:1,y:0,x:0,duration:d,ease:"power3.out"},t);
+    const P = (s,t,sc) => tl.fromTo(s,{opacity:0,scale:sc},{opacity:1,scale:1,duration:0.55,ease:"back.out(2.2)"},t);
+    const D = (s,t,d) => tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d,ease:"power2.inOut"},t);
+    const X = (s,t,d) => tl.to(s,{opacity:0,duration:d,ease:"power2.in"},t);
+    const C = (s,a,b,t,d,dec,pre,suf) => { const o={v:a}; tl.fromTo(o,{v:a},{v:b,duration:d,ease:"power2.out",onUpdate:()=>{const el=$(s); if(el) el.textContent=pre+o.v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;}},t); };
+    const CD = (s,t,n) => { const o={v:n}; tl.fromTo(o,{v:n},{v:0.001,duration:n,ease:"none",onUpdate:()=>{const el=$(s); if(el) el.textContent=String(Math.ceil(o.v));}},t); };
+    tl.fromTo("#s3-bg",{x:0,y:0},{x:-70,y:-30,duration:151.051,ease:"none"},0);
+    tl.fromTo("#s3-chap-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},0.000);
+tl.to("#s3-chap-p",{opacity:0,duration:0.45,ease:"power1.in"},13.695);
+tl.fromTo("#s3-chL",{"opacity": 0, "scale": 1.25},Object.assign({"opacity": 1, "scale": 1},{duration:0.9,ease:"expo.out"}),0.150);
+F("#s3-chT",0.550,0.6,26,0);
+F("#s3-chS",0.800,0.6,26,0);
+F("#s3-chP",1.050,0.6,26,0);
+tl.fromTo("#s3-six-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},15.037);
+tl.to("#s3-six-p",{opacity:0,duration:0.45,ease:"power1.in"},28.401);
+F("#s3-sk",15.137,0.6,26,0);
+F("#s3-stt",18.497,0.6,26,0);
+D("#s3-sl",20.297,3.2);
+P("#s3-s0",20.297,0.6);
+P("#s3-s1",22.097,0.6);
+P("#s3-s2",23.297,0.6);
+P("#s3-s3",24.697,0.6);
+P("#s3-s4",25.977,0.6);
+P("#s3-s5",27.017,0.6);
+tl.fromTo("#s3-walk-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},28.861);
+tl.to("#s3-walk-p",{opacity:0,duration:0.45,ease:"power1.in"},119.965);
+F("#s3-st0",28.861,0.4,-10,0);
+F("#s3-st1",28.941,0.4,-10,0);
+F("#s3-st2",29.021,0.4,-10,0);
+F("#s3-st3",29.101,0.4,-10,0);
+F("#s3-st4",29.181,0.4,-10,0);
+F("#s3-st5",29.261,0.4,-10,0);
+F("#s3-w0",28.911,0.5,20,0);
+X("#s3-w0",46.748,0.3);
+F("#s3-w0b0",35.261,0.45,0,-24);
+F("#s3-w0b1",38.461,0.45,0,-24);
+F("#s3-w0b2",43.081,0.45,0,-24);
+tl.set("#s3-st0",{"className": "node on"},28.911);
+F("#s3-w1",47.148,0.5,20,0);
+X("#s3-w1",58.788,0.3);
+F("#s3-w1b0",48.398,0.45,0,-24);
+F("#s3-w1b1",51.738,0.45,0,-24);
+F("#s3-w1b2",55.838,0.45,0,-24);
+F("#s3-w2",59.188,0.5,20,0);
+X("#s3-w2",69.021,0.3);
+F("#s3-w2b0",62.518,0.45,0,-24);
+F("#s3-w2b1",65.118,0.45,0,-24);
+F("#s3-w2b2",67.438,0.45,0,-24);
+tl.set("#s3-st1",{"className": "node on"},59.188);
+tl.set("#s3-st0",{"className": "node"},59.188);
+F("#s3-w3",69.421,0.5,20,0);
+X("#s3-w3",85.583,0.3);
+F("#s3-w3b0",72.631,0.45,0,-24);
+F("#s3-w3b1",74.631,0.45,0,-24);
+F("#s3-w3b2",81.891,0.45,0,-24);
+tl.set("#s3-st2",{"className": "node on"},69.421);
+tl.set("#s3-st1",{"className": "node"},69.421);
+F("#s3-w4",85.983,0.5,20,0);
+X("#s3-w4",98.331,0.3);
+F("#s3-w4b0",89.053,0.45,0,-24);
+F("#s3-w4b1",94.233,0.45,0,-24);
+F("#s3-w4b2",96.093,0.45,0,-24);
+tl.set("#s3-st3",{"className": "node on"},85.983);
+tl.set("#s3-st2",{"className": "node"},85.983);
+F("#s3-w5",98.731,0.5,20,0);
+X("#s3-w5",109.595,0.3);
+F("#s3-w5b0",102.261,0.45,0,-24);
+F("#s3-w5b1",105.081,0.45,0,-24);
+F("#s3-w5b2",108.081,0.45,0,-24);
+tl.set("#s3-st4",{"className": "node on"},98.731);
+tl.set("#s3-st3",{"className": "node"},98.731);
+F("#s3-w6",109.995,0.5,20,0);
+X("#s3-w6",120.075,0.3);
+F("#s3-w6b0",114.845,0.45,0,-24);
+F("#s3-w6b1",115.645,0.45,0,-24);
+F("#s3-w6b2",117.245,0.45,0,-24);
+tl.set("#s3-st5",{"className": "node on"},109.995);
+tl.set("#s3-st4",{"className": "node"},109.995);
+tl.set("#s3-st5",{"className": "node"},120.225);
+tl.fromTo("#s3-v1-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},28.861);
+tl.to("#s3-v1-w",{opacity:0,duration:0.4,ease:"power1.in"},37.941);
+tl.fromTo("#s3-v1",{scale:1.0},{scale:1.06,duration:9.500,ease:"none"},28.861);
+tl.fromTo("#s3-v1-l",{opacity:0},{opacity:1,duration:0.4},29.161);
+tl.to("#s3-v1-l",{opacity:0,duration:0.3},37.961);
+tl.fromTo("#s3-v2-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},38.361);
+tl.to("#s3-v2-w",{opacity:0,duration:0.4,ease:"power1.in"},46.678);
+tl.fromTo("#s3-v2",{scale:1.0},{scale:1.06,duration:8.737,ease:"none"},38.361);
+tl.fromTo("#s3-v2-l",{opacity:0},{opacity:1,duration:0.4},38.661);
+tl.to("#s3-v2-l",{opacity:0,duration:0.3},46.698);
+tl.fromTo("#s3-v3-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},47.098);
+tl.to("#s3-v3-w",{opacity:0,duration:0.4,ease:"power1.in"},58.718);
+tl.fromTo("#s3-v3",{scale:1.0},{scale:1.06,duration:12.040,ease:"none"},47.098);
+tl.fromTo("#s3-v3-l",{opacity:0},{opacity:1,duration:0.4},47.398);
+tl.to("#s3-v3-l",{opacity:0,duration:0.3},58.738);
+tl.fromTo("#s3-v4-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},59.138);
+tl.to("#s3-v4-w",{opacity:0,duration:0.4,ease:"power1.in"},68.951);
+tl.fromTo("#s3-v4",{scale:1.0},{scale:1.06,duration:10.233,ease:"none"},59.138);
+tl.fromTo("#s3-v4-l",{opacity:0},{opacity:1,duration:0.4},59.438);
+tl.to("#s3-v4-l",{opacity:0,duration:0.3},68.971);
+tl.fromTo("#s3-v5-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},69.371);
+tl.to("#s3-v5-w",{opacity:0,duration:0.4,ease:"power1.in"},79.791);
+tl.fromTo("#s3-v5",{scale:1.0},{scale:1.06,duration:10.840,ease:"none"},69.371);
+tl.fromTo("#s3-v5-l",{opacity:0},{opacity:1,duration:0.4},69.671);
+tl.to("#s3-v5-l",{opacity:0,duration:0.3},79.811);
+tl.fromTo("#s3-v6-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},80.211);
+tl.to("#s3-v6-w",{opacity:0,duration:0.4,ease:"power1.in"},85.513);
+tl.fromTo("#s3-v6",{scale:1.0},{scale:1.06,duration:5.722,ease:"none"},80.211);
+tl.fromTo("#s3-v6-l",{opacity:0},{opacity:1,duration:0.4},80.511);
+tl.to("#s3-v6-l",{opacity:0,duration:0.3},85.533);
+tl.fromTo("#s3-v7-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},85.933);
+tl.to("#s3-v7-w",{opacity:0,duration:0.4,ease:"power1.in"},98.261);
+tl.fromTo("#s3-v7",{scale:1.0},{scale:1.06,duration:12.748,ease:"none"},85.933);
+tl.fromTo("#s3-v7-l",{opacity:0},{opacity:1,duration:0.4},86.233);
+tl.to("#s3-v7-l",{opacity:0,duration:0.3},98.281);
+tl.fromTo("#s3-v8-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},98.681);
+tl.to("#s3-v8-w",{opacity:0,duration:0.4,ease:"power1.in"},109.525);
+tl.fromTo("#s3-v8",{scale:1.0},{scale:1.06,duration:11.264,ease:"none"},98.681);
+tl.fromTo("#s3-v8-l",{opacity:0},{opacity:1,duration:0.4},98.981);
+tl.to("#s3-v8-l",{opacity:0,duration:0.3},109.545);
+tl.fromTo("#s3-v9-w",{opacity:0,scale:0.96},{opacity:1,scale:1,duration:0.5,ease:"power2.out"},109.945);
+tl.to("#s3-v9-w",{opacity:0,duration:0.4,ease:"power1.in"},120.005);
+tl.fromTo("#s3-v9",{scale:1.0},{scale:1.06,duration:10.480,ease:"none"},109.945);
+tl.fromTo("#s3-v9-l",{opacity:0},{opacity:1,duration:0.4},110.245);
+tl.to("#s3-v9-l",{opacity:0,duration:0.3},120.025);
+tl.fromTo("#s3-roles-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},120.425);
+tl.to("#s3-roles-p",{opacity:0,duration:0.45,ease:"power1.in"},132.990);
+F("#s3-rk",120.525,0.6,26,0);
+F("#s3-rt",120.725,0.6,26,0);
+P("#s3-r0",123.285,0.7);
+P("#s3-r1",126.665,0.7);
+P("#s3-r2",129.525,0.7);
+tl.fromTo("#s3-verdict-p",{opacity:0},{opacity:1,duration:0.5,ease:"power1.out"},133.450);
+tl.to("#s3-verdict-p",{opacity:0,duration:0.45,ease:"power1.in"},150.591);
+F("#s3-a1",134.890,0.6,26,0);
+F("#s3-a2",143.450,0.6,26,0);
+F("#s3-a3",145.490,0.5,0,40);
+F("#s3-a4",147.310,0.5,0,40);
+F("#s3-a5",148.450,0.5,0,40);
+tl.fromTo("#s3-hdr",{opacity:0,y:-16},{opacity:1,y:0,duration:0.6,ease:"power2.out"},0.2);
+    window.__timelines["s3"] = tl;
+  </script>
+</template>

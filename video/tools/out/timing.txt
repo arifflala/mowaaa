@@ -1,0 +1,10 @@
+GAP=0.282s  TOTAL=1200.0s
+s1  00:00.00  dur 114.9s  Introduction
+s2  01:54.93  dur 166.9s  Horizon Scanning
+s3  04:41.80  dur 151.1s  Internal Audit · Current Workflow
+s4  07:12.85  dur 185.3s  Internal Audit · Existing Digital Systems
+s5  10:18.15  dur 119.2s  New Model Generation
+s6  12:17.36  dur 137.8s  New Model · Proposed Future Workflow
+s7  14:35.20  dur 175.5s  Gap Analysis
+s8  17:30.67  dur 64.4s  Benefits & Challenges
+s9  18:35.09  dur 84.9s  Conclusion

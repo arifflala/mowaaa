@@ -1,0 +1,12562 @@
+{
+ "h1": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "Four point nine hours. That is how long one land health assessment used to take at TNB, from the desk, to the field, to the final report.",
+  "duration": 9.274,
+  "words": [
+   {
+    "text": "Four",
+    "start": 0.05,
+    "end": 0.387
+   },
+   {
+    "text": "point",
+    "start": 0.387,
+    "end": 0.723
+   },
+   {
+    "text": "nine",
+    "start": 0.723,
+    "end": 1.06
+   },
+   {
+    "text": "hours.",
+    "start": 1.06,
+    "end": 1.42
+   },
+   {
+    "text": "That",
+    "start": 2.08,
+    "end": 2.34
+   },
+   {
+    "text": "is",
+    "start": 2.34,
+    "end": 2.5
+   },
+   {
+    "text": "how",
+    "start": 2.5,
+    "end": 2.72
+   },
+   {
+    "text": "long",
+    "start": 2.72,
+    "end": 3.02
+   },
+   {
+    "text": "one",
+    "start": 3.02,
+    "end": 3.28
+   },
+   {
+    "text": "land",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "health",
+    "start": 3.6,
+    "end": 3.88
+   },
+   {
+    "text": "assessment",
+    "start": 3.88,
+    "end": 4.34
+   },
+   {
+    "text": "used",
+    "start": 4.34,
+    "end": 4.68
+   },
+   {
+    "text": "to",
+    "start": 4.68,
+    "end": 4.88
+   },
+   {
+    "text": "take",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "text": "at",
+    "start": 5.08,
+    "end": 5.28
+   },
+   {
+    "text": "TNB,",
+    "start": 5.28,
+    "end": 6.06
+   },
+   {
+    "text": "from",
+    "start": 6.06,
+    "end": 6.4
+   },
+   {
+    "text": "the",
+    "start": 6.4,
+    "end": 6.56
+   },
+   {
+    "text": "desk,",
+    "start": 6.56,
+    "end": 6.82
+   },
+   {
+    "text": "to",
+    "start": 7.14,
+    "end": 7.24
+   },
+   {
+    "text": "the",
+    "start": 7.24,
+    "end": 7.34
+   },
+   {
+    "text": "field,",
+    "start": 7.34,
+    "end": 7.66
+   },
+   {
+    "text": "to",
+    "start": 7.98,
+    "end": 8.16
+   },
+   {
+    "text": "the",
+    "start": 8.16,
+    "end": 8.28
+   },
+   {
+    "text": "final",
+    "start": 8.28,
+    "end": 8.6
+   },
+   {
+    "text": "report.",
+    "start": 8.6,
+    "end": 9.02
+   }
+  ]
+ },
+ "h2": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "Today, the same assessment takes less than one hour.",
+  "duration": 2.825,
+  "words": [
+   {
+    "text": "Today,",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "the",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "same",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "assessment",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "takes",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "text": "less",
+    "start": 1.68,
+    "end": 1.94
+   },
+   {
+    "text": "than",
+    "start": 1.94,
+    "end": 2.2
+   },
+   {
+    "text": "one",
+    "start": 2.2,
+    "end": 2.36
+   },
+   {
+    "text": "hour.",
+    "start": 2.36,
+    "end": 2.62
+   }
+  ]
+ },
+ "h3": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "So what changed? And what should change next?",
+  "duration": 2.511,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "what",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "text": "changed?",
+    "start": 0.34,
+    "end": 0.82
+   },
+   {
+    "text": "And",
+    "start": 1.14,
+    "end": 1.28
+   },
+   {
+    "text": "what",
+    "start": 1.28,
+    "end": 1.42
+   },
+   {
+    "text": "should",
+    "start": 1.42,
+    "end": 1.58
+   },
+   {
+    "text": "change",
+    "start": 1.58,
+    "end": 1.92
+   },
+   {
+    "text": "next?",
+    "start": 1.92,
+    "end": 2.2
+   }
+  ]
+ },
+ "i1": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "Welcome to our video presentation for BTM532, Management of Digital Transformation. Our topic is Digital Transformation in Land Data Collection, a case study of TNB Land Management, under LMU-PSD.",
+  "duration": 16.304,
+  "words": [
+   {
+    "text": "Welcome",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "to",
+    "start": 0.3,
+    "end": 0.68
+   },
+   {
+    "text": "our",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "text": "video",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "presentation",
+    "start": 1.04,
+    "end": 1.76
+   },
+   {
+    "text": "for",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "text": "BTM532,",
+    "start": 2.2,
+    "end": 5.06
+   },
+   {
+    "text": "Management",
+    "start": 5.06,
+    "end": 5.32
+   },
+   {
+    "text": "of",
+    "start": 5.32,
+    "end": 5.78
+   },
+   {
+    "text": "Digital",
+    "start": 5.78,
+    "end": 6.18
+   },
+   {
+    "text": "Transformation.",
+    "start": 6.18,
+    "end": 6.82
+   },
+   {
+    "text": "Our",
+    "start": 7.76,
+    "end": 7.98
+   },
+   {
+    "text": "topic",
+    "start": 7.98,
+    "end": 8.3
+   },
+   {
+    "text": "is",
+    "start": 8.3,
+    "end": 8.66
+   },
+   {
+    "text": "Digital",
+    "start": 8.66,
+    "end": 9.0
+   },
+   {
+    "text": "Transformation",
+    "start": 9.0,
+    "end": 9.68
+   },
+   {
+    "text": "in",
+    "start": 9.68,
+    "end": 10.2
+   },
+   {
+    "text": "Land",
+    "start": 10.2,
+    "end": 10.46
+   },
+   {
+    "text": "Data",
+    "start": 10.46,
+    "end": 10.78
+   },
+   {
+    "text": "Collection,",
+    "start": 10.78,
+    "end": 11.28
+   },
+   {
+    "text": "a",
+    "start": 11.82,
+    "end": 12.02
+   },
+   {
+    "text": "case",
+    "start": 12.02,
+    "end": 12.16
+   },
+   {
+    "text": "study",
+    "start": 12.16,
+    "end": 12.5
+   },
+   {
+    "text": "of",
+    "start": 12.5,
+    "end": 12.74
+   },
+   {
+    "text": "TNB",
+    "start": 12.74,
+    "end": 13.28
+   },
+   {
+    "text": "Land",
+    "start": 13.28,
+    "end": 13.68
+   },
+   {
+    "text": "Management,",
+    "start": 13.68,
+    "end": 14.28
+   },
+   {
+    "text": "under",
+    "start": 14.28,
+    "end": 14.98
+   },
+   {
+    "text": "LMU-PSD.",
+    "start": 14.98,
+    "end": 16.254
+   }
+  ]
+ },
+ "i2": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "Tenaga Nasional Berhad manages a very large portfolio of land and buildings across Malaysia. This land carries power stations, substations, and transmission lines, the infrastructure that keeps the country's electricity flowing.",
+  "duration": 15.17,
+  "words": [
+   {
+    "text": "Tenaga",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "Nasional",
+    "start": 0.44,
+    "end": 0.92
+   },
+   {
+    "text": "Berhad",
+    "start": 0.92,
+    "end": 1.4
+   },
+   {
+    "text": "manages",
+    "start": 1.4,
+    "end": 2.02
+   },
+   {
+    "text": "a",
+    "start": 2.02,
+    "end": 2.34
+   },
+   {
+    "text": "very",
+    "start": 2.34,
+    "end": 2.68
+   },
+   {
+    "text": "large",
+    "start": 2.68,
+    "end": 3.2
+   },
+   {
+    "text": "portfolio",
+    "start": 3.2,
+    "end": 3.68
+   },
+   {
+    "text": "of",
+    "start": 3.68,
+    "end": 4.16
+   },
+   {
+    "text": "land",
+    "start": 4.16,
+    "end": 4.48
+   },
+   {
+    "text": "and",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "buildings",
+    "start": 4.72,
+    "end": 5.1
+   },
+   {
+    "text": "across",
+    "start": 5.1,
+    "end": 5.64
+   },
+   {
+    "text": "Malaysia.",
+    "start": 5.64,
+    "end": 6.08
+   },
+   {
+    "text": "This",
+    "start": 7.0,
+    "end": 7.2
+   },
+   {
+    "text": "land",
+    "start": 7.2,
+    "end": 7.52
+   },
+   {
+    "text": "carries",
+    "start": 7.52,
+    "end": 7.9
+   },
+   {
+    "text": "power",
+    "start": 7.9,
+    "end": 8.26
+   },
+   {
+    "text": "stations,",
+    "start": 8.26,
+    "end": 8.88
+   },
+   {
+    "text": "substations,",
+    "start": 9.44,
+    "end": 10.02
+   },
+   {
+    "text": "and",
+    "start": 10.54,
+    "end": 10.58
+   },
+   {
+    "text": "transmission",
+    "start": 10.58,
+    "end": 11.04
+   },
+   {
+    "text": "lines,",
+    "start": 11.04,
+    "end": 11.54
+   },
+   {
+    "text": "the",
+    "start": 12.08,
+    "end": 12.18
+   },
+   {
+    "text": "infrastructure",
+    "start": 12.18,
+    "end": 12.6
+   },
+   {
+    "text": "that",
+    "start": 12.6,
+    "end": 13.08
+   },
+   {
+    "text": "keeps",
+    "start": 13.08,
+    "end": 13.3
+   },
+   {
+    "text": "the",
+    "start": 13.3,
+    "end": 13.56
+   },
+   {
+    "text": "country's",
+    "start": 13.56,
+    "end": 14.02
+   },
+   {
+    "text": "electricity",
+    "start": 14.02,
+    "end": 14.42
+   },
+   {
+    "text": "flowing.",
+    "start": 14.42,
+    "end": 14.92
+   }
+  ]
+ },
+ "i3": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "To protect these assets, TNB carries out a Land Health Assessment, or LHA. It is an on-ground inspection that confirms whether anyone is illegally occupying, using, or developing land that belongs to TNB, or land reserved for its infrastructure.",
+  "duration": 17.201,
+  "words": [
+   {
+    "text": "To",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "protect",
+    "start": 0.14,
+    "end": 0.42
+   },
+   {
+    "text": "these",
+    "start": 0.42,
+    "end": 0.7
+   },
+   {
+    "text": "assets,",
+    "start": 0.7,
+    "end": 1.36
+   },
+   {
+    "text": "TNB",
+    "start": 1.92,
+    "end": 2.3
+   },
+   {
+    "text": "carries",
+    "start": 2.3,
+    "end": 2.62
+   },
+   {
+    "text": "out",
+    "start": 2.62,
+    "end": 2.84
+   },
+   {
+    "text": "a",
+    "start": 2.84,
+    "end": 3.0
+   },
+   {
+    "text": "Land",
+    "start": 3.0,
+    "end": 3.14
+   },
+   {
+    "text": "Health",
+    "start": 3.14,
+    "end": 3.44
+   },
+   {
+    "text": "Assessment,",
+    "start": 3.44,
+    "end": 3.9
+   },
+   {
+    "text": "or",
+    "start": 4.44,
+    "end": 4.48
+   },
+   {
+    "text": "LHA.",
+    "start": 4.48,
+    "end": 5.64
+   },
+   {
+    "text": "It",
+    "start": 5.64,
+    "end": 5.74
+   },
+   {
+    "text": "is",
+    "start": 5.74,
+    "end": 5.86
+   },
+   {
+    "text": "an",
+    "start": 5.86,
+    "end": 6.04
+   },
+   {
+    "text": "on-ground",
+    "start": 6.04,
+    "end": 6.62
+   },
+   {
+    "text": "inspection",
+    "start": 6.62,
+    "end": 7.1
+   },
+   {
+    "text": "that",
+    "start": 7.1,
+    "end": 7.56
+   },
+   {
+    "text": "confirms",
+    "start": 7.56,
+    "end": 8.02
+   },
+   {
+    "text": "whether",
+    "start": 8.02,
+    "end": 8.4
+   },
+   {
+    "text": "anyone",
+    "start": 8.4,
+    "end": 8.88
+   },
+   {
+    "text": "is",
+    "start": 8.88,
+    "end": 9.1
+   },
+   {
+    "text": "illegally",
+    "start": 9.1,
+    "end": 9.56
+   },
+   {
+    "text": "occupying,",
+    "start": 9.56,
+    "end": 10.28
+   },
+   {
+    "text": "using,",
+    "start": 10.8,
+    "end": 11.24
+   },
+   {
+    "text": "or",
+    "start": 11.66,
+    "end": 11.74
+   },
+   {
+    "text": "developing",
+    "start": 11.74,
+    "end": 12.18
+   },
+   {
+    "text": "land",
+    "start": 12.18,
+    "end": 12.6
+   },
+   {
+    "text": "that",
+    "start": 12.6,
+    "end": 12.98
+   },
+   {
+    "text": "belongs",
+    "start": 12.98,
+    "end": 13.32
+   },
+   {
+    "text": "to",
+    "start": 13.32,
+    "end": 13.62
+   },
+   {
+    "text": "TNB,",
+    "start": 13.62,
+    "end": 14.34
+   },
+   {
+    "text": "or",
+    "start": 14.34,
+    "end": 14.98
+   },
+   {
+    "text": "land",
+    "start": 14.98,
+    "end": 15.42
+   },
+   {
+    "text": "reserved",
+    "start": 15.42,
+    "end": 15.82
+   },
+   {
+    "text": "for",
+    "start": 15.82,
+    "end": 16.18
+   },
+   {
+    "text": "its",
+    "start": 16.18,
+    "end": 16.34
+   },
+   {
+    "text": "infrastructure.",
+    "start": 16.34,
+    "end": 16.82
+   }
+  ]
+ },
+ "i4": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "Good decisions about land depend on good land data. If the data is late, incomplete, or inaccurate, encroachment can go unnoticed, and enforcement becomes harder.",
+  "duration": 10.833,
+  "words": [
+   {
+    "text": "Good",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "decisions",
+    "start": 0.2,
+    "end": 0.62
+   },
+   {
+    "text": "about",
+    "start": 0.62,
+    "end": 0.94
+   },
+   {
+    "text": "land",
+    "start": 0.94,
+    "end": 1.34
+   },
+   {
+    "text": "depend",
+    "start": 1.34,
+    "end": 1.8
+   },
+   {
+    "text": "on",
+    "start": 1.8,
+    "end": 2.06
+   },
+   {
+    "text": "good",
+    "start": 2.06,
+    "end": 2.28
+   },
+   {
+    "text": "land",
+    "start": 2.28,
+    "end": 2.6
+   },
+   {
+    "text": "data.",
+    "start": 2.6,
+    "end": 2.96
+   },
+   {
+    "text": "If",
+    "start": 3.68,
+    "end": 3.82
+   },
+   {
+    "text": "the",
+    "start": 3.82,
+    "end": 3.96
+   },
+   {
+    "text": "data",
+    "start": 3.96,
+    "end": 4.2
+   },
+   {
+    "text": "is",
+    "start": 4.2,
+    "end": 4.48
+   },
+   {
+    "text": "late,",
+    "start": 4.48,
+    "end": 4.78
+   },
+   {
+    "text": "incomplete,",
+    "start": 5.16,
+    "end": 5.68
+   },
+   {
+    "text": "or",
+    "start": 6.16,
+    "end": 6.22
+   },
+   {
+    "text": "inaccurate,",
+    "start": 6.22,
+    "end": 6.82
+   },
+   {
+    "text": "encroachment",
+    "start": 7.32,
+    "end": 7.84
+   },
+   {
+    "text": "can",
+    "start": 7.84,
+    "end": 8.08
+   },
+   {
+    "text": "go",
+    "start": 8.08,
+    "end": 8.26
+   },
+   {
+    "text": "unnoticed,",
+    "start": 8.26,
+    "end": 8.76
+   },
+   {
+    "text": "and",
+    "start": 9.2,
+    "end": 9.36
+   },
+   {
+    "text": "enforcement",
+    "start": 9.36,
+    "end": 9.86
+   },
+   {
+    "text": "becomes",
+    "start": 9.86,
+    "end": 10.28
+   },
+   {
+    "text": "harder.",
+    "start": 10.28,
+    "end": 10.6
+   }
+  ]
+ },
+ "i5": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "In this video, we study how LMU-PSD moved land data collection from paper to a digital, GIS-based workflow, using two systems: MoWA, the Mobile and Web Application, and SmartView.",
+  "duration": 13.307,
+  "words": [
+   {
+    "text": "In",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "this",
+    "start": 0.14,
+    "end": 0.3
+   },
+   {
+    "text": "video,",
+    "start": 0.3,
+    "end": 0.66
+   },
+   {
+    "text": "we",
+    "start": 0.96,
+    "end": 1.02
+   },
+   {
+    "text": "study",
+    "start": 1.02,
+    "end": 1.32
+   },
+   {
+    "text": "how",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "text": "LMU-PSD",
+    "start": 1.56,
+    "end": 2.76
+   },
+   {
+    "text": "moved",
+    "start": 2.76,
+    "end": 3.06
+   },
+   {
+    "text": "land",
+    "start": 3.06,
+    "end": 3.38
+   },
+   {
+    "text": "data",
+    "start": 3.38,
+    "end": 3.68
+   },
+   {
+    "text": "collection",
+    "start": 3.68,
+    "end": 4.14
+   },
+   {
+    "text": "from",
+    "start": 4.14,
+    "end": 4.46
+   },
+   {
+    "text": "paper",
+    "start": 4.46,
+    "end": 4.82
+   },
+   {
+    "text": "to",
+    "start": 4.82,
+    "end": 5.38
+   },
+   {
+    "text": "a",
+    "start": 5.38,
+    "end": 5.58
+   },
+   {
+    "text": "digital,",
+    "start": 5.58,
+    "end": 6.0
+   },
+   {
+    "text": "GIS-based",
+    "start": 6.0,
+    "end": 7.12
+   },
+   {
+    "text": "workflow,",
+    "start": 7.12,
+    "end": 7.62
+   },
+   {
+    "text": "using",
+    "start": 7.96,
+    "end": 8.38
+   },
+   {
+    "text": "two",
+    "start": 8.38,
+    "end": 8.66
+   },
+   {
+    "text": "systems:",
+    "start": 8.66,
+    "end": 9.2
+   },
+   {
+    "text": "MoWA,",
+    "start": 10.1,
+    "end": 10.36
+   },
+   {
+    "text": "the",
+    "start": 10.64,
+    "end": 10.84
+   },
+   {
+    "text": "Mobile",
+    "start": 10.84,
+    "end": 11.12
+   },
+   {
+    "text": "and",
+    "start": 11.12,
+    "end": 11.4
+   },
+   {
+    "text": "Web",
+    "start": 11.4,
+    "end": 11.56
+   },
+   {
+    "text": "Application,",
+    "start": 11.56,
+    "end": 12.06
+   },
+   {
+    "text": "and",
+    "start": 12.52,
+    "end": 12.58
+   },
+   {
+    "text": "SmartView.",
+    "start": 12.58,
+    "end": 13.257
+   }
+  ]
+ },
+ "i6": {
+  "scene": "s1",
+  "presenter": "P1",
+  "text": "We use the HINGE approach: Horizon Scanning, Internal Audit, New Model Generation, and Gap Analysis. Four presenters, four stages. Let's begin.",
+  "duration": 9.847,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "use",
+    "start": 0.14,
+    "end": 0.36
+   },
+   {
+    "text": "the",
+    "start": 0.36,
+    "end": 0.52
+   },
+   {
+    "text": "HINGE",
+    "start": 0.52,
+    "end": 0.78
+   },
+   {
+    "text": "approach:",
+    "start": 0.78,
+    "end": 1.16
+   },
+   {
+    "text": "Horizon",
+    "start": 2.02,
+    "end": 2.2
+   },
+   {
+    "text": "Scanning,",
+    "start": 2.2,
+    "end": 2.82
+   },
+   {
+    "text": "Internal",
+    "start": 3.1,
+    "end": 3.4
+   },
+   {
+    "text": "Audit,",
+    "start": 3.4,
+    "end": 3.74
+   },
+   {
+    "text": "New",
+    "start": 4.06,
+    "end": 4.18
+   },
+   {
+    "text": "Model",
+    "start": 4.18,
+    "end": 4.42
+   },
+   {
+    "text": "Generation,",
+    "start": 4.42,
+    "end": 4.88
+   },
+   {
+    "text": "and",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "text": "Gap",
+    "start": 5.44,
+    "end": 5.54
+   },
+   {
+    "text": "Analysis.",
+    "start": 5.54,
+    "end": 6.1
+   },
+   {
+    "text": "Four",
+    "start": 6.86,
+    "end": 7.14
+   },
+   {
+    "text": "presenters,",
+    "start": 7.14,
+    "end": 7.74
+   },
+   {
+    "text": "four",
+    "start": 7.94,
+    "end": 8.08
+   },
+   {
+    "text": "stages.",
+    "start": 8.08,
+    "end": 8.5
+   },
+   {
+    "text": "Let's",
+    "start": 9.14,
+    "end": 9.38
+   },
+   {
+    "text": "begin.",
+    "start": 9.38,
+    "end": 9.64
+   }
+  ]
+ },
+ "hs1": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "Horizon Scanning looks outward. It asks which external forces are pushing an organisation to change the way it works.",
+  "duration": 7.267,
+  "words": [
+   {
+    "text": "Horizon",
+    "start": 0.0,
+    "end": 0.54
+   },
+   {
+    "text": "Scanning",
+    "start": 0.54,
+    "end": 1.16
+   },
+   {
+    "text": "looks",
+    "start": 1.16,
+    "end": 1.34
+   },
+   {
+    "text": "outward.",
+    "start": 1.34,
+    "end": 1.78
+   },
+   {
+    "text": "It",
+    "start": 2.48,
+    "end": 2.58
+   },
+   {
+    "text": "asks",
+    "start": 2.58,
+    "end": 2.96
+   },
+   {
+    "text": "which",
+    "start": 2.96,
+    "end": 3.22
+   },
+   {
+    "text": "external",
+    "start": 3.22,
+    "end": 3.72
+   },
+   {
+    "text": "forces",
+    "start": 3.72,
+    "end": 4.24
+   },
+   {
+    "text": "are",
+    "start": 4.24,
+    "end": 4.52
+   },
+   {
+    "text": "pushing",
+    "start": 4.52,
+    "end": 4.8
+   },
+   {
+    "text": "an",
+    "start": 4.8,
+    "end": 5.0
+   },
+   {
+    "text": "organisation",
+    "start": 5.0,
+    "end": 5.52
+   },
+   {
+    "text": "to",
+    "start": 5.52,
+    "end": 6.0
+   },
+   {
+    "text": "change",
+    "start": 6.0,
+    "end": 6.28
+   },
+   {
+    "text": "the",
+    "start": 6.28,
+    "end": 6.48
+   },
+   {
+    "text": "way",
+    "start": 6.48,
+    "end": 6.62
+   },
+   {
+    "text": "it",
+    "start": 6.62,
+    "end": 6.78
+   },
+   {
+    "text": "works.",
+    "start": 6.78,
+    "end": 7.02
+   }
+  ]
+ },
+ "hs2": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "The first force is the demand for accurate land information. Land disputes, development pressure, and regulatory compliance all require evidence that is precise, current, and easy to verify.",
+  "duration": 12.648,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "first",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "text": "force",
+    "start": 0.38,
+    "end": 0.76
+   },
+   {
+    "text": "is",
+    "start": 0.76,
+    "end": 1.04
+   },
+   {
+    "text": "the",
+    "start": 1.04,
+    "end": 1.2
+   },
+   {
+    "text": "demand",
+    "start": 1.2,
+    "end": 1.54
+   },
+   {
+    "text": "for",
+    "start": 1.54,
+    "end": 1.86
+   },
+   {
+    "text": "accurate",
+    "start": 1.86,
+    "end": 2.3
+   },
+   {
+    "text": "land",
+    "start": 2.3,
+    "end": 2.62
+   },
+   {
+    "text": "information.",
+    "start": 2.62,
+    "end": 3.24
+   },
+   {
+    "text": "Land",
+    "start": 4.18,
+    "end": 4.36
+   },
+   {
+    "text": "disputes,",
+    "start": 4.36,
+    "end": 4.76
+   },
+   {
+    "text": "development",
+    "start": 5.32,
+    "end": 5.56
+   },
+   {
+    "text": "pressure,",
+    "start": 5.56,
+    "end": 6.12
+   },
+   {
+    "text": "and",
+    "start": 6.5,
+    "end": 6.66
+   },
+   {
+    "text": "regulatory",
+    "start": 6.66,
+    "end": 7.04
+   },
+   {
+    "text": "compliance",
+    "start": 7.04,
+    "end": 7.88
+   },
+   {
+    "text": "all",
+    "start": 7.88,
+    "end": 8.3
+   },
+   {
+    "text": "require",
+    "start": 8.3,
+    "end": 8.82
+   },
+   {
+    "text": "evidence",
+    "start": 8.82,
+    "end": 9.3
+   },
+   {
+    "text": "that",
+    "start": 9.3,
+    "end": 9.64
+   },
+   {
+    "text": "is",
+    "start": 9.64,
+    "end": 9.78
+   },
+   {
+    "text": "precise,",
+    "start": 9.78,
+    "end": 10.26
+   },
+   {
+    "text": "current,",
+    "start": 10.74,
+    "end": 11.06
+   },
+   {
+    "text": "and",
+    "start": 11.42,
+    "end": 11.5
+   },
+   {
+    "text": "easy",
+    "start": 11.5,
+    "end": 11.78
+   },
+   {
+    "text": "to",
+    "start": 11.78,
+    "end": 12.02
+   },
+   {
+    "text": "verify.",
+    "start": 12.02,
+    "end": 12.34
+   }
+  ]
+ },
+ "hs3": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "The second force is geospatial technology. Geographic Information Systems, or GIS, allow every land parcel to be stored as a digital boundary, layered with cadastral maps, satellite images, and asset records, all in one place.",
+  "duration": 15.532,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "second",
+    "start": 0.14,
+    "end": 0.4
+   },
+   {
+    "text": "force",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "is",
+    "start": 0.8,
+    "end": 1.12
+   },
+   {
+    "text": "geospatial",
+    "start": 1.12,
+    "end": 1.86
+   },
+   {
+    "text": "technology.",
+    "start": 1.86,
+    "end": 2.54
+   },
+   {
+    "text": "Geographic",
+    "start": 3.5,
+    "end": 3.74
+   },
+   {
+    "text": "Information",
+    "start": 3.74,
+    "end": 4.3
+   },
+   {
+    "text": "Systems,",
+    "start": 4.3,
+    "end": 5.0
+   },
+   {
+    "text": "or",
+    "start": 5.34,
+    "end": 5.48
+   },
+   {
+    "text": "GIS,",
+    "start": 5.48,
+    "end": 5.84
+   },
+   {
+    "text": "allow",
+    "start": 6.22,
+    "end": 6.58
+   },
+   {
+    "text": "every",
+    "start": 6.58,
+    "end": 6.98
+   },
+   {
+    "text": "land",
+    "start": 6.98,
+    "end": 7.3
+   },
+   {
+    "text": "parcel",
+    "start": 7.3,
+    "end": 7.64
+   },
+   {
+    "text": "to",
+    "start": 7.64,
+    "end": 7.92
+   },
+   {
+    "text": "be",
+    "start": 7.92,
+    "end": 8.06
+   },
+   {
+    "text": "stored",
+    "start": 8.06,
+    "end": 8.36
+   },
+   {
+    "text": "as",
+    "start": 8.36,
+    "end": 8.62
+   },
+   {
+    "text": "a",
+    "start": 8.62,
+    "end": 8.74
+   },
+   {
+    "text": "digital",
+    "start": 8.74,
+    "end": 8.98
+   },
+   {
+    "text": "boundary,",
+    "start": 8.98,
+    "end": 9.54
+   },
+   {
+    "text": "layered",
+    "start": 9.98,
+    "end": 10.32
+   },
+   {
+    "text": "with",
+    "start": 10.32,
+    "end": 10.52
+   },
+   {
+    "text": "cadastral",
+    "start": 10.52,
+    "end": 11.12
+   },
+   {
+    "text": "maps,",
+    "start": 11.12,
+    "end": 11.46
+   },
+   {
+    "text": "satellite",
+    "start": 12.04,
+    "end": 12.28
+   },
+   {
+    "text": "images,",
+    "start": 12.28,
+    "end": 12.82
+   },
+   {
+    "text": "and",
+    "start": 13.16,
+    "end": 13.24
+   },
+   {
+    "text": "asset",
+    "start": 13.24,
+    "end": 13.58
+   },
+   {
+    "text": "records,",
+    "start": 13.58,
+    "end": 14.08
+   },
+   {
+    "text": "all",
+    "start": 14.08,
+    "end": 14.62
+   },
+   {
+    "text": "in",
+    "start": 14.62,
+    "end": 14.8
+   },
+   {
+    "text": "one",
+    "start": 14.8,
+    "end": 15.02
+   },
+   {
+    "text": "place.",
+    "start": 15.02,
+    "end": 15.28
+   }
+  ]
+ },
+ "hs4": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "The third force is mobile technology. Today, a field officer can carry the map, the checklist, and the camera in a single tablet, and satellite positioning ties every observation to an exact location.",
+  "duration": 13.34,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "third",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "text": "force",
+    "start": 0.38,
+    "end": 0.74
+   },
+   {
+    "text": "is",
+    "start": 0.74,
+    "end": 0.98
+   },
+   {
+    "text": "mobile",
+    "start": 0.98,
+    "end": 1.3
+   },
+   {
+    "text": "technology.",
+    "start": 1.3,
+    "end": 2.04
+   },
+   {
+    "text": "Today,",
+    "start": 2.84,
+    "end": 3.12
+   },
+   {
+    "text": "a",
+    "start": 3.58,
+    "end": 3.7
+   },
+   {
+    "text": "field",
+    "start": 3.7,
+    "end": 3.96
+   },
+   {
+    "text": "officer",
+    "start": 3.96,
+    "end": 4.32
+   },
+   {
+    "text": "can",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "carry",
+    "start": 4.64,
+    "end": 4.92
+   },
+   {
+    "text": "the",
+    "start": 4.92,
+    "end": 5.1
+   },
+   {
+    "text": "map,",
+    "start": 5.1,
+    "end": 5.38
+   },
+   {
+    "text": "the",
+    "start": 5.8,
+    "end": 5.84
+   },
+   {
+    "text": "checklist,",
+    "start": 5.84,
+    "end": 6.24
+   },
+   {
+    "text": "and",
+    "start": 6.58,
+    "end": 6.74
+   },
+   {
+    "text": "the",
+    "start": 6.74,
+    "end": 6.84
+   },
+   {
+    "text": "camera",
+    "start": 6.84,
+    "end": 7.16
+   },
+   {
+    "text": "in",
+    "start": 7.16,
+    "end": 7.4
+   },
+   {
+    "text": "a",
+    "start": 7.4,
+    "end": 7.54
+   },
+   {
+    "text": "single",
+    "start": 7.54,
+    "end": 7.8
+   },
+   {
+    "text": "tablet,",
+    "start": 7.8,
+    "end": 8.26
+   },
+   {
+    "text": "and",
+    "start": 8.68,
+    "end": 8.92
+   },
+   {
+    "text": "satellite",
+    "start": 8.92,
+    "end": 9.42
+   },
+   {
+    "text": "positioning",
+    "start": 9.42,
+    "end": 10.02
+   },
+   {
+    "text": "ties",
+    "start": 10.02,
+    "end": 10.48
+   },
+   {
+    "text": "every",
+    "start": 10.48,
+    "end": 10.92
+   },
+   {
+    "text": "observation",
+    "start": 10.92,
+    "end": 11.54
+   },
+   {
+    "text": "to",
+    "start": 11.54,
+    "end": 12.0
+   },
+   {
+    "text": "an",
+    "start": 12.0,
+    "end": 12.1
+   },
+   {
+    "text": "exact",
+    "start": 12.1,
+    "end": 12.5
+   },
+   {
+    "text": "location.",
+    "start": 12.5,
+    "end": 12.96
+   }
+  ]
+ },
+ "hs5": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "The fourth force is digital documentation. Paper files can be lost, damaged, or hard to share. Digital records are time-stamped, searchable, and can be reviewed by many people at once.",
+  "duration": 12.425,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "fourth",
+    "start": 0.16,
+    "end": 0.38
+   },
+   {
+    "text": "force",
+    "start": 0.38,
+    "end": 0.7
+   },
+   {
+    "text": "is",
+    "start": 0.7,
+    "end": 1.0
+   },
+   {
+    "text": "digital",
+    "start": 1.0,
+    "end": 1.34
+   },
+   {
+    "text": "documentation.",
+    "start": 1.34,
+    "end": 2.18
+   },
+   {
+    "text": "Paper",
+    "start": 3.0,
+    "end": 3.18
+   },
+   {
+    "text": "files",
+    "start": 3.18,
+    "end": 3.58
+   },
+   {
+    "text": "can",
+    "start": 3.58,
+    "end": 3.86
+   },
+   {
+    "text": "be",
+    "start": 3.86,
+    "end": 4.0
+   },
+   {
+    "text": "lost,",
+    "start": 4.0,
+    "end": 4.36
+   },
+   {
+    "text": "damaged,",
+    "start": 4.7,
+    "end": 5.04
+   },
+   {
+    "text": "or",
+    "start": 5.4,
+    "end": 5.54
+   },
+   {
+    "text": "hard",
+    "start": 5.54,
+    "end": 5.86
+   },
+   {
+    "text": "to",
+    "start": 5.86,
+    "end": 6.06
+   },
+   {
+    "text": "share.",
+    "start": 6.06,
+    "end": 6.36
+   },
+   {
+    "text": "Digital",
+    "start": 7.16,
+    "end": 7.46
+   },
+   {
+    "text": "records",
+    "start": 7.46,
+    "end": 7.82
+   },
+   {
+    "text": "are",
+    "start": 7.82,
+    "end": 8.1
+   },
+   {
+    "text": "time-stamped,",
+    "start": 8.1,
+    "end": 9.34
+   },
+   {
+    "text": "searchable,",
+    "start": 9.34,
+    "end": 9.8
+   },
+   {
+    "text": "and",
+    "start": 10.14,
+    "end": 10.28
+   },
+   {
+    "text": "can",
+    "start": 10.28,
+    "end": 10.4
+   },
+   {
+    "text": "be",
+    "start": 10.4,
+    "end": 10.54
+   },
+   {
+    "text": "reviewed",
+    "start": 10.54,
+    "end": 10.88
+   },
+   {
+    "text": "by",
+    "start": 10.88,
+    "end": 11.14
+   },
+   {
+    "text": "many",
+    "start": 11.14,
+    "end": 11.38
+   },
+   {
+    "text": "people",
+    "start": 11.38,
+    "end": 11.72
+   },
+   {
+    "text": "at",
+    "start": 11.72,
+    "end": 11.9
+   },
+   {
+    "text": "once.",
+    "start": 11.9,
+    "end": 12.18
+   }
+  ]
+ },
+ "hs6": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "The fifth force is data integration. When field data flows directly into a central database, the organisation works from a single source of truth, instead of many separate spreadsheets.",
+  "duration": 11.561,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "fifth",
+    "start": 0.14,
+    "end": 0.34
+   },
+   {
+    "text": "force",
+    "start": 0.34,
+    "end": 0.72
+   },
+   {
+    "text": "is",
+    "start": 0.72,
+    "end": 1.06
+   },
+   {
+    "text": "data",
+    "start": 1.06,
+    "end": 1.36
+   },
+   {
+    "text": "integration.",
+    "start": 1.36,
+    "end": 2.02
+   },
+   {
+    "text": "When",
+    "start": 2.74,
+    "end": 2.9
+   },
+   {
+    "text": "field",
+    "start": 2.9,
+    "end": 3.22
+   },
+   {
+    "text": "data",
+    "start": 3.22,
+    "end": 3.58
+   },
+   {
+    "text": "flows",
+    "start": 3.58,
+    "end": 3.98
+   },
+   {
+    "text": "directly",
+    "start": 3.98,
+    "end": 4.48
+   },
+   {
+    "text": "into",
+    "start": 4.48,
+    "end": 4.86
+   },
+   {
+    "text": "a",
+    "start": 4.86,
+    "end": 5.02
+   },
+   {
+    "text": "central",
+    "start": 5.02,
+    "end": 5.4
+   },
+   {
+    "text": "database,",
+    "start": 5.4,
+    "end": 5.9
+   },
+   {
+    "text": "the",
+    "start": 6.52,
+    "end": 6.6
+   },
+   {
+    "text": "organisation",
+    "start": 6.6,
+    "end": 7.06
+   },
+   {
+    "text": "works",
+    "start": 7.06,
+    "end": 7.62
+   },
+   {
+    "text": "from",
+    "start": 7.62,
+    "end": 7.88
+   },
+   {
+    "text": "a",
+    "start": 7.88,
+    "end": 8.04
+   },
+   {
+    "text": "single",
+    "start": 8.04,
+    "end": 8.36
+   },
+   {
+    "text": "source",
+    "start": 8.36,
+    "end": 8.64
+   },
+   {
+    "text": "of",
+    "start": 8.64,
+    "end": 8.88
+   },
+   {
+    "text": "truth,",
+    "start": 8.88,
+    "end": 9.26
+   },
+   {
+    "text": "instead",
+    "start": 9.26,
+    "end": 9.92
+   },
+   {
+    "text": "of",
+    "start": 9.92,
+    "end": 10.08
+   },
+   {
+    "text": "many",
+    "start": 10.08,
+    "end": 10.34
+   },
+   {
+    "text": "separate",
+    "start": 10.34,
+    "end": 10.76
+   },
+   {
+    "text": "spreadsheets.",
+    "start": 10.76,
+    "end": 11.28
+   }
+  ]
+ },
+ "hs7": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "Together, these forces point to one goal: operational efficiency. Doing the same work faster, with fewer errors, and with less waste.",
+  "duration": 8.455,
+  "words": [
+   {
+    "text": "Together,",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "these",
+    "start": 0.34,
+    "end": 0.72
+   },
+   {
+    "text": "forces",
+    "start": 0.72,
+    "end": 1.14
+   },
+   {
+    "text": "point",
+    "start": 1.14,
+    "end": 1.44
+   },
+   {
+    "text": "to",
+    "start": 1.44,
+    "end": 1.66
+   },
+   {
+    "text": "one",
+    "start": 1.66,
+    "end": 1.82
+   },
+   {
+    "text": "goal:",
+    "start": 1.82,
+    "end": 2.18
+   },
+   {
+    "text": "operational",
+    "start": 2.98,
+    "end": 3.08
+   },
+   {
+    "text": "efficiency.",
+    "start": 3.08,
+    "end": 3.84
+   },
+   {
+    "text": "Doing",
+    "start": 4.46,
+    "end": 4.78
+   },
+   {
+    "text": "the",
+    "start": 4.78,
+    "end": 4.96
+   },
+   {
+    "text": "same",
+    "start": 4.96,
+    "end": 5.14
+   },
+   {
+    "text": "work",
+    "start": 5.14,
+    "end": 5.46
+   },
+   {
+    "text": "faster,",
+    "start": 5.46,
+    "end": 6.0
+   },
+   {
+    "text": "with",
+    "start": 6.0,
+    "end": 6.46
+   },
+   {
+    "text": "fewer",
+    "start": 6.46,
+    "end": 6.74
+   },
+   {
+    "text": "errors,",
+    "start": 6.74,
+    "end": 7.18
+   },
+   {
+    "text": "and",
+    "start": 7.18,
+    "end": 7.54
+   },
+   {
+    "text": "with",
+    "start": 7.54,
+    "end": 7.66
+   },
+   {
+    "text": "less",
+    "start": 7.66,
+    "end": 7.88
+   },
+   {
+    "text": "waste.",
+    "start": 7.88,
+    "end": 8.16
+   }
+  ]
+ },
+ "hs8": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "Now, compare this with how LHA was carried out before. Under the previous method, sites were listed from a master list, and work packages were assigned using Excel.",
+  "duration": 10.55,
+  "words": [
+   {
+    "text": "Now,",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "compare",
+    "start": 0.34,
+    "end": 0.86
+   },
+   {
+    "text": "this",
+    "start": 0.86,
+    "end": 1.12
+   },
+   {
+    "text": "with",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "text": "how",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "text": "LHA",
+    "start": 1.56,
+    "end": 2.2
+   },
+   {
+    "text": "was",
+    "start": 2.2,
+    "end": 2.46
+   },
+   {
+    "text": "carried",
+    "start": 2.46,
+    "end": 2.74
+   },
+   {
+    "text": "out",
+    "start": 2.74,
+    "end": 2.96
+   },
+   {
+    "text": "before.",
+    "start": 2.96,
+    "end": 3.34
+   },
+   {
+    "text": "Under",
+    "start": 4.12,
+    "end": 4.3
+   },
+   {
+    "text": "the",
+    "start": 4.3,
+    "end": 4.44
+   },
+   {
+    "text": "previous",
+    "start": 4.44,
+    "end": 4.8
+   },
+   {
+    "text": "method,",
+    "start": 4.8,
+    "end": 5.3
+   },
+   {
+    "text": "sites",
+    "start": 5.82,
+    "end": 5.92
+   },
+   {
+    "text": "were",
+    "start": 5.92,
+    "end": 6.18
+   },
+   {
+    "text": "listed",
+    "start": 6.18,
+    "end": 6.4
+   },
+   {
+    "text": "from",
+    "start": 6.4,
+    "end": 6.62
+   },
+   {
+    "text": "a",
+    "start": 6.62,
+    "end": 6.74
+   },
+   {
+    "text": "master",
+    "start": 6.74,
+    "end": 7.02
+   },
+   {
+    "text": "list,",
+    "start": 7.02,
+    "end": 7.4
+   },
+   {
+    "text": "and",
+    "start": 7.76,
+    "end": 7.94
+   },
+   {
+    "text": "work",
+    "start": 7.94,
+    "end": 8.16
+   },
+   {
+    "text": "packages",
+    "start": 8.16,
+    "end": 8.64
+   },
+   {
+    "text": "were",
+    "start": 8.64,
+    "end": 8.92
+   },
+   {
+    "text": "assigned",
+    "start": 8.92,
+    "end": 9.38
+   },
+   {
+    "text": "using",
+    "start": 9.38,
+    "end": 9.84
+   },
+   {
+    "text": "Excel.",
+    "start": 9.84,
+    "end": 10.24
+   }
+  ]
+ },
+ "hs9": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "Officers printed land grants and GIS maps, keyed coordinates manually into navigation apps, and filled in checklists. Later, maps, titles, checklists, and photos were compiled by hand into a report in Word or PDF.",
+  "duration": 15.514,
+  "words": [
+   {
+    "text": "Officers",
+    "start": 0.0,
+    "end": 0.5
+   },
+   {
+    "text": "printed",
+    "start": 0.5,
+    "end": 0.94
+   },
+   {
+    "text": "land",
+    "start": 0.94,
+    "end": 1.26
+   },
+   {
+    "text": "grants",
+    "start": 1.26,
+    "end": 1.66
+   },
+   {
+    "text": "and",
+    "start": 1.66,
+    "end": 1.9
+   },
+   {
+    "text": "GIS",
+    "start": 1.9,
+    "end": 2.46
+   },
+   {
+    "text": "maps,",
+    "start": 2.46,
+    "end": 2.88
+   },
+   {
+    "text": "keyed",
+    "start": 3.44,
+    "end": 4.26
+   },
+   {
+    "text": "coordinates",
+    "start": 4.26,
+    "end": 4.26
+   },
+   {
+    "text": "manually",
+    "start": 4.26,
+    "end": 4.66
+   },
+   {
+    "text": "into",
+    "start": 4.66,
+    "end": 4.98
+   },
+   {
+    "text": "navigation",
+    "start": 4.98,
+    "end": 5.4
+   },
+   {
+    "text": "apps,",
+    "start": 5.4,
+    "end": 5.94
+   },
+   {
+    "text": "and",
+    "start": 6.22,
+    "end": 6.46
+   },
+   {
+    "text": "filled",
+    "start": 6.46,
+    "end": 6.8
+   },
+   {
+    "text": "in",
+    "start": 6.8,
+    "end": 7.06
+   },
+   {
+    "text": "checklists.",
+    "start": 7.06,
+    "end": 7.56
+   },
+   {
+    "text": "Later,",
+    "start": 8.4,
+    "end": 8.68
+   },
+   {
+    "text": "maps,",
+    "start": 9.06,
+    "end": 9.38
+   },
+   {
+    "text": "titles,",
+    "start": 9.76,
+    "end": 10.18
+   },
+   {
+    "text": "checklists,",
+    "start": 10.52,
+    "end": 10.92
+   },
+   {
+    "text": "and",
+    "start": 11.14,
+    "end": 11.24
+   },
+   {
+    "text": "photos",
+    "start": 11.24,
+    "end": 11.62
+   },
+   {
+    "text": "were",
+    "start": 11.62,
+    "end": 11.88
+   },
+   {
+    "text": "compiled",
+    "start": 11.88,
+    "end": 12.32
+   },
+   {
+    "text": "by",
+    "start": 12.32,
+    "end": 12.56
+   },
+   {
+    "text": "hand",
+    "start": 12.56,
+    "end": 12.92
+   },
+   {
+    "text": "into",
+    "start": 12.92,
+    "end": 13.16
+   },
+   {
+    "text": "a",
+    "start": 13.16,
+    "end": 13.36
+   },
+   {
+    "text": "report",
+    "start": 13.36,
+    "end": 13.68
+   },
+   {
+    "text": "in",
+    "start": 13.68,
+    "end": 13.94
+   },
+   {
+    "text": "Word",
+    "start": 13.94,
+    "end": 14.28
+   },
+   {
+    "text": "or",
+    "start": 14.28,
+    "end": 14.7
+   },
+   {
+    "text": "PDF.",
+    "start": 14.7,
+    "end": 15.04
+   }
+  ]
+ },
+ "hs10": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "According to LMU-PSD's own project briefing, this created five implications: a time-consuming process, low productivity, waste in paper, printing, and man-hours, weak data integrity and process monitoring, and lower job satisfaction.",
+  "duration": 16.874,
+  "words": [
+   {
+    "text": "According",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "to",
+    "start": 0.32,
+    "end": 0.58
+   },
+   {
+    "text": "LMU-PSD's",
+    "start": 0.58,
+    "end": 1.7
+   },
+   {
+    "text": "own",
+    "start": 1.7,
+    "end": 1.88
+   },
+   {
+    "text": "project",
+    "start": 1.88,
+    "end": 2.34
+   },
+   {
+    "text": "briefing,",
+    "start": 2.34,
+    "end": 2.78
+   },
+   {
+    "text": "this",
+    "start": 3.38,
+    "end": 3.48
+   },
+   {
+    "text": "created",
+    "start": 3.48,
+    "end": 3.9
+   },
+   {
+    "text": "five",
+    "start": 3.9,
+    "end": 4.3
+   },
+   {
+    "text": "implications:",
+    "start": 4.3,
+    "end": 5.0
+   },
+   {
+    "text": "a",
+    "start": 5.88,
+    "end": 6.0
+   },
+   {
+    "text": "time-consuming",
+    "start": 6.0,
+    "end": 6.7
+   },
+   {
+    "text": "process,",
+    "start": 6.7,
+    "end": 7.34
+   },
+   {
+    "text": "low",
+    "start": 7.92,
+    "end": 8.08
+   },
+   {
+    "text": "productivity,",
+    "start": 8.08,
+    "end": 8.64
+   },
+   {
+    "text": "waste",
+    "start": 9.4,
+    "end": 9.58
+   },
+   {
+    "text": "in",
+    "start": 9.58,
+    "end": 9.86
+   },
+   {
+    "text": "paper,",
+    "start": 9.86,
+    "end": 10.26
+   },
+   {
+    "text": "printing,",
+    "start": 10.76,
+    "end": 10.92
+   },
+   {
+    "text": "and",
+    "start": 10.92,
+    "end": 11.22
+   },
+   {
+    "text": "man-hours,",
+    "start": 11.22,
+    "end": 12.42
+   },
+   {
+    "text": "weak",
+    "start": 12.42,
+    "end": 12.54
+   },
+   {
+    "text": "data",
+    "start": 12.54,
+    "end": 12.88
+   },
+   {
+    "text": "integrity",
+    "start": 12.88,
+    "end": 13.46
+   },
+   {
+    "text": "and",
+    "start": 13.46,
+    "end": 13.76
+   },
+   {
+    "text": "process",
+    "start": 13.76,
+    "end": 14.12
+   },
+   {
+    "text": "monitoring,",
+    "start": 14.12,
+    "end": 14.66
+   },
+   {
+    "text": "and",
+    "start": 15.1,
+    "end": 15.26
+   },
+   {
+    "text": "lower",
+    "start": 15.26,
+    "end": 15.58
+   },
+   {
+    "text": "job",
+    "start": 15.58,
+    "end": 15.94
+   },
+   {
+    "text": "satisfaction.",
+    "start": 15.94,
+    "end": 16.5
+   }
+  ]
+ },
+ "hs11": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "This is why land data collection is a strong candidate for digital transformation. The technology is mature, and the pain points are real.",
+  "duration": 9.173,
+  "words": [
+   {
+    "text": "This",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "is",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "text": "why",
+    "start": 0.48,
+    "end": 0.74
+   },
+   {
+    "text": "land",
+    "start": 0.74,
+    "end": 1.08
+   },
+   {
+    "text": "data",
+    "start": 1.08,
+    "end": 1.36
+   },
+   {
+    "text": "collection",
+    "start": 1.36,
+    "end": 1.88
+   },
+   {
+    "text": "is",
+    "start": 1.88,
+    "end": 2.28
+   },
+   {
+    "text": "a",
+    "start": 2.28,
+    "end": 2.56
+   },
+   {
+    "text": "strong",
+    "start": 2.56,
+    "end": 2.82
+   },
+   {
+    "text": "candidate",
+    "start": 2.82,
+    "end": 3.38
+   },
+   {
+    "text": "for",
+    "start": 3.38,
+    "end": 3.7
+   },
+   {
+    "text": "digital",
+    "start": 3.7,
+    "end": 4.08
+   },
+   {
+    "text": "transformation.",
+    "start": 4.08,
+    "end": 4.72
+   },
+   {
+    "text": "The",
+    "start": 5.68,
+    "end": 5.78
+   },
+   {
+    "text": "technology",
+    "start": 5.78,
+    "end": 6.18
+   },
+   {
+    "text": "is",
+    "start": 6.18,
+    "end": 6.64
+   },
+   {
+    "text": "mature,",
+    "start": 6.64,
+    "end": 7.12
+   },
+   {
+    "text": "and",
+    "start": 7.12,
+    "end": 7.74
+   },
+   {
+    "text": "the",
+    "start": 7.74,
+    "end": 7.84
+   },
+   {
+    "text": "pain",
+    "start": 7.84,
+    "end": 8.1
+   },
+   {
+    "text": "points",
+    "start": 8.1,
+    "end": 8.46
+   },
+   {
+    "text": "are",
+    "start": 8.46,
+    "end": 8.7
+   },
+   {
+    "text": "real.",
+    "start": 8.7,
+    "end": 8.94
+   }
+  ]
+ },
+ "q1a": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "Let's pause for a quick knowledge check. What is the biggest challenge in traditional land data collection? Take a moment to think.",
+  "duration": 7.432,
+  "words": [
+   {
+    "text": "Let's",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "pause",
+    "start": 0.34,
+    "end": 0.6
+   },
+   {
+    "text": "for",
+    "start": 0.6,
+    "end": 0.88
+   },
+   {
+    "text": "a",
+    "start": 0.88,
+    "end": 1.02
+   },
+   {
+    "text": "quick",
+    "start": 1.02,
+    "end": 1.24
+   },
+   {
+    "text": "knowledge",
+    "start": 1.24,
+    "end": 1.62
+   },
+   {
+    "text": "check.",
+    "start": 1.62,
+    "end": 2.02
+   },
+   {
+    "text": "What",
+    "start": 2.6,
+    "end": 2.72
+   },
+   {
+    "text": "is",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "text": "the",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "text": "biggest",
+    "start": 3.08,
+    "end": 3.36
+   },
+   {
+    "text": "challenge",
+    "start": 3.36,
+    "end": 3.86
+   },
+   {
+    "text": "in",
+    "start": 3.86,
+    "end": 4.16
+   },
+   {
+    "text": "traditional",
+    "start": 4.16,
+    "end": 4.56
+   },
+   {
+    "text": "land",
+    "start": 4.56,
+    "end": 4.9
+   },
+   {
+    "text": "data",
+    "start": 4.9,
+    "end": 5.2
+   },
+   {
+    "text": "collection?",
+    "start": 5.2,
+    "end": 5.6
+   },
+   {
+    "text": "Take",
+    "start": 6.32,
+    "end": 6.44
+   },
+   {
+    "text": "a",
+    "start": 6.44,
+    "end": 6.62
+   },
+   {
+    "text": "moment",
+    "start": 6.62,
+    "end": 6.78
+   },
+   {
+    "text": "to",
+    "start": 6.78,
+    "end": 7.06
+   },
+   {
+    "text": "think.",
+    "start": 7.06,
+    "end": 7.26
+   }
+  ]
+ },
+ "q1b": {
+  "scene": "s2",
+  "presenter": "P1",
+  "text": "The answer is B. Slow, manual, paper-based work that weakens data integrity.",
+  "duration": 5.217,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "answer",
+    "start": 0.12,
+    "end": 0.44
+   },
+   {
+    "text": "is",
+    "start": 0.44,
+    "end": 0.72
+   },
+   {
+    "text": "B.",
+    "start": 0.72,
+    "end": 0.98
+   },
+   {
+    "text": "Slow,",
+    "start": 1.76,
+    "end": 1.9
+   },
+   {
+    "text": "manual,",
+    "start": 1.9,
+    "end": 2.48
+   },
+   {
+    "text": "paper-based",
+    "start": 2.48,
+    "end": 3.1
+   },
+   {
+    "text": "work",
+    "start": 3.1,
+    "end": 3.46
+   },
+   {
+    "text": "that",
+    "start": 3.46,
+    "end": 3.72
+   },
+   {
+    "text": "weakens",
+    "start": 3.72,
+    "end": 4.28
+   },
+   {
+    "text": "data",
+    "start": 4.28,
+    "end": 4.54
+   },
+   {
+    "text": "integrity.",
+    "start": 4.54,
+    "end": 4.92
+   }
+  ]
+ },
+ "ia1": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "Thank you. I will now present the Internal Audit, which looks inside the organisation. What is the workflow today, who does what, and which tools are used?",
+  "duration": 10.455,
+  "words": [
+   {
+    "text": "Thank",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "you.",
+    "start": 0.28,
+    "end": 0.6
+   },
+   {
+    "text": "I",
+    "start": 0.84,
+    "end": 0.92
+   },
+   {
+    "text": "will",
+    "start": 0.92,
+    "end": 1.08
+   },
+   {
+    "text": "now",
+    "start": 1.08,
+    "end": 1.36
+   },
+   {
+    "text": "present",
+    "start": 1.36,
+    "end": 1.74
+   },
+   {
+    "text": "the",
+    "start": 1.74,
+    "end": 2.02
+   },
+   {
+    "text": "Internal",
+    "start": 2.02,
+    "end": 2.46
+   },
+   {
+    "text": "Audit,",
+    "start": 2.46,
+    "end": 2.98
+   },
+   {
+    "text": "which",
+    "start": 2.98,
+    "end": 3.3
+   },
+   {
+    "text": "looks",
+    "start": 3.3,
+    "end": 3.54
+   },
+   {
+    "text": "inside",
+    "start": 3.54,
+    "end": 4.12
+   },
+   {
+    "text": "the",
+    "start": 4.12,
+    "end": 4.34
+   },
+   {
+    "text": "organisation.",
+    "start": 4.34,
+    "end": 5.84
+   },
+   {
+    "text": "What",
+    "start": 5.84,
+    "end": 6.02
+   },
+   {
+    "text": "is",
+    "start": 6.02,
+    "end": 6.16
+   },
+   {
+    "text": "the",
+    "start": 6.16,
+    "end": 6.3
+   },
+   {
+    "text": "workflow",
+    "start": 6.3,
+    "end": 6.72
+   },
+   {
+    "text": "today,",
+    "start": 6.72,
+    "end": 7.22
+   },
+   {
+    "text": "who",
+    "start": 7.66,
+    "end": 7.82
+   },
+   {
+    "text": "does",
+    "start": 7.82,
+    "end": 8.1
+   },
+   {
+    "text": "what,",
+    "start": 8.1,
+    "end": 8.42
+   },
+   {
+    "text": "and",
+    "start": 8.92,
+    "end": 8.96
+   },
+   {
+    "text": "which",
+    "start": 8.96,
+    "end": 9.14
+   },
+   {
+    "text": "tools",
+    "start": 9.14,
+    "end": 9.52
+   },
+   {
+    "text": "are",
+    "start": 9.52,
+    "end": 9.82
+   },
+   {
+    "text": "used?",
+    "start": 9.82,
+    "end": 10.16
+   }
+  ]
+ },
+ "ia2": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "LHA at LMU-PSD can be described in six stages: planning and preparation, site inspection, data collection, data verification, reporting, and data management.",
+  "duration": 12.542,
+  "words": [
+   {
+    "text": "LHA",
+    "start": 0.0,
+    "end": 0.68
+   },
+   {
+    "text": "at",
+    "start": 0.68,
+    "end": 0.98
+   },
+   {
+    "text": "LMU-PSD",
+    "start": 0.98,
+    "end": 2.18
+   },
+   {
+    "text": "can",
+    "start": 2.18,
+    "end": 2.4
+   },
+   {
+    "text": "be",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "text": "described",
+    "start": 2.52,
+    "end": 3.02
+   },
+   {
+    "text": "in",
+    "start": 3.02,
+    "end": 3.36
+   },
+   {
+    "text": "six",
+    "start": 3.36,
+    "end": 3.62
+   },
+   {
+    "text": "stages:",
+    "start": 3.62,
+    "end": 4.24
+   },
+   {
+    "text": "planning",
+    "start": 5.16,
+    "end": 5.4
+   },
+   {
+    "text": "and",
+    "start": 5.4,
+    "end": 5.74
+   },
+   {
+    "text": "preparation,",
+    "start": 5.74,
+    "end": 6.24
+   },
+   {
+    "text": "site",
+    "start": 6.96,
+    "end": 7.14
+   },
+   {
+    "text": "inspection,",
+    "start": 7.14,
+    "end": 7.72
+   },
+   {
+    "text": "data",
+    "start": 8.16,
+    "end": 8.36
+   },
+   {
+    "text": "collection,",
+    "start": 8.36,
+    "end": 8.9
+   },
+   {
+    "text": "data",
+    "start": 9.34,
+    "end": 9.56
+   },
+   {
+    "text": "verification,",
+    "start": 9.56,
+    "end": 10.16
+   },
+   {
+    "text": "reporting,",
+    "start": 10.84,
+    "end": 11.24
+   },
+   {
+    "text": "and",
+    "start": 11.24,
+    "end": 11.6
+   },
+   {
+    "text": "data",
+    "start": 11.6,
+    "end": 11.88
+   },
+   {
+    "text": "management.",
+    "start": 11.88,
+    "end": 12.34
+   }
+  ]
+ },
+ "ia3": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "Stage one, planning and preparation. In a desktop study, the team works from a controlled master list for LHA nationwide, checks locations and documents against TNB GIS, and assigns work packages to field crews.",
+  "duration": 16.955,
+  "words": [
+   {
+    "text": "Stage",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "one,",
+    "start": 0.34,
+    "end": 1.28
+   },
+   {
+    "text": "planning",
+    "start": 1.28,
+    "end": 1.46
+   },
+   {
+    "text": "and",
+    "start": 1.46,
+    "end": 1.84
+   },
+   {
+    "text": "preparation.",
+    "start": 1.84,
+    "end": 2.64
+   },
+   {
+    "text": "In",
+    "start": 3.26,
+    "end": 3.3
+   },
+   {
+    "text": "a",
+    "start": 3.3,
+    "end": 3.48
+   },
+   {
+    "text": "desktop",
+    "start": 3.48,
+    "end": 3.78
+   },
+   {
+    "text": "study,",
+    "start": 3.78,
+    "end": 4.44
+   },
+   {
+    "text": "the",
+    "start": 4.84,
+    "end": 4.92
+   },
+   {
+    "text": "team",
+    "start": 4.92,
+    "end": 5.2
+   },
+   {
+    "text": "works",
+    "start": 5.2,
+    "end": 5.48
+   },
+   {
+    "text": "from",
+    "start": 5.48,
+    "end": 5.74
+   },
+   {
+    "text": "a",
+    "start": 5.74,
+    "end": 6.14
+   },
+   {
+    "text": "controlled",
+    "start": 6.14,
+    "end": 6.3
+   },
+   {
+    "text": "master",
+    "start": 6.3,
+    "end": 6.8
+   },
+   {
+    "text": "list",
+    "start": 6.8,
+    "end": 7.14
+   },
+   {
+    "text": "for",
+    "start": 7.14,
+    "end": 7.36
+   },
+   {
+    "text": "LHA",
+    "start": 7.36,
+    "end": 8.06
+   },
+   {
+    "text": "nationwide,",
+    "start": 8.06,
+    "end": 8.82
+   },
+   {
+    "text": "checks",
+    "start": 9.5,
+    "end": 9.8
+   },
+   {
+    "text": "locations",
+    "start": 9.8,
+    "end": 10.48
+   },
+   {
+    "text": "and",
+    "start": 10.48,
+    "end": 10.82
+   },
+   {
+    "text": "documents",
+    "start": 10.82,
+    "end": 11.36
+   },
+   {
+    "text": "against",
+    "start": 11.36,
+    "end": 11.76
+   },
+   {
+    "text": "TNB",
+    "start": 11.76,
+    "end": 12.5
+   },
+   {
+    "text": "GIS,",
+    "start": 12.5,
+    "end": 13.26
+   },
+   {
+    "text": "and",
+    "start": 13.98,
+    "end": 14.12
+   },
+   {
+    "text": "assigns",
+    "start": 14.12,
+    "end": 14.56
+   },
+   {
+    "text": "work",
+    "start": 14.56,
+    "end": 14.98
+   },
+   {
+    "text": "packages",
+    "start": 14.98,
+    "end": 15.56
+   },
+   {
+    "text": "to",
+    "start": 15.56,
+    "end": 15.9
+   },
+   {
+    "text": "field",
+    "start": 15.9,
+    "end": 16.26
+   },
+   {
+    "text": "crews.",
+    "start": 16.26,
+    "end": 16.62
+   }
+  ]
+ },
+ "ia4": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "The team also checks GIS layers, cadastral maps, and satellite or drone imagery, then prepares a cost-effective route plan to reach each parcel.",
+  "duration": 10.758,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "team",
+    "start": 0.16,
+    "end": 0.42
+   },
+   {
+    "text": "also",
+    "start": 0.42,
+    "end": 0.82
+   },
+   {
+    "text": "checks",
+    "start": 0.82,
+    "end": 1.2
+   },
+   {
+    "text": "GIS",
+    "start": 1.2,
+    "end": 1.9
+   },
+   {
+    "text": "layers,",
+    "start": 1.9,
+    "end": 2.42
+   },
+   {
+    "text": "cadastral",
+    "start": 3.18,
+    "end": 3.6
+   },
+   {
+    "text": "maps,",
+    "start": 3.6,
+    "end": 3.94
+   },
+   {
+    "text": "and",
+    "start": 4.4,
+    "end": 4.54
+   },
+   {
+    "text": "satellite",
+    "start": 4.54,
+    "end": 5.06
+   },
+   {
+    "text": "or",
+    "start": 5.06,
+    "end": 5.42
+   },
+   {
+    "text": "drone",
+    "start": 5.42,
+    "end": 5.8
+   },
+   {
+    "text": "imagery,",
+    "start": 5.8,
+    "end": 6.38
+   },
+   {
+    "text": "then",
+    "start": 6.96,
+    "end": 7.24
+   },
+   {
+    "text": "prepares",
+    "start": 7.24,
+    "end": 7.66
+   },
+   {
+    "text": "a",
+    "start": 7.66,
+    "end": 7.92
+   },
+   {
+    "text": "cost-effective",
+    "start": 7.92,
+    "end": 8.64
+   },
+   {
+    "text": "route",
+    "start": 8.64,
+    "end": 9.0
+   },
+   {
+    "text": "plan",
+    "start": 9.0,
+    "end": 9.4
+   },
+   {
+    "text": "to",
+    "start": 9.4,
+    "end": 9.6
+   },
+   {
+    "text": "reach",
+    "start": 9.6,
+    "end": 9.82
+   },
+   {
+    "text": "each",
+    "start": 9.82,
+    "end": 10.1
+   },
+   {
+    "text": "parcel.",
+    "start": 10.1,
+    "end": 10.46
+   }
+  ]
+ },
+ "ia5": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "Stage two, site inspection. Field crews navigate to TNB land, and physically inspect each parcel against a checklist.",
+  "duration": 8.951,
+  "words": [
+   {
+    "text": "Stage",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "two,",
+    "start": 0.32,
+    "end": 1.14
+   },
+   {
+    "text": "site",
+    "start": 1.14,
+    "end": 1.24
+   },
+   {
+    "text": "inspection.",
+    "start": 1.24,
+    "end": 1.86
+   },
+   {
+    "text": "Field",
+    "start": 2.76,
+    "end": 2.92
+   },
+   {
+    "text": "crews",
+    "start": 2.92,
+    "end": 3.28
+   },
+   {
+    "text": "navigate",
+    "start": 3.28,
+    "end": 3.92
+   },
+   {
+    "text": "to",
+    "start": 3.92,
+    "end": 4.18
+   },
+   {
+    "text": "TNB",
+    "start": 4.18,
+    "end": 4.86
+   },
+   {
+    "text": "land,",
+    "start": 4.86,
+    "end": 5.24
+   },
+   {
+    "text": "and",
+    "start": 5.24,
+    "end": 5.88
+   },
+   {
+    "text": "physically",
+    "start": 5.88,
+    "end": 6.22
+   },
+   {
+    "text": "inspect",
+    "start": 6.22,
+    "end": 6.82
+   },
+   {
+    "text": "each",
+    "start": 6.82,
+    "end": 7.16
+   },
+   {
+    "text": "parcel",
+    "start": 7.16,
+    "end": 7.66
+   },
+   {
+    "text": "against",
+    "start": 7.66,
+    "end": 8.0
+   },
+   {
+    "text": "a",
+    "start": 8.0,
+    "end": 8.2
+   },
+   {
+    "text": "checklist.",
+    "start": 8.2,
+    "end": 8.64
+   }
+  ]
+ },
+ "ia6": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "Stage three, data collection. Officers record locations and capture photos, drone images, or videos of any suspected encroachment. If necessary, they also interview nearby occupants or communities.",
+  "duration": 15.28,
+  "words": [
+   {
+    "text": "Stage",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "text": "three,",
+    "start": 0.38,
+    "end": 1.26
+   },
+   {
+    "text": "data",
+    "start": 1.26,
+    "end": 1.4
+   },
+   {
+    "text": "collection.",
+    "start": 1.4,
+    "end": 1.96
+   },
+   {
+    "text": "Officers",
+    "start": 3.16,
+    "end": 3.16
+   },
+   {
+    "text": "record",
+    "start": 3.16,
+    "end": 3.6
+   },
+   {
+    "text": "locations",
+    "start": 3.6,
+    "end": 4.48
+   },
+   {
+    "text": "and",
+    "start": 4.48,
+    "end": 4.8
+   },
+   {
+    "text": "capture",
+    "start": 4.8,
+    "end": 5.16
+   },
+   {
+    "text": "photos,",
+    "start": 5.16,
+    "end": 5.74
+   },
+   {
+    "text": "drone",
+    "start": 6.34,
+    "end": 6.5
+   },
+   {
+    "text": "images,",
+    "start": 6.5,
+    "end": 7.08
+   },
+   {
+    "text": "or",
+    "start": 7.62,
+    "end": 7.84
+   },
+   {
+    "text": "videos",
+    "start": 7.84,
+    "end": 8.3
+   },
+   {
+    "text": "of",
+    "start": 8.3,
+    "end": 8.58
+   },
+   {
+    "text": "any",
+    "start": 8.58,
+    "end": 8.88
+   },
+   {
+    "text": "suspected",
+    "start": 8.88,
+    "end": 9.46
+   },
+   {
+    "text": "encroachment.",
+    "start": 9.46,
+    "end": 10.18
+   },
+   {
+    "text": "If",
+    "start": 10.84,
+    "end": 11.06
+   },
+   {
+    "text": "necessary,",
+    "start": 11.06,
+    "end": 11.54
+   },
+   {
+    "text": "they",
+    "start": 11.9,
+    "end": 12.02
+   },
+   {
+    "text": "also",
+    "start": 12.02,
+    "end": 12.42
+   },
+   {
+    "text": "interview",
+    "start": 12.42,
+    "end": 12.88
+   },
+   {
+    "text": "nearby",
+    "start": 12.88,
+    "end": 13.42
+   },
+   {
+    "text": "occupants",
+    "start": 13.42,
+    "end": 14.02
+   },
+   {
+    "text": "or",
+    "start": 14.02,
+    "end": 14.38
+   },
+   {
+    "text": "communities.",
+    "start": 14.38,
+    "end": 14.86
+   }
+  ]
+ },
+ "ia7": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "Stage four, data verification. A quality control process checks that every LHA outcome follows TNB's standard, and identifies gaps for improvement.",
+  "duration": 11.466,
+  "words": [
+   {
+    "text": "Stage",
+    "start": 0.0,
+    "end": 0.42
+   },
+   {
+    "text": "four,",
+    "start": 0.42,
+    "end": 1.22
+   },
+   {
+    "text": "data",
+    "start": 1.22,
+    "end": 1.34
+   },
+   {
+    "text": "verification.",
+    "start": 1.34,
+    "end": 2.18
+   },
+   {
+    "text": "A",
+    "start": 2.88,
+    "end": 3.02
+   },
+   {
+    "text": "quality",
+    "start": 3.02,
+    "end": 3.32
+   },
+   {
+    "text": "control",
+    "start": 3.32,
+    "end": 3.82
+   },
+   {
+    "text": "process",
+    "start": 3.82,
+    "end": 4.4
+   },
+   {
+    "text": "checks",
+    "start": 4.4,
+    "end": 4.72
+   },
+   {
+    "text": "that",
+    "start": 4.72,
+    "end": 5.02
+   },
+   {
+    "text": "every",
+    "start": 5.02,
+    "end": 5.58
+   },
+   {
+    "text": "LHA",
+    "start": 5.58,
+    "end": 6.18
+   },
+   {
+    "text": "outcome",
+    "start": 6.18,
+    "end": 6.72
+   },
+   {
+    "text": "follows",
+    "start": 6.72,
+    "end": 7.36
+   },
+   {
+    "text": "TNB's",
+    "start": 7.36,
+    "end": 8.2
+   },
+   {
+    "text": "standard,",
+    "start": 8.2,
+    "end": 8.78
+   },
+   {
+    "text": "and",
+    "start": 8.78,
+    "end": 9.42
+   },
+   {
+    "text": "identifies",
+    "start": 9.42,
+    "end": 10.06
+   },
+   {
+    "text": "gaps",
+    "start": 10.06,
+    "end": 10.5
+   },
+   {
+    "text": "for",
+    "start": 10.5,
+    "end": 10.82
+   },
+   {
+    "text": "improvement.",
+    "start": 10.82,
+    "end": 11.22
+   }
+  ]
+ },
+ "ia8": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "Stage five, reporting. Findings, including maps, photos, and checklists, are finalised into a report based on a pre-defined template.",
+  "duration": 9.982,
+  "words": [
+   {
+    "text": "Stage",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "five,",
+    "start": 0.34,
+    "end": 1.46
+   },
+   {
+    "text": "reporting.",
+    "start": 1.46,
+    "end": 1.64
+   },
+   {
+    "text": "Findings,",
+    "start": 2.6,
+    "end": 3.02
+   },
+   {
+    "text": "including",
+    "start": 3.14,
+    "end": 3.48
+   },
+   {
+    "text": "maps,",
+    "start": 3.48,
+    "end": 3.92
+   },
+   {
+    "text": "photos,",
+    "start": 4.32,
+    "end": 4.66
+   },
+   {
+    "text": "and",
+    "start": 5.02,
+    "end": 5.06
+   },
+   {
+    "text": "checklists,",
+    "start": 5.06,
+    "end": 5.7
+   },
+   {
+    "text": "are",
+    "start": 5.7,
+    "end": 6.3
+   },
+   {
+    "text": "finalised",
+    "start": 6.3,
+    "end": 6.78
+   },
+   {
+    "text": "into",
+    "start": 6.78,
+    "end": 7.36
+   },
+   {
+    "text": "a",
+    "start": 7.36,
+    "end": 7.54
+   },
+   {
+    "text": "report",
+    "start": 7.54,
+    "end": 7.92
+   },
+   {
+    "text": "based",
+    "start": 7.92,
+    "end": 8.28
+   },
+   {
+    "text": "on",
+    "start": 8.28,
+    "end": 8.5
+   },
+   {
+    "text": "a",
+    "start": 8.5,
+    "end": 8.64
+   },
+   {
+    "text": "pre-defined",
+    "start": 8.64,
+    "end": 9.3
+   },
+   {
+    "text": "template.",
+    "start": 9.3,
+    "end": 9.72
+   }
+  ]
+ },
+ "ia9": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "And stage six, data management. Results are visualised in a dashboard for summary reporting, live updates, and monitoring.",
+  "duration": 8.798,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "stage",
+    "start": 0.18,
+    "end": 0.5
+   },
+   {
+    "text": "six,",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "text": "data",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "management.",
+    "start": 1.76,
+    "end": 2.4
+   },
+   {
+    "text": "Results",
+    "start": 3.22,
+    "end": 3.4
+   },
+   {
+    "text": "are",
+    "start": 3.4,
+    "end": 3.68
+   },
+   {
+    "text": "visualised",
+    "start": 3.68,
+    "end": 4.52
+   },
+   {
+    "text": "in",
+    "start": 4.52,
+    "end": 4.66
+   },
+   {
+    "text": "a",
+    "start": 4.66,
+    "end": 4.8
+   },
+   {
+    "text": "dashboard",
+    "start": 4.8,
+    "end": 5.28
+   },
+   {
+    "text": "for",
+    "start": 5.28,
+    "end": 5.6
+   },
+   {
+    "text": "summary",
+    "start": 5.6,
+    "end": 6.02
+   },
+   {
+    "text": "reporting,",
+    "start": 6.02,
+    "end": 6.66
+   },
+   {
+    "text": "live",
+    "start": 7.2,
+    "end": 7.42
+   },
+   {
+    "text": "updates,",
+    "start": 7.42,
+    "end": 7.88
+   },
+   {
+    "text": "and",
+    "start": 8.14,
+    "end": 8.16
+   },
+   {
+    "text": "monitoring.",
+    "start": 8.16,
+    "end": 8.52
+   }
+  ]
+ },
+ "ia10": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "In terms of roles, the workflow involves office users who assign and review work, field crews who collect data on site, and reviewers who carry out quality assurance.",
+  "duration": 11.743,
+  "words": [
+   {
+    "text": "In",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "terms",
+    "start": 0.18,
+    "end": 0.44
+   },
+   {
+    "text": "of",
+    "start": 0.44,
+    "end": 0.64
+   },
+   {
+    "text": "roles,",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "the",
+    "start": 1.62,
+    "end": 1.72
+   },
+   {
+    "text": "workflow",
+    "start": 1.72,
+    "end": 2.14
+   },
+   {
+    "text": "involves",
+    "start": 2.14,
+    "end": 2.76
+   },
+   {
+    "text": "office",
+    "start": 2.76,
+    "end": 3.2
+   },
+   {
+    "text": "users",
+    "start": 3.2,
+    "end": 3.7
+   },
+   {
+    "text": "who",
+    "start": 3.7,
+    "end": 3.94
+   },
+   {
+    "text": "assign",
+    "start": 3.94,
+    "end": 4.44
+   },
+   {
+    "text": "and",
+    "start": 4.44,
+    "end": 4.74
+   },
+   {
+    "text": "review",
+    "start": 4.74,
+    "end": 5.08
+   },
+   {
+    "text": "work,",
+    "start": 5.08,
+    "end": 5.48
+   },
+   {
+    "text": "field",
+    "start": 6.14,
+    "end": 6.42
+   },
+   {
+    "text": "crews",
+    "start": 6.42,
+    "end": 6.8
+   },
+   {
+    "text": "who",
+    "start": 6.8,
+    "end": 7.1
+   },
+   {
+    "text": "collect",
+    "start": 7.1,
+    "end": 7.4
+   },
+   {
+    "text": "data",
+    "start": 7.4,
+    "end": 7.76
+   },
+   {
+    "text": "on",
+    "start": 7.76,
+    "end": 8.0
+   },
+   {
+    "text": "site,",
+    "start": 8.0,
+    "end": 8.36
+   },
+   {
+    "text": "and",
+    "start": 8.8,
+    "end": 9.0
+   },
+   {
+    "text": "reviewers",
+    "start": 9.0,
+    "end": 9.4
+   },
+   {
+    "text": "who",
+    "start": 9.4,
+    "end": 9.84
+   },
+   {
+    "text": "carry",
+    "start": 9.84,
+    "end": 10.1
+   },
+   {
+    "text": "out",
+    "start": 10.1,
+    "end": 10.4
+   },
+   {
+    "text": "quality",
+    "start": 10.4,
+    "end": 10.88
+   },
+   {
+    "text": "assurance.",
+    "start": 10.88,
+    "end": 11.34
+   }
+  ]
+ },
+ "ia11": {
+  "scene": "s3",
+  "presenter": "P2",
+  "text": "The audit shows a clear strength. Since MoWA was introduced, most of these stages are already digital. But it also tells us where to look next: how well the systems connect, how data is checked, and how ready people are to use them.",
+  "duration": 16.601,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "audit",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "shows",
+    "start": 0.46,
+    "end": 0.82
+   },
+   {
+    "text": "a",
+    "start": 0.82,
+    "end": 1.02
+   },
+   {
+    "text": "clear",
+    "start": 1.02,
+    "end": 1.34
+   },
+   {
+    "text": "strength.",
+    "start": 1.34,
+    "end": 1.92
+   },
+   {
+    "text": "Since",
+    "start": 2.64,
+    "end": 2.78
+   },
+   {
+    "text": "MoWA",
+    "start": 2.78,
+    "end": 3.72
+   },
+   {
+    "text": "was",
+    "start": 3.72,
+    "end": 4.0
+   },
+   {
+    "text": "introduced,",
+    "start": 4.0,
+    "end": 4.62
+   },
+   {
+    "text": "most",
+    "start": 5.16,
+    "end": 5.3
+   },
+   {
+    "text": "of",
+    "start": 5.3,
+    "end": 5.5
+   },
+   {
+    "text": "these",
+    "start": 5.5,
+    "end": 5.7
+   },
+   {
+    "text": "stages",
+    "start": 5.7,
+    "end": 6.14
+   },
+   {
+    "text": "are",
+    "start": 6.14,
+    "end": 6.54
+   },
+   {
+    "text": "already",
+    "start": 6.54,
+    "end": 6.92
+   },
+   {
+    "text": "digital.",
+    "start": 6.92,
+    "end": 7.46
+   },
+   {
+    "text": "But",
+    "start": 8.1,
+    "end": 8.26
+   },
+   {
+    "text": "it",
+    "start": 8.26,
+    "end": 8.4
+   },
+   {
+    "text": "also",
+    "start": 8.4,
+    "end": 8.68
+   },
+   {
+    "text": "tells",
+    "start": 8.68,
+    "end": 9.1
+   },
+   {
+    "text": "us",
+    "start": 9.1,
+    "end": 9.36
+   },
+   {
+    "text": "where",
+    "start": 9.36,
+    "end": 9.54
+   },
+   {
+    "text": "to",
+    "start": 9.54,
+    "end": 9.72
+   },
+   {
+    "text": "look",
+    "start": 9.72,
+    "end": 9.9
+   },
+   {
+    "text": "next:",
+    "start": 9.9,
+    "end": 10.38
+   },
+   {
+    "text": "how",
+    "start": 10.78,
+    "end": 11.1
+   },
+   {
+    "text": "well",
+    "start": 11.1,
+    "end": 11.36
+   },
+   {
+    "text": "the",
+    "start": 11.36,
+    "end": 11.58
+   },
+   {
+    "text": "systems",
+    "start": 11.58,
+    "end": 11.94
+   },
+   {
+    "text": "connect,",
+    "start": 11.94,
+    "end": 12.42
+   },
+   {
+    "text": "how",
+    "start": 12.84,
+    "end": 13.04
+   },
+   {
+    "text": "data",
+    "start": 13.04,
+    "end": 13.52
+   },
+   {
+    "text": "is",
+    "start": 13.52,
+    "end": 13.76
+   },
+   {
+    "text": "checked,",
+    "start": 13.76,
+    "end": 14.14
+   },
+   {
+    "text": "and",
+    "start": 14.56,
+    "end": 14.68
+   },
+   {
+    "text": "how",
+    "start": 14.68,
+    "end": 14.9
+   },
+   {
+    "text": "ready",
+    "start": 14.9,
+    "end": 15.18
+   },
+   {
+    "text": "people",
+    "start": 15.18,
+    "end": 15.58
+   },
+   {
+    "text": "are",
+    "start": 15.58,
+    "end": 15.86
+   },
+   {
+    "text": "to",
+    "start": 15.86,
+    "end": 16.02
+   },
+   {
+    "text": "use",
+    "start": 16.02,
+    "end": 16.26
+   },
+   {
+    "text": "them.",
+    "start": 16.26,
+    "end": 16.52
+   }
+  ]
+ },
+ "es1": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "Let's look at the two digital systems selected for this case study.",
+  "duration": 4.08,
+  "words": [
+   {
+    "text": "Let's",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "text": "look",
+    "start": 0.38,
+    "end": 0.52
+   },
+   {
+    "text": "at",
+    "start": 0.52,
+    "end": 0.7
+   },
+   {
+    "text": "the",
+    "start": 0.7,
+    "end": 0.82
+   },
+   {
+    "text": "two",
+    "start": 0.82,
+    "end": 1.08
+   },
+   {
+    "text": "digital",
+    "start": 1.08,
+    "end": 1.48
+   },
+   {
+    "text": "systems",
+    "start": 1.48,
+    "end": 2.12
+   },
+   {
+    "text": "selected",
+    "start": 2.12,
+    "end": 2.72
+   },
+   {
+    "text": "for",
+    "start": 2.72,
+    "end": 3.08
+   },
+   {
+    "text": "this",
+    "start": 3.08,
+    "end": 3.3
+   },
+   {
+    "text": "case",
+    "start": 3.3,
+    "end": 3.5
+   },
+   {
+    "text": "study.",
+    "start": 3.5,
+    "end": 3.88
+   }
+  ]
+ },
+ "es2": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "The first is LMU-MoWA, the Mobile and Web Application. It was developed with Esri technology, and runs on ArcGIS Server, connected to TNB's existing spatial database.",
+  "duration": 14.685,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "first",
+    "start": 0.16,
+    "end": 0.52
+   },
+   {
+    "text": "is",
+    "start": 0.52,
+    "end": 0.8
+   },
+   {
+    "text": "LMU-MoWA,",
+    "start": 0.8,
+    "end": 3.0
+   },
+   {
+    "text": "the",
+    "start": 3.0,
+    "end": 3.2
+   },
+   {
+    "text": "Mobile",
+    "start": 3.2,
+    "end": 3.54
+   },
+   {
+    "text": "and",
+    "start": 3.54,
+    "end": 3.88
+   },
+   {
+    "text": "Web",
+    "start": 3.88,
+    "end": 4.1
+   },
+   {
+    "text": "Application.",
+    "start": 4.1,
+    "end": 4.64
+   },
+   {
+    "text": "It",
+    "start": 5.6,
+    "end": 5.7
+   },
+   {
+    "text": "was",
+    "start": 5.7,
+    "end": 5.82
+   },
+   {
+    "text": "developed",
+    "start": 5.82,
+    "end": 6.28
+   },
+   {
+    "text": "with",
+    "start": 6.28,
+    "end": 6.56
+   },
+   {
+    "text": "Esri",
+    "start": 6.56,
+    "end": 7.0
+   },
+   {
+    "text": "technology,",
+    "start": 7.0,
+    "end": 7.5
+   },
+   {
+    "text": "and",
+    "start": 8.01,
+    "end": 8.42
+   },
+   {
+    "text": "runs",
+    "start": 8.42,
+    "end": 8.74
+   },
+   {
+    "text": "on",
+    "start": 8.74,
+    "end": 9.12
+   },
+   {
+    "text": "ArcGIS",
+    "start": 9.12,
+    "end": 10.18
+   },
+   {
+    "text": "Server,",
+    "start": 10.18,
+    "end": 10.62
+   },
+   {
+    "text": "connected",
+    "start": 11.08,
+    "end": 11.38
+   },
+   {
+    "text": "to",
+    "start": 11.38,
+    "end": 11.72
+   },
+   {
+    "text": "TNB's",
+    "start": 11.72,
+    "end": 12.7
+   },
+   {
+    "text": "existing",
+    "start": 12.7,
+    "end": 13.26
+   },
+   {
+    "text": "spatial",
+    "start": 13.26,
+    "end": 13.78
+   },
+   {
+    "text": "database.",
+    "start": 13.78,
+    "end": 14.34
+   }
+  ]
+ },
+ "es3": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "The web application is used in the office. Its dashboard gives a visual summary of LHA progress and performance.",
+  "duration": 8.203,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "web",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "text": "application",
+    "start": 0.34,
+    "end": 0.92
+   },
+   {
+    "text": "is",
+    "start": 0.92,
+    "end": 1.38
+   },
+   {
+    "text": "used",
+    "start": 1.38,
+    "end": 1.76
+   },
+   {
+    "text": "in",
+    "start": 1.76,
+    "end": 2.0
+   },
+   {
+    "text": "the",
+    "start": 2.0,
+    "end": 2.14
+   },
+   {
+    "text": "office.",
+    "start": 2.14,
+    "end": 2.58
+   },
+   {
+    "text": "Its",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "dashboard",
+    "start": 3.44,
+    "end": 4.0
+   },
+   {
+    "text": "gives",
+    "start": 4.0,
+    "end": 4.34
+   },
+   {
+    "text": "a",
+    "start": 4.34,
+    "end": 4.56
+   },
+   {
+    "text": "visual",
+    "start": 4.56,
+    "end": 4.92
+   },
+   {
+    "text": "summary",
+    "start": 4.92,
+    "end": 5.46
+   },
+   {
+    "text": "of",
+    "start": 5.46,
+    "end": 5.8
+   },
+   {
+    "text": "LHA",
+    "start": 5.8,
+    "end": 6.4
+   },
+   {
+    "text": "progress",
+    "start": 6.4,
+    "end": 7.04
+   },
+   {
+    "text": "and",
+    "start": 7.04,
+    "end": 7.36
+   },
+   {
+    "text": "performance.",
+    "start": 7.36,
+    "end": 7.8
+   }
+  ]
+ },
+ "es4": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "Users can select, query, assign, and review work packages, and allocate new packages to field crews.",
+  "duration": 7.715,
+  "words": [
+   {
+    "text": "Users",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "can",
+    "start": 0.4,
+    "end": 0.76
+   },
+   {
+    "text": "select,",
+    "start": 0.76,
+    "end": 1.22
+   },
+   {
+    "text": "query,",
+    "start": 1.64,
+    "end": 1.88
+   },
+   {
+    "text": "assign,",
+    "start": 2.9,
+    "end": 2.9
+   },
+   {
+    "text": "and",
+    "start": 2.9,
+    "end": 3.24
+   },
+   {
+    "text": "review",
+    "start": 3.24,
+    "end": 3.52
+   },
+   {
+    "text": "work",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "packages,",
+    "start": 3.8,
+    "end": 4.38
+   },
+   {
+    "text": "and",
+    "start": 4.84,
+    "end": 5.1
+   },
+   {
+    "text": "allocate",
+    "start": 5.1,
+    "end": 5.54
+   },
+   {
+    "text": "new",
+    "start": 5.54,
+    "end": 5.88
+   },
+   {
+    "text": "packages",
+    "start": 5.88,
+    "end": 6.4
+   },
+   {
+    "text": "to",
+    "start": 6.4,
+    "end": 6.74
+   },
+   {
+    "text": "field",
+    "start": 6.74,
+    "end": 7.04
+   },
+   {
+    "text": "crews.",
+    "start": 7.04,
+    "end": 7.36
+   }
+  ]
+ },
+ "es5": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "It also manages user accounts and access, and generates reports automatically, using standard templates.",
+  "duration": 7.725,
+  "words": [
+   {
+    "text": "It",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "also",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "text": "manages",
+    "start": 0.56,
+    "end": 1.14
+   },
+   {
+    "text": "user",
+    "start": 1.14,
+    "end": 1.58
+   },
+   {
+    "text": "accounts",
+    "start": 1.58,
+    "end": 2.04
+   },
+   {
+    "text": "and",
+    "start": 2.04,
+    "end": 2.3
+   },
+   {
+    "text": "access,",
+    "start": 2.3,
+    "end": 2.84
+   },
+   {
+    "text": "and",
+    "start": 3.5,
+    "end": 3.6
+   },
+   {
+    "text": "generates",
+    "start": 3.6,
+    "end": 4.1
+   },
+   {
+    "text": "reports",
+    "start": 4.1,
+    "end": 4.7
+   },
+   {
+    "text": "automatically,",
+    "start": 4.7,
+    "end": 5.44
+   },
+   {
+    "text": "using",
+    "start": 6.08,
+    "end": 6.4
+   },
+   {
+    "text": "standard",
+    "start": 6.4,
+    "end": 6.92
+   },
+   {
+    "text": "templates.",
+    "start": 6.92,
+    "end": 7.36
+   }
+  ]
+ },
+ "es6": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "The mobile application is used in the field. It shows TNB land as a GIS map, with each assigned parcel clearly outlined.",
+  "duration": 9.669,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "mobile",
+    "start": 0.12,
+    "end": 0.42
+   },
+   {
+    "text": "application",
+    "start": 0.42,
+    "end": 1.0
+   },
+   {
+    "text": "is",
+    "start": 1.0,
+    "end": 1.34
+   },
+   {
+    "text": "used",
+    "start": 1.34,
+    "end": 1.66
+   },
+   {
+    "text": "in",
+    "start": 1.66,
+    "end": 1.86
+   },
+   {
+    "text": "the",
+    "start": 1.86,
+    "end": 2.0
+   },
+   {
+    "text": "field.",
+    "start": 2.0,
+    "end": 2.4
+   },
+   {
+    "text": "It",
+    "start": 3.1,
+    "end": 3.16
+   },
+   {
+    "text": "shows",
+    "start": 3.16,
+    "end": 3.5
+   },
+   {
+    "text": "TNB",
+    "start": 3.5,
+    "end": 4.26
+   },
+   {
+    "text": "land",
+    "start": 4.26,
+    "end": 4.64
+   },
+   {
+    "text": "as",
+    "start": 4.64,
+    "end": 4.94
+   },
+   {
+    "text": "a",
+    "start": 4.94,
+    "end": 5.12
+   },
+   {
+    "text": "GIS",
+    "start": 5.12,
+    "end": 5.82
+   },
+   {
+    "text": "map,",
+    "start": 5.82,
+    "end": 6.22
+   },
+   {
+    "text": "with",
+    "start": 6.54,
+    "end": 6.84
+   },
+   {
+    "text": "each",
+    "start": 6.84,
+    "end": 7.18
+   },
+   {
+    "text": "assigned",
+    "start": 7.18,
+    "end": 7.72
+   },
+   {
+    "text": "parcel",
+    "start": 7.72,
+    "end": 8.28
+   },
+   {
+    "text": "clearly",
+    "start": 8.28,
+    "end": 8.78
+   },
+   {
+    "text": "outlined.",
+    "start": 8.78,
+    "end": 9.36
+   }
+  ]
+ },
+ "es7": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "A navigation feature helps the field crew reach the site, and a digital checklist replaces the paper form during the assessment. An audit trail also records each user's log-in history.",
+  "duration": 12.856,
+  "words": [
+   {
+    "text": "A",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "navigation",
+    "start": 0.16,
+    "end": 0.66
+   },
+   {
+    "text": "feature",
+    "start": 0.66,
+    "end": 1.26
+   },
+   {
+    "text": "helps",
+    "start": 1.26,
+    "end": 1.74
+   },
+   {
+    "text": "the",
+    "start": 1.74,
+    "end": 2.02
+   },
+   {
+    "text": "field",
+    "start": 2.02,
+    "end": 2.3
+   },
+   {
+    "text": "crew",
+    "start": 2.3,
+    "end": 2.6
+   },
+   {
+    "text": "reach",
+    "start": 2.6,
+    "end": 2.96
+   },
+   {
+    "text": "the",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "site,",
+    "start": 3.2,
+    "end": 3.54
+   },
+   {
+    "text": "and",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "text": "a",
+    "start": 4.16,
+    "end": 4.32
+   },
+   {
+    "text": "digital",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "checklist",
+    "start": 4.64,
+    "end": 5.24
+   },
+   {
+    "text": "replaces",
+    "start": 5.24,
+    "end": 6.04
+   },
+   {
+    "text": "the",
+    "start": 6.04,
+    "end": 6.28
+   },
+   {
+    "text": "paper",
+    "start": 6.28,
+    "end": 6.64
+   },
+   {
+    "text": "form",
+    "start": 6.64,
+    "end": 7.04
+   },
+   {
+    "text": "during",
+    "start": 7.04,
+    "end": 7.38
+   },
+   {
+    "text": "the",
+    "start": 7.38,
+    "end": 7.6
+   },
+   {
+    "text": "assessment.",
+    "start": 7.6,
+    "end": 8.14
+   },
+   {
+    "text": "An",
+    "start": 8.9,
+    "end": 9.0
+   },
+   {
+    "text": "audit",
+    "start": 9.0,
+    "end": 9.38
+   },
+   {
+    "text": "trail",
+    "start": 9.38,
+    "end": 9.76
+   },
+   {
+    "text": "also",
+    "start": 9.76,
+    "end": 10.24
+   },
+   {
+    "text": "records",
+    "start": 10.24,
+    "end": 10.68
+   },
+   {
+    "text": "each",
+    "start": 10.68,
+    "end": 11.06
+   },
+   {
+    "text": "user's",
+    "start": 11.06,
+    "end": 11.72
+   },
+   {
+    "text": "log-in",
+    "start": 11.72,
+    "end": 12.08
+   },
+   {
+    "text": "history.",
+    "start": 12.08,
+    "end": 12.52
+   }
+  ]
+ },
+ "es8": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "According to the project briefing, the mobile forms can also work offline, and synchronise when the connection returns. That matters for rural substations and transmission corridors.",
+  "duration": 12.229,
+  "words": [
+   {
+    "text": "According",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "to",
+    "start": 0.34,
+    "end": 0.58
+   },
+   {
+    "text": "the",
+    "start": 0.58,
+    "end": 0.68
+   },
+   {
+    "text": "project",
+    "start": 0.68,
+    "end": 1.12
+   },
+   {
+    "text": "briefing,",
+    "start": 1.12,
+    "end": 1.56
+   },
+   {
+    "text": "the",
+    "start": 2.24,
+    "end": 2.28
+   },
+   {
+    "text": "mobile",
+    "start": 2.28,
+    "end": 2.6
+   },
+   {
+    "text": "forms",
+    "start": 2.6,
+    "end": 3.12
+   },
+   {
+    "text": "can",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "text": "also",
+    "start": 3.32,
+    "end": 3.72
+   },
+   {
+    "text": "work",
+    "start": 3.72,
+    "end": 4.0
+   },
+   {
+    "text": "offline,",
+    "start": 4.0,
+    "end": 4.6
+   },
+   {
+    "text": "and",
+    "start": 4.6,
+    "end": 5.34
+   },
+   {
+    "text": "synchronise",
+    "start": 5.34,
+    "end": 6.18
+   },
+   {
+    "text": "when",
+    "start": 6.18,
+    "end": 6.34
+   },
+   {
+    "text": "the",
+    "start": 6.34,
+    "end": 6.48
+   },
+   {
+    "text": "connection",
+    "start": 6.48,
+    "end": 6.82
+   },
+   {
+    "text": "returns.",
+    "start": 6.82,
+    "end": 7.56
+   },
+   {
+    "text": "That",
+    "start": 8.32,
+    "end": 8.54
+   },
+   {
+    "text": "matters",
+    "start": 8.54,
+    "end": 8.94
+   },
+   {
+    "text": "for",
+    "start": 8.94,
+    "end": 9.22
+   },
+   {
+    "text": "rural",
+    "start": 9.22,
+    "end": 9.68
+   },
+   {
+    "text": "substations",
+    "start": 9.68,
+    "end": 10.44
+   },
+   {
+    "text": "and",
+    "start": 10.44,
+    "end": 10.74
+   },
+   {
+    "text": "transmission",
+    "start": 10.74,
+    "end": 11.26
+   },
+   {
+    "text": "corridors.",
+    "start": 11.26,
+    "end": 11.86
+   }
+  ]
+ },
+ "es9": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "The second system is SmartView. In the LMU-MoWA architecture, SmartView, also called Lite Editor, sits on the Smallworld side of TNB's GIS core. LHA report details from MoWA are passed downstream and updated in the GIS core, where they can be viewed and referenced from the office.",
+  "duration": 22.774,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "second",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "text": "system",
+    "start": 0.4,
+    "end": 0.86
+   },
+   {
+    "text": "is",
+    "start": 0.86,
+    "end": 1.14
+   },
+   {
+    "text": "SmartView.",
+    "start": 1.14,
+    "end": 2.52
+   },
+   {
+    "text": "In",
+    "start": 2.52,
+    "end": 2.6
+   },
+   {
+    "text": "the",
+    "start": 2.6,
+    "end": 2.7
+   },
+   {
+    "text": "LMU-MoWA",
+    "start": 2.7,
+    "end": 4.14
+   },
+   {
+    "text": "architecture,",
+    "start": 4.14,
+    "end": 4.68
+   },
+   {
+    "text": "SmartView,",
+    "start": 4.68,
+    "end": 6.42
+   },
+   {
+    "text": "also",
+    "start": 6.42,
+    "end": 6.7
+   },
+   {
+    "text": "called",
+    "start": 6.7,
+    "end": 7.12
+   },
+   {
+    "text": "Lite",
+    "start": 7.12,
+    "end": 7.4
+   },
+   {
+    "text": "Editor,",
+    "start": 7.4,
+    "end": 7.84
+   },
+   {
+    "text": "sits",
+    "start": 8.22,
+    "end": 8.52
+   },
+   {
+    "text": "on",
+    "start": 8.52,
+    "end": 8.74
+   },
+   {
+    "text": "the",
+    "start": 8.74,
+    "end": 8.88
+   },
+   {
+    "text": "Smallworld",
+    "start": 8.88,
+    "end": 9.48
+   },
+   {
+    "text": "side",
+    "start": 9.48,
+    "end": 9.96
+   },
+   {
+    "text": "of",
+    "start": 9.96,
+    "end": 10.18
+   },
+   {
+    "text": "TNB's",
+    "start": 10.18,
+    "end": 11.08
+   },
+   {
+    "text": "GIS",
+    "start": 11.08,
+    "end": 11.72
+   },
+   {
+    "text": "core.",
+    "start": 11.72,
+    "end": 12.12
+   },
+   {
+    "text": "LHA",
+    "start": 13.14,
+    "end": 13.48
+   },
+   {
+    "text": "report",
+    "start": 13.48,
+    "end": 14.02
+   },
+   {
+    "text": "details",
+    "start": 14.02,
+    "end": 14.62
+   },
+   {
+    "text": "from",
+    "start": 14.62,
+    "end": 14.92
+   },
+   {
+    "text": "MoWA",
+    "start": 14.92,
+    "end": 15.86
+   },
+   {
+    "text": "are",
+    "start": 15.86,
+    "end": 16.16
+   },
+   {
+    "text": "passed",
+    "start": 16.16,
+    "end": 16.54
+   },
+   {
+    "text": "downstream",
+    "start": 16.54,
+    "end": 17.22
+   },
+   {
+    "text": "and",
+    "start": 17.22,
+    "end": 17.58
+   },
+   {
+    "text": "updated",
+    "start": 17.58,
+    "end": 18.04
+   },
+   {
+    "text": "in",
+    "start": 18.04,
+    "end": 18.3
+   },
+   {
+    "text": "the",
+    "start": 18.3,
+    "end": 18.44
+   },
+   {
+    "text": "GIS",
+    "start": 18.44,
+    "end": 19.06
+   },
+   {
+    "text": "core,",
+    "start": 19.06,
+    "end": 19.5
+   },
+   {
+    "text": "where",
+    "start": 19.88,
+    "end": 20.12
+   },
+   {
+    "text": "they",
+    "start": 20.12,
+    "end": 20.26
+   },
+   {
+    "text": "can",
+    "start": 20.26,
+    "end": 20.44
+   },
+   {
+    "text": "be",
+    "start": 20.44,
+    "end": 20.6
+   },
+   {
+    "text": "viewed",
+    "start": 20.6,
+    "end": 21.0
+   },
+   {
+    "text": "and",
+    "start": 21.0,
+    "end": 21.32
+   },
+   {
+    "text": "referenced",
+    "start": 21.32,
+    "end": 21.68
+   },
+   {
+    "text": "from",
+    "start": 21.68,
+    "end": 21.96
+   },
+   {
+    "text": "the",
+    "start": 21.96,
+    "end": 22.1
+   },
+   {
+    "text": "office.",
+    "start": 22.1,
+    "end": 22.5
+   }
+  ]
+ },
+ "es10": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "We do not have verified screenshots of SmartView, so it is shown here only as a labelled conceptual illustration, and we make no claims beyond its role in this architecture.",
+  "duration": 11.774,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "do",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "text": "not",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "text": "have",
+    "start": 0.44,
+    "end": 0.74
+   },
+   {
+    "text": "verified",
+    "start": 0.74,
+    "end": 1.46
+   },
+   {
+    "text": "screenshots",
+    "start": 1.46,
+    "end": 2.2
+   },
+   {
+    "text": "of",
+    "start": 2.2,
+    "end": 2.54
+   },
+   {
+    "text": "SmartView,",
+    "start": 2.54,
+    "end": 3.68
+   },
+   {
+    "text": "so",
+    "start": 3.68,
+    "end": 3.96
+   },
+   {
+    "text": "it",
+    "start": 3.96,
+    "end": 4.1
+   },
+   {
+    "text": "is",
+    "start": 4.1,
+    "end": 4.26
+   },
+   {
+    "text": "shown",
+    "start": 4.26,
+    "end": 4.5
+   },
+   {
+    "text": "here",
+    "start": 4.5,
+    "end": 4.78
+   },
+   {
+    "text": "only",
+    "start": 4.78,
+    "end": 5.16
+   },
+   {
+    "text": "as",
+    "start": 5.16,
+    "end": 5.54
+   },
+   {
+    "text": "a",
+    "start": 5.54,
+    "end": 5.68
+   },
+   {
+    "text": "labelled",
+    "start": 5.68,
+    "end": 6.14
+   },
+   {
+    "text": "conceptual",
+    "start": 6.14,
+    "end": 6.82
+   },
+   {
+    "text": "illustration,",
+    "start": 6.82,
+    "end": 7.52
+   },
+   {
+    "text": "and",
+    "start": 8.24,
+    "end": 8.46
+   },
+   {
+    "text": "we",
+    "start": 8.46,
+    "end": 8.58
+   },
+   {
+    "text": "make",
+    "start": 8.58,
+    "end": 8.76
+   },
+   {
+    "text": "no",
+    "start": 8.76,
+    "end": 9.04
+   },
+   {
+    "text": "claims",
+    "start": 9.04,
+    "end": 9.54
+   },
+   {
+    "text": "beyond",
+    "start": 9.54,
+    "end": 9.98
+   },
+   {
+    "text": "its",
+    "start": 9.98,
+    "end": 10.22
+   },
+   {
+    "text": "role",
+    "start": 10.22,
+    "end": 10.54
+   },
+   {
+    "text": "in",
+    "start": 10.54,
+    "end": 10.82
+   },
+   {
+    "text": "this",
+    "start": 10.82,
+    "end": 10.96
+   },
+   {
+    "text": "architecture.",
+    "start": 10.96,
+    "end": 11.44
+   }
+  ]
+ },
+ "es11": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "So what has MoWA achieved? LMU-PSD's briefing reports an overall eighty-three percent reduction in end-to-end process time, from about four point nine hours to zero point eight four hours per assessment.",
+  "duration": 15.718,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "what",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "text": "has",
+    "start": 0.42,
+    "end": 0.62
+   },
+   {
+    "text": "MoWA",
+    "start": 0.62,
+    "end": 1.46
+   },
+   {
+    "text": "achieved?",
+    "start": 1.46,
+    "end": 2.04
+   },
+   {
+    "text": "LMU-PSD's",
+    "start": 2.04,
+    "end": 4.14
+   },
+   {
+    "text": "briefing",
+    "start": 4.14,
+    "end": 4.54
+   },
+   {
+    "text": "reports",
+    "start": 4.54,
+    "end": 5.12
+   },
+   {
+    "text": "an",
+    "start": 5.12,
+    "end": 5.36
+   },
+   {
+    "text": "overall",
+    "start": 5.36,
+    "end": 5.98
+   },
+   {
+    "text": "eighty-three",
+    "start": 5.98,
+    "end": 6.61
+   },
+   {
+    "text": "percent",
+    "start": 6.61,
+    "end": 7.24
+   },
+   {
+    "text": "reduction",
+    "start": 7.24,
+    "end": 7.84
+   },
+   {
+    "text": "in",
+    "start": 7.84,
+    "end": 8.14
+   },
+   {
+    "text": "end-to-end",
+    "start": 8.14,
+    "end": 8.84
+   },
+   {
+    "text": "process",
+    "start": 8.84,
+    "end": 9.28
+   },
+   {
+    "text": "time,",
+    "start": 9.28,
+    "end": 9.84
+   },
+   {
+    "text": "from",
+    "start": 10.28,
+    "end": 10.52
+   },
+   {
+    "text": "about",
+    "start": 10.52,
+    "end": 10.82
+   },
+   {
+    "text": "four",
+    "start": 10.82,
+    "end": 11.213
+   },
+   {
+    "text": "point",
+    "start": 11.213,
+    "end": 11.607
+   },
+   {
+    "text": "nine",
+    "start": 11.607,
+    "end": 12.0
+   },
+   {
+    "text": "hours",
+    "start": 12.0,
+    "end": 12.46
+   },
+   {
+    "text": "to",
+    "start": 12.46,
+    "end": 12.88
+   },
+   {
+    "text": "zero",
+    "start": 12.88,
+    "end": 13.195
+   },
+   {
+    "text": "point",
+    "start": 13.195,
+    "end": 13.51
+   },
+   {
+    "text": "eight",
+    "start": 13.51,
+    "end": 13.825
+   },
+   {
+    "text": "four",
+    "start": 13.825,
+    "end": 14.14
+   },
+   {
+    "text": "hours",
+    "start": 14.14,
+    "end": 14.86
+   },
+   {
+    "text": "per",
+    "start": 14.86,
+    "end": 15.1
+   },
+   {
+    "text": "assessment.",
+    "start": 15.1,
+    "end": 15.46
+   }
+  ]
+ },
+ "es12": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "It also reports a zero printing policy that saved more than two hundred and twelve thousand pages across 2024 and 2025, and an increase from around two thousand five hundred to seven thousand parcels assessed per year. These are the organisation's own figures, presented as reported.",
+  "duration": 21.511,
+  "words": [
+   {
+    "text": "It",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "also",
+    "start": 0.12,
+    "end": 0.52
+   },
+   {
+    "text": "reports",
+    "start": 0.52,
+    "end": 1.04
+   },
+   {
+    "text": "a",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "text": "zero",
+    "start": 1.24,
+    "end": 1.64
+   },
+   {
+    "text": "printing",
+    "start": 1.64,
+    "end": 2.02
+   },
+   {
+    "text": "policy",
+    "start": 2.02,
+    "end": 2.64
+   },
+   {
+    "text": "that",
+    "start": 2.64,
+    "end": 3.16
+   },
+   {
+    "text": "saved",
+    "start": 3.16,
+    "end": 3.54
+   },
+   {
+    "text": "more",
+    "start": 3.54,
+    "end": 3.84
+   },
+   {
+    "text": "than",
+    "start": 3.84,
+    "end": 4.06
+   },
+   {
+    "text": "two",
+    "start": 4.06,
+    "end": 4.404
+   },
+   {
+    "text": "hundred",
+    "start": 4.404,
+    "end": 4.748
+   },
+   {
+    "text": "and",
+    "start": 4.748,
+    "end": 5.092
+   },
+   {
+    "text": "twelve",
+    "start": 5.092,
+    "end": 5.436
+   },
+   {
+    "text": "thousand",
+    "start": 5.436,
+    "end": 5.78
+   },
+   {
+    "text": "pages",
+    "start": 5.78,
+    "end": 6.36
+   },
+   {
+    "text": "across",
+    "start": 6.36,
+    "end": 7.08
+   },
+   {
+    "text": "2024",
+    "start": 7.08,
+    "end": 8.1
+   },
+   {
+    "text": "and",
+    "start": 8.42,
+    "end": 8.82
+   },
+   {
+    "text": "2025,",
+    "start": 8.82,
+    "end": 10.08
+   },
+   {
+    "text": "and",
+    "start": 10.74,
+    "end": 10.96
+   },
+   {
+    "text": "an",
+    "start": 10.96,
+    "end": 11.06
+   },
+   {
+    "text": "increase",
+    "start": 11.06,
+    "end": 11.44
+   },
+   {
+    "text": "from",
+    "start": 11.44,
+    "end": 11.72
+   },
+   {
+    "text": "around",
+    "start": 11.72,
+    "end": 12.04
+   },
+   {
+    "text": "two",
+    "start": 12.04,
+    "end": 12.35
+   },
+   {
+    "text": "thousand",
+    "start": 12.35,
+    "end": 12.66
+   },
+   {
+    "text": "five",
+    "start": 12.66,
+    "end": 12.97
+   },
+   {
+    "text": "hundred",
+    "start": 12.97,
+    "end": 13.28
+   },
+   {
+    "text": "to",
+    "start": 13.28,
+    "end": 14.0
+   },
+   {
+    "text": "seven",
+    "start": 14.0,
+    "end": 14.46
+   },
+   {
+    "text": "thousand",
+    "start": 14.46,
+    "end": 14.92
+   },
+   {
+    "text": "parcels",
+    "start": 14.92,
+    "end": 15.36
+   },
+   {
+    "text": "assessed",
+    "start": 15.36,
+    "end": 15.86
+   },
+   {
+    "text": "per",
+    "start": 15.86,
+    "end": 16.16
+   },
+   {
+    "text": "year.",
+    "start": 16.16,
+    "end": 16.52
+   },
+   {
+    "text": "These",
+    "start": 17.28,
+    "end": 17.62
+   },
+   {
+    "text": "are",
+    "start": 17.62,
+    "end": 17.78
+   },
+   {
+    "text": "the",
+    "start": 17.78,
+    "end": 17.94
+   },
+   {
+    "text": "organisation's",
+    "start": 17.94,
+    "end": 18.84
+   },
+   {
+    "text": "own",
+    "start": 18.84,
+    "end": 19.08
+   },
+   {
+    "text": "figures,",
+    "start": 19.08,
+    "end": 19.72
+   },
+   {
+    "text": "presented",
+    "start": 20.08,
+    "end": 20.52
+   },
+   {
+    "text": "as",
+    "start": 20.52,
+    "end": 20.84
+   },
+   {
+    "text": "reported.",
+    "start": 20.84,
+    "end": 21.32
+   }
+  ]
+ },
+ "q2a": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "Time for knowledge check number two. Which digital systems are selected in this TNB case study?",
+  "duration": 6.412,
+  "words": [
+   {
+    "text": "Time",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "for",
+    "start": 0.3,
+    "end": 0.52
+   },
+   {
+    "text": "knowledge",
+    "start": 0.52,
+    "end": 0.88
+   },
+   {
+    "text": "check",
+    "start": 0.88,
+    "end": 1.32
+   },
+   {
+    "text": "number",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "text": "two.",
+    "start": 1.56,
+    "end": 2.72
+   },
+   {
+    "text": "Which",
+    "start": 2.72,
+    "end": 2.84
+   },
+   {
+    "text": "digital",
+    "start": 2.84,
+    "end": 3.28
+   },
+   {
+    "text": "systems",
+    "start": 3.28,
+    "end": 3.8
+   },
+   {
+    "text": "are",
+    "start": 3.8,
+    "end": 4.08
+   },
+   {
+    "text": "selected",
+    "start": 4.08,
+    "end": 4.46
+   },
+   {
+    "text": "in",
+    "start": 4.46,
+    "end": 4.76
+   },
+   {
+    "text": "this",
+    "start": 4.76,
+    "end": 4.96
+   },
+   {
+    "text": "TNB",
+    "start": 4.96,
+    "end": 5.64
+   },
+   {
+    "text": "case",
+    "start": 5.64,
+    "end": 5.9
+   },
+   {
+    "text": "study?",
+    "start": 5.9,
+    "end": 6.28
+   }
+  ]
+ },
+ "q2b": {
+  "scene": "s4",
+  "presenter": "P2",
+  "text": "The answer is C. MoWA, the Mobile and Web Application, and SmartView.",
+  "duration": 4.983,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "answer",
+    "start": 0.14,
+    "end": 0.48
+   },
+   {
+    "text": "is",
+    "start": 0.48,
+    "end": 0.7
+   },
+   {
+    "text": "C.",
+    "start": 0.7,
+    "end": 1.02
+   },
+   {
+    "text": "MoWA,",
+    "start": 1.82,
+    "end": 2.22
+   },
+   {
+    "text": "the",
+    "start": 2.46,
+    "end": 2.54
+   },
+   {
+    "text": "Mobile",
+    "start": 2.54,
+    "end": 2.86
+   },
+   {
+    "text": "and",
+    "start": 2.86,
+    "end": 3.1
+   },
+   {
+    "text": "Web",
+    "start": 3.1,
+    "end": 3.3
+   },
+   {
+    "text": "Application,",
+    "start": 3.3,
+    "end": 3.78
+   },
+   {
+    "text": "and",
+    "start": 3.78,
+    "end": 4.356
+   },
+   {
+    "text": "SmartView.",
+    "start": 4.356,
+    "end": 4.933
+   }
+  ]
+ },
+ "nm1": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Thank you. I will now present New Model Generation, where we propose how the current model could be improved. Everything in this section is a proposal by our group. It does not describe features that already exist.",
+  "duration": 12.082,
+  "words": [
+   {
+    "text": "Thank",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "you.",
+    "start": 0.26,
+    "end": 0.54
+   },
+   {
+    "text": "I",
+    "start": 0.7,
+    "end": 0.84
+   },
+   {
+    "text": "will",
+    "start": 0.84,
+    "end": 0.94
+   },
+   {
+    "text": "now",
+    "start": 0.94,
+    "end": 1.16
+   },
+   {
+    "text": "present",
+    "start": 1.16,
+    "end": 1.44
+   },
+   {
+    "text": "New",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "Model",
+    "start": 1.76,
+    "end": 2.02
+   },
+   {
+    "text": "Generation,",
+    "start": 2.02,
+    "end": 2.54
+   },
+   {
+    "text": "where",
+    "start": 3.16,
+    "end": 3.32
+   },
+   {
+    "text": "we",
+    "start": 3.32,
+    "end": 3.48
+   },
+   {
+    "text": "propose",
+    "start": 3.48,
+    "end": 3.82
+   },
+   {
+    "text": "how",
+    "start": 3.82,
+    "end": 4.14
+   },
+   {
+    "text": "the",
+    "start": 4.14,
+    "end": 4.26
+   },
+   {
+    "text": "current",
+    "start": 4.26,
+    "end": 4.54
+   },
+   {
+    "text": "model",
+    "start": 4.54,
+    "end": 4.84
+   },
+   {
+    "text": "could",
+    "start": 4.84,
+    "end": 5.04
+   },
+   {
+    "text": "be",
+    "start": 5.04,
+    "end": 5.14
+   },
+   {
+    "text": "improved.",
+    "start": 5.14,
+    "end": 5.62
+   },
+   {
+    "text": "Everything",
+    "start": 6.38,
+    "end": 6.66
+   },
+   {
+    "text": "in",
+    "start": 6.66,
+    "end": 7.0
+   },
+   {
+    "text": "this",
+    "start": 7.0,
+    "end": 7.14
+   },
+   {
+    "text": "section",
+    "start": 7.14,
+    "end": 7.44
+   },
+   {
+    "text": "is",
+    "start": 7.44,
+    "end": 7.7
+   },
+   {
+    "text": "a",
+    "start": 7.7,
+    "end": 7.8
+   },
+   {
+    "text": "proposal",
+    "start": 7.8,
+    "end": 8.12
+   },
+   {
+    "text": "by",
+    "start": 8.12,
+    "end": 8.48
+   },
+   {
+    "text": "our",
+    "start": 8.48,
+    "end": 8.64
+   },
+   {
+    "text": "group.",
+    "start": 8.64,
+    "end": 8.88
+   },
+   {
+    "text": "It",
+    "start": 9.48,
+    "end": 9.62
+   },
+   {
+    "text": "does",
+    "start": 9.62,
+    "end": 9.74
+   },
+   {
+    "text": "not",
+    "start": 9.74,
+    "end": 9.92
+   },
+   {
+    "text": "describe",
+    "start": 9.92,
+    "end": 10.34
+   },
+   {
+    "text": "features",
+    "start": 10.34,
+    "end": 10.74
+   },
+   {
+    "text": "that",
+    "start": 10.74,
+    "end": 11.06
+   },
+   {
+    "text": "already",
+    "start": 11.06,
+    "end": 11.36
+   },
+   {
+    "text": "exist.",
+    "start": 11.36,
+    "end": 11.76
+   }
+  ]
+ },
+ "nm2": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Our starting point is simple. MoWA has already digitised the workflow. The next step is to make the data smarter, more connected, and easier to trust.",
+  "duration": 9.618,
+  "words": [
+   {
+    "text": "Our",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "starting",
+    "start": 0.16,
+    "end": 0.6
+   },
+   {
+    "text": "point",
+    "start": 0.6,
+    "end": 0.86
+   },
+   {
+    "text": "is",
+    "start": 0.86,
+    "end": 1.14
+   },
+   {
+    "text": "simple.",
+    "start": 1.14,
+    "end": 1.48
+   },
+   {
+    "text": "MoWA",
+    "start": 2.26,
+    "end": 2.82
+   },
+   {
+    "text": "has",
+    "start": 2.82,
+    "end": 3.04
+   },
+   {
+    "text": "already",
+    "start": 3.04,
+    "end": 3.34
+   },
+   {
+    "text": "digitised",
+    "start": 3.34,
+    "end": 4.0
+   },
+   {
+    "text": "the",
+    "start": 4.0,
+    "end": 4.14
+   },
+   {
+    "text": "workflow.",
+    "start": 4.14,
+    "end": 4.54
+   },
+   {
+    "text": "The",
+    "start": 5.16,
+    "end": 5.32
+   },
+   {
+    "text": "next",
+    "start": 5.32,
+    "end": 5.52
+   },
+   {
+    "text": "step",
+    "start": 5.52,
+    "end": 5.82
+   },
+   {
+    "text": "is",
+    "start": 5.82,
+    "end": 6.02
+   },
+   {
+    "text": "to",
+    "start": 6.02,
+    "end": 6.2
+   },
+   {
+    "text": "make",
+    "start": 6.2,
+    "end": 6.32
+   },
+   {
+    "text": "the",
+    "start": 6.32,
+    "end": 6.5
+   },
+   {
+    "text": "data",
+    "start": 6.5,
+    "end": 6.78
+   },
+   {
+    "text": "smarter,",
+    "start": 6.78,
+    "end": 7.22
+   },
+   {
+    "text": "more",
+    "start": 7.66,
+    "end": 7.86
+   },
+   {
+    "text": "connected,",
+    "start": 7.86,
+    "end": 8.22
+   },
+   {
+    "text": "and",
+    "start": 8.22,
+    "end": 8.56
+   },
+   {
+    "text": "easier",
+    "start": 8.56,
+    "end": 8.86
+   },
+   {
+    "text": "to",
+    "start": 8.86,
+    "end": 9.08
+   },
+   {
+    "text": "trust.",
+    "start": 9.08,
+    "end": 9.36
+   }
+  ]
+ },
+ "nm3": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Proposal one: standardised digital inspection forms. One controlled form library, with clear definitions for every field, so that every region records encroachment in the same way.",
+  "duration": 11.363,
+  "words": [
+   {
+    "text": "Proposal",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "one:",
+    "start": 0.48,
+    "end": 1.4
+   },
+   {
+    "text": "standardised",
+    "start": 1.4,
+    "end": 1.94
+   },
+   {
+    "text": "digital",
+    "start": 1.94,
+    "end": 2.34
+   },
+   {
+    "text": "inspection",
+    "start": 2.34,
+    "end": 2.84
+   },
+   {
+    "text": "forms.",
+    "start": 2.84,
+    "end": 3.46
+   },
+   {
+    "text": "One",
+    "start": 4.44,
+    "end": 4.54
+   },
+   {
+    "text": "controlled",
+    "start": 4.54,
+    "end": 4.94
+   },
+   {
+    "text": "form",
+    "start": 4.94,
+    "end": 5.3
+   },
+   {
+    "text": "library,",
+    "start": 5.3,
+    "end": 5.7
+   },
+   {
+    "text": "with",
+    "start": 5.7,
+    "end": 6.1
+   },
+   {
+    "text": "clear",
+    "start": 6.1,
+    "end": 6.34
+   },
+   {
+    "text": "definitions",
+    "start": 6.34,
+    "end": 6.8
+   },
+   {
+    "text": "for",
+    "start": 6.8,
+    "end": 7.2
+   },
+   {
+    "text": "every",
+    "start": 7.2,
+    "end": 7.5
+   },
+   {
+    "text": "field,",
+    "start": 7.5,
+    "end": 7.94
+   },
+   {
+    "text": "so",
+    "start": 8.24,
+    "end": 8.46
+   },
+   {
+    "text": "that",
+    "start": 8.46,
+    "end": 8.6
+   },
+   {
+    "text": "every",
+    "start": 8.6,
+    "end": 8.92
+   },
+   {
+    "text": "region",
+    "start": 8.92,
+    "end": 9.26
+   },
+   {
+    "text": "records",
+    "start": 9.26,
+    "end": 9.68
+   },
+   {
+    "text": "encroachment",
+    "start": 9.68,
+    "end": 10.38
+   },
+   {
+    "text": "in",
+    "start": 10.38,
+    "end": 10.62
+   },
+   {
+    "text": "the",
+    "start": 10.62,
+    "end": 10.76
+   },
+   {
+    "text": "same",
+    "start": 10.76,
+    "end": 10.94
+   },
+   {
+    "text": "way.",
+    "start": 10.94,
+    "end": 11.24
+   }
+  ]
+ },
+ "nm4": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Proposal two: improved data integration. In the current architecture, the Esri environment uses existing shapefile data from the Smallworld GIS core, and sends reports back downstream. We propose a more automated, scheduled integration, so both sides stay aligned with less manual handling.",
+  "duration": 18.163,
+  "words": [
+   {
+    "text": "Proposal",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "two:",
+    "start": 0.44,
+    "end": 1.2
+   },
+   {
+    "text": "improved",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "text": "data",
+    "start": 1.56,
+    "end": 1.88
+   },
+   {
+    "text": "integration.",
+    "start": 1.88,
+    "end": 2.6
+   },
+   {
+    "text": "In",
+    "start": 3.38,
+    "end": 3.6
+   },
+   {
+    "text": "the",
+    "start": 3.6,
+    "end": 3.72
+   },
+   {
+    "text": "current",
+    "start": 3.72,
+    "end": 4.0
+   },
+   {
+    "text": "architecture,",
+    "start": 4.0,
+    "end": 4.66
+   },
+   {
+    "text": "the",
+    "start": 5.02,
+    "end": 5.08
+   },
+   {
+    "text": "Esri",
+    "start": 5.08,
+    "end": 5.4
+   },
+   {
+    "text": "environment",
+    "start": 5.4,
+    "end": 5.86
+   },
+   {
+    "text": "uses",
+    "start": 5.86,
+    "end": 6.26
+   },
+   {
+    "text": "existing",
+    "start": 6.26,
+    "end": 6.82
+   },
+   {
+    "text": "shapefile",
+    "start": 6.82,
+    "end": 7.3
+   },
+   {
+    "text": "data",
+    "start": 7.3,
+    "end": 7.64
+   },
+   {
+    "text": "from",
+    "start": 7.64,
+    "end": 7.92
+   },
+   {
+    "text": "the",
+    "start": 7.92,
+    "end": 8.08
+   },
+   {
+    "text": "Smallworld",
+    "start": 8.08,
+    "end": 8.56
+   },
+   {
+    "text": "GIS",
+    "start": 8.56,
+    "end": 9.18
+   },
+   {
+    "text": "core,",
+    "start": 9.18,
+    "end": 9.5
+   },
+   {
+    "text": "and",
+    "start": 9.5,
+    "end": 10.1
+   },
+   {
+    "text": "sends",
+    "start": 10.1,
+    "end": 10.36
+   },
+   {
+    "text": "reports",
+    "start": 10.36,
+    "end": 10.74
+   },
+   {
+    "text": "back",
+    "start": 10.74,
+    "end": 11.08
+   },
+   {
+    "text": "downstream.",
+    "start": 11.08,
+    "end": 11.56
+   },
+   {
+    "text": "We",
+    "start": 12.38,
+    "end": 12.48
+   },
+   {
+    "text": "propose",
+    "start": 12.48,
+    "end": 12.78
+   },
+   {
+    "text": "a",
+    "start": 12.78,
+    "end": 12.98
+   },
+   {
+    "text": "more",
+    "start": 12.98,
+    "end": 13.12
+   },
+   {
+    "text": "automated,",
+    "start": 13.12,
+    "end": 13.72
+   },
+   {
+    "text": "scheduled",
+    "start": 13.72,
+    "end": 14.12
+   },
+   {
+    "text": "integration,",
+    "start": 14.12,
+    "end": 14.82
+   },
+   {
+    "text": "so",
+    "start": 15.2,
+    "end": 15.44
+   },
+   {
+    "text": "both",
+    "start": 15.44,
+    "end": 15.68
+   },
+   {
+    "text": "sides",
+    "start": 15.68,
+    "end": 15.98
+   },
+   {
+    "text": "stay",
+    "start": 15.98,
+    "end": 16.3
+   },
+   {
+    "text": "aligned",
+    "start": 16.3,
+    "end": 16.64
+   },
+   {
+    "text": "with",
+    "start": 16.64,
+    "end": 16.94
+   },
+   {
+    "text": "less",
+    "start": 16.94,
+    "end": 17.2
+   },
+   {
+    "text": "manual",
+    "start": 17.2,
+    "end": 17.58
+   },
+   {
+    "text": "handling.",
+    "start": 17.58,
+    "end": 17.98
+   }
+  ]
+ },
+ "nm5": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Proposal three: stronger GPS coordinate recording. Each observation would store its accuracy reading, and the form would warn the officer when the signal is too weak.",
+  "duration": 9.648,
+  "words": [
+   {
+    "text": "Proposal",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "three:",
+    "start": 0.44,
+    "end": 1.64
+   },
+   {
+    "text": "stronger",
+    "start": 1.64,
+    "end": 1.64
+   },
+   {
+    "text": "GPS",
+    "start": 1.64,
+    "end": 2.24
+   },
+   {
+    "text": "coordinate",
+    "start": 2.24,
+    "end": 2.72
+   },
+   {
+    "text": "recording.",
+    "start": 2.72,
+    "end": 3.38
+   },
+   {
+    "text": "Each",
+    "start": 4.22,
+    "end": 4.4
+   },
+   {
+    "text": "observation",
+    "start": 4.4,
+    "end": 4.92
+   },
+   {
+    "text": "would",
+    "start": 4.92,
+    "end": 5.24
+   },
+   {
+    "text": "store",
+    "start": 5.24,
+    "end": 5.54
+   },
+   {
+    "text": "its",
+    "start": 5.54,
+    "end": 5.7
+   },
+   {
+    "text": "accuracy",
+    "start": 5.7,
+    "end": 6.0
+   },
+   {
+    "text": "reading,",
+    "start": 6.0,
+    "end": 6.42
+   },
+   {
+    "text": "and",
+    "start": 6.42,
+    "end": 6.86
+   },
+   {
+    "text": "the",
+    "start": 6.86,
+    "end": 6.98
+   },
+   {
+    "text": "form",
+    "start": 6.98,
+    "end": 7.22
+   },
+   {
+    "text": "would",
+    "start": 7.22,
+    "end": 7.4
+   },
+   {
+    "text": "warn",
+    "start": 7.4,
+    "end": 7.62
+   },
+   {
+    "text": "the",
+    "start": 7.62,
+    "end": 7.74
+   },
+   {
+    "text": "officer",
+    "start": 7.74,
+    "end": 8.04
+   },
+   {
+    "text": "when",
+    "start": 8.04,
+    "end": 8.34
+   },
+   {
+    "text": "the",
+    "start": 8.34,
+    "end": 8.48
+   },
+   {
+    "text": "signal",
+    "start": 8.48,
+    "end": 8.72
+   },
+   {
+    "text": "is",
+    "start": 8.72,
+    "end": 9.0
+   },
+   {
+    "text": "too",
+    "start": 9.0,
+    "end": 9.2
+   },
+   {
+    "text": "weak.",
+    "start": 9.2,
+    "end": 9.44
+   }
+  ]
+ },
+ "nm6": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Proposal four: smarter photo attachment. Each photo would be linked to the parcel and the checklist item it proves, with its location and time preserved.",
+  "duration": 9.145,
+  "words": [
+   {
+    "text": "Proposal",
+    "start": 0.0,
+    "end": 0.46
+   },
+   {
+    "text": "four:",
+    "start": 0.46,
+    "end": 1.4
+   },
+   {
+    "text": "smarter",
+    "start": 1.4,
+    "end": 1.66
+   },
+   {
+    "text": "photo",
+    "start": 1.66,
+    "end": 1.94
+   },
+   {
+    "text": "attachment.",
+    "start": 1.94,
+    "end": 2.6
+   },
+   {
+    "text": "Each",
+    "start": 3.5,
+    "end": 3.68
+   },
+   {
+    "text": "photo",
+    "start": 3.68,
+    "end": 4.02
+   },
+   {
+    "text": "would",
+    "start": 4.02,
+    "end": 4.26
+   },
+   {
+    "text": "be",
+    "start": 4.26,
+    "end": 4.38
+   },
+   {
+    "text": "linked",
+    "start": 4.38,
+    "end": 4.56
+   },
+   {
+    "text": "to",
+    "start": 4.56,
+    "end": 4.74
+   },
+   {
+    "text": "the",
+    "start": 4.74,
+    "end": 4.84
+   },
+   {
+    "text": "parcel",
+    "start": 4.84,
+    "end": 5.12
+   },
+   {
+    "text": "and",
+    "start": 5.12,
+    "end": 5.4
+   },
+   {
+    "text": "the",
+    "start": 5.4,
+    "end": 5.54
+   },
+   {
+    "text": "checklist",
+    "start": 5.54,
+    "end": 5.82
+   },
+   {
+    "text": "item",
+    "start": 5.82,
+    "end": 6.22
+   },
+   {
+    "text": "it",
+    "start": 6.22,
+    "end": 6.38
+   },
+   {
+    "text": "proves,",
+    "start": 6.38,
+    "end": 6.78
+   },
+   {
+    "text": "with",
+    "start": 7.08,
+    "end": 7.24
+   },
+   {
+    "text": "its",
+    "start": 7.24,
+    "end": 7.38
+   },
+   {
+    "text": "location",
+    "start": 7.38,
+    "end": 7.86
+   },
+   {
+    "text": "and",
+    "start": 7.86,
+    "end": 8.14
+   },
+   {
+    "text": "time",
+    "start": 8.14,
+    "end": 8.4
+   },
+   {
+    "text": "preserved.",
+    "start": 8.4,
+    "end": 8.78
+   }
+  ]
+ },
+ "nm7": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "Proposal five: automated data validation. Before a record is submitted, rules would check for missing fields, missing photos, or a location outside the parcel boundary. Simple errors are caught in the field, not weeks later in review.",
+  "duration": 14.348,
+  "words": [
+   {
+    "text": "Proposal",
+    "start": 0.0,
+    "end": 0.42
+   },
+   {
+    "text": "five:",
+    "start": 0.42,
+    "end": 1.24
+   },
+   {
+    "text": "automated",
+    "start": 1.24,
+    "end": 1.58
+   },
+   {
+    "text": "data",
+    "start": 1.58,
+    "end": 1.98
+   },
+   {
+    "text": "validation.",
+    "start": 1.98,
+    "end": 2.66
+   },
+   {
+    "text": "Before",
+    "start": 3.4,
+    "end": 3.58
+   },
+   {
+    "text": "a",
+    "start": 3.58,
+    "end": 3.74
+   },
+   {
+    "text": "record",
+    "start": 3.74,
+    "end": 4.04
+   },
+   {
+    "text": "is",
+    "start": 4.04,
+    "end": 4.22
+   },
+   {
+    "text": "submitted,",
+    "start": 4.22,
+    "end": 4.68
+   },
+   {
+    "text": "rules",
+    "start": 5.02,
+    "end": 5.18
+   },
+   {
+    "text": "would",
+    "start": 5.18,
+    "end": 5.42
+   },
+   {
+    "text": "check",
+    "start": 5.42,
+    "end": 5.62
+   },
+   {
+    "text": "for",
+    "start": 5.62,
+    "end": 5.82
+   },
+   {
+    "text": "missing",
+    "start": 5.82,
+    "end": 6.02
+   },
+   {
+    "text": "fields,",
+    "start": 6.02,
+    "end": 6.56
+   },
+   {
+    "text": "missing",
+    "start": 6.84,
+    "end": 7.06
+   },
+   {
+    "text": "photos,",
+    "start": 7.06,
+    "end": 7.5
+   },
+   {
+    "text": "or",
+    "start": 7.9,
+    "end": 8.0
+   },
+   {
+    "text": "a",
+    "start": 8.0,
+    "end": 8.12
+   },
+   {
+    "text": "location",
+    "start": 8.12,
+    "end": 8.6
+   },
+   {
+    "text": "outside",
+    "start": 8.6,
+    "end": 8.98
+   },
+   {
+    "text": "the",
+    "start": 8.98,
+    "end": 9.28
+   },
+   {
+    "text": "parcel",
+    "start": 9.28,
+    "end": 9.52
+   },
+   {
+    "text": "boundary.",
+    "start": 9.52,
+    "end": 10.08
+   },
+   {
+    "text": "Simple",
+    "start": 10.94,
+    "end": 11.22
+   },
+   {
+    "text": "errors",
+    "start": 11.22,
+    "end": 11.5
+   },
+   {
+    "text": "are",
+    "start": 11.5,
+    "end": 11.72
+   },
+   {
+    "text": "caught",
+    "start": 11.72,
+    "end": 11.96
+   },
+   {
+    "text": "in",
+    "start": 11.96,
+    "end": 12.14
+   },
+   {
+    "text": "the",
+    "start": 12.14,
+    "end": 12.26
+   },
+   {
+    "text": "field,",
+    "start": 12.26,
+    "end": 12.62
+   },
+   {
+    "text": "not",
+    "start": 12.9,
+    "end": 13.04
+   },
+   {
+    "text": "weeks",
+    "start": 13.04,
+    "end": 13.3
+   },
+   {
+    "text": "later",
+    "start": 13.3,
+    "end": 13.68
+   },
+   {
+    "text": "in",
+    "start": 13.68,
+    "end": 13.86
+   },
+   {
+    "text": "review.",
+    "start": 13.86,
+    "end": 14.14
+   }
+  ]
+ },
+ "nm8": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "And proposal six: centralised data management, with one governed data environment, clear data ownership, and a single version of every parcel record.",
+  "duration": 9.274,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "proposal",
+    "start": 0.14,
+    "end": 0.5
+   },
+   {
+    "text": "six:",
+    "start": 0.5,
+    "end": 1.42
+   },
+   {
+    "text": "centralised",
+    "start": 1.42,
+    "end": 2.34
+   },
+   {
+    "text": "data",
+    "start": 2.34,
+    "end": 2.58
+   },
+   {
+    "text": "management,",
+    "start": 2.58,
+    "end": 3.16
+   },
+   {
+    "text": "with",
+    "start": 3.16,
+    "end": 3.7
+   },
+   {
+    "text": "one",
+    "start": 3.7,
+    "end": 3.94
+   },
+   {
+    "text": "governed",
+    "start": 3.94,
+    "end": 4.22
+   },
+   {
+    "text": "data",
+    "start": 4.22,
+    "end": 4.62
+   },
+   {
+    "text": "environment,",
+    "start": 4.62,
+    "end": 5.26
+   },
+   {
+    "text": "clear",
+    "start": 5.7,
+    "end": 5.82
+   },
+   {
+    "text": "data",
+    "start": 5.82,
+    "end": 6.14
+   },
+   {
+    "text": "ownership,",
+    "start": 6.14,
+    "end": 6.6
+   },
+   {
+    "text": "and",
+    "start": 6.6,
+    "end": 7.02
+   },
+   {
+    "text": "a",
+    "start": 7.02,
+    "end": 7.14
+   },
+   {
+    "text": "single",
+    "start": 7.14,
+    "end": 7.38
+   },
+   {
+    "text": "version",
+    "start": 7.38,
+    "end": 7.82
+   },
+   {
+    "text": "of",
+    "start": 7.82,
+    "end": 8.0
+   },
+   {
+    "text": "every",
+    "start": 8.0,
+    "end": 8.28
+   },
+   {
+    "text": "parcel",
+    "start": 8.28,
+    "end": 8.6
+   },
+   {
+    "text": "record.",
+    "start": 8.6,
+    "end": 8.92
+   }
+  ]
+ },
+ "fw1": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Let's see how these proposals fit together in a future workflow.",
+  "duration": 3.285,
+  "words": [
+   {
+    "text": "Let's",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "see",
+    "start": 0.32,
+    "end": 0.46
+   },
+   {
+    "text": "how",
+    "start": 0.46,
+    "end": 0.66
+   },
+   {
+    "text": "these",
+    "start": 0.66,
+    "end": 0.88
+   },
+   {
+    "text": "proposals",
+    "start": 0.88,
+    "end": 1.38
+   },
+   {
+    "text": "fit",
+    "start": 1.38,
+    "end": 1.68
+   },
+   {
+    "text": "together",
+    "start": 1.68,
+    "end": 2.02
+   },
+   {
+    "text": "in",
+    "start": 2.02,
+    "end": 2.24
+   },
+   {
+    "text": "a",
+    "start": 2.24,
+    "end": 2.34
+   },
+   {
+    "text": "future",
+    "start": 2.34,
+    "end": 2.58
+   },
+   {
+    "text": "workflow.",
+    "start": 2.58,
+    "end": 3.02
+   }
+  ]
+ },
+ "fw2": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "It starts with the field officer, who receives a work package that is already linked to the right parcel, map, and form.",
+  "duration": 6.205,
+  "words": [
+   {
+    "text": "It",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "starts",
+    "start": 0.14,
+    "end": 0.42
+   },
+   {
+    "text": "with",
+    "start": 0.42,
+    "end": 0.66
+   },
+   {
+    "text": "the",
+    "start": 0.66,
+    "end": 0.82
+   },
+   {
+    "text": "field",
+    "start": 0.82,
+    "end": 1.08
+   },
+   {
+    "text": "officer,",
+    "start": 1.08,
+    "end": 1.52
+   },
+   {
+    "text": "who",
+    "start": 1.52,
+    "end": 2.18
+   },
+   {
+    "text": "receives",
+    "start": 2.18,
+    "end": 2.48
+   },
+   {
+    "text": "a",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "work",
+    "start": 2.68,
+    "end": 2.88
+   },
+   {
+    "text": "package",
+    "start": 2.88,
+    "end": 3.26
+   },
+   {
+    "text": "that",
+    "start": 3.26,
+    "end": 3.5
+   },
+   {
+    "text": "is",
+    "start": 3.5,
+    "end": 3.62
+   },
+   {
+    "text": "already",
+    "start": 3.62,
+    "end": 3.86
+   },
+   {
+    "text": "linked",
+    "start": 3.86,
+    "end": 4.2
+   },
+   {
+    "text": "to",
+    "start": 4.2,
+    "end": 4.38
+   },
+   {
+    "text": "the",
+    "start": 4.38,
+    "end": 4.46
+   },
+   {
+    "text": "right",
+    "start": 4.46,
+    "end": 4.68
+   },
+   {
+    "text": "parcel,",
+    "start": 4.68,
+    "end": 5.12
+   },
+   {
+    "text": "map,",
+    "start": 5.44,
+    "end": 5.5
+   },
+   {
+    "text": "and",
+    "start": 5.5,
+    "end": 5.76
+   },
+   {
+    "text": "form.",
+    "start": 5.76,
+    "end": 6.04
+   }
+  ]
+ },
+ "fw3": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Next comes mobile data collection. The officer completes the standardised form on a tablet, online or offline.",
+  "duration": 6.609,
+  "words": [
+   {
+    "text": "Next",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "comes",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "mobile",
+    "start": 0.56,
+    "end": 0.92
+   },
+   {
+    "text": "data",
+    "start": 0.92,
+    "end": 1.3
+   },
+   {
+    "text": "collection.",
+    "start": 1.3,
+    "end": 1.84
+   },
+   {
+    "text": "The",
+    "start": 2.54,
+    "end": 2.66
+   },
+   {
+    "text": "officer",
+    "start": 2.66,
+    "end": 2.94
+   },
+   {
+    "text": "completes",
+    "start": 2.94,
+    "end": 3.42
+   },
+   {
+    "text": "the",
+    "start": 3.42,
+    "end": 3.64
+   },
+   {
+    "text": "standardised",
+    "start": 3.64,
+    "end": 4.06
+   },
+   {
+    "text": "form",
+    "start": 4.06,
+    "end": 4.56
+   },
+   {
+    "text": "on",
+    "start": 4.56,
+    "end": 4.7
+   },
+   {
+    "text": "a",
+    "start": 4.7,
+    "end": 4.82
+   },
+   {
+    "text": "tablet,",
+    "start": 4.82,
+    "end": 5.12
+   },
+   {
+    "text": "online",
+    "start": 5.38,
+    "end": 5.56
+   },
+   {
+    "text": "or",
+    "start": 5.56,
+    "end": 6.0
+   },
+   {
+    "text": "offline.",
+    "start": 6.0,
+    "end": 6.36
+   }
+  ]
+ },
+ "fw4": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Then GPS and GIS information is added automatically: coordinates with their accuracy, the parcel boundary, and geo-tagged photos.",
+  "duration": 8.637,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "GPS",
+    "start": 0.2,
+    "end": 0.64
+   },
+   {
+    "text": "and",
+    "start": 0.64,
+    "end": 1.1
+   },
+   {
+    "text": "GIS",
+    "start": 1.1,
+    "end": 1.6
+   },
+   {
+    "text": "information",
+    "start": 1.6,
+    "end": 1.96
+   },
+   {
+    "text": "is",
+    "start": 1.96,
+    "end": 2.42
+   },
+   {
+    "text": "added",
+    "start": 2.42,
+    "end": 2.72
+   },
+   {
+    "text": "automatically:",
+    "start": 2.72,
+    "end": 3.48
+   },
+   {
+    "text": "coordinates",
+    "start": 4.3,
+    "end": 4.7
+   },
+   {
+    "text": "with",
+    "start": 4.7,
+    "end": 4.9
+   },
+   {
+    "text": "their",
+    "start": 4.9,
+    "end": 5.08
+   },
+   {
+    "text": "accuracy,",
+    "start": 5.08,
+    "end": 5.56
+   },
+   {
+    "text": "the",
+    "start": 6.06,
+    "end": 6.14
+   },
+   {
+    "text": "parcel",
+    "start": 6.14,
+    "end": 6.46
+   },
+   {
+    "text": "boundary,",
+    "start": 6.46,
+    "end": 6.9
+   },
+   {
+    "text": "and",
+    "start": 6.9,
+    "end": 7.28
+   },
+   {
+    "text": "geo-tagged",
+    "start": 7.28,
+    "end": 7.84
+   },
+   {
+    "text": "photos.",
+    "start": 7.84,
+    "end": 8.24
+   }
+  ]
+ },
+ "fw5": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "The record is synchronised into a centralised data environment, where field data and GIS data meet in one place.",
+  "duration": 7.158,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "record",
+    "start": 0.12,
+    "end": 0.44
+   },
+   {
+    "text": "is",
+    "start": 0.44,
+    "end": 0.68
+   },
+   {
+    "text": "synchronised",
+    "start": 0.68,
+    "end": 1.16
+   },
+   {
+    "text": "into",
+    "start": 1.16,
+    "end": 1.52
+   },
+   {
+    "text": "a",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "centralised",
+    "start": 1.72,
+    "end": 2.14
+   },
+   {
+    "text": "data",
+    "start": 2.14,
+    "end": 2.6
+   },
+   {
+    "text": "environment,",
+    "start": 2.6,
+    "end": 3.3
+   },
+   {
+    "text": "where",
+    "start": 3.8,
+    "end": 4.06
+   },
+   {
+    "text": "field",
+    "start": 4.06,
+    "end": 4.4
+   },
+   {
+    "text": "data",
+    "start": 4.4,
+    "end": 4.74
+   },
+   {
+    "text": "and",
+    "start": 4.74,
+    "end": 5.02
+   },
+   {
+    "text": "GIS",
+    "start": 5.02,
+    "end": 5.52
+   },
+   {
+    "text": "data",
+    "start": 5.52,
+    "end": 5.92
+   },
+   {
+    "text": "meet",
+    "start": 5.92,
+    "end": 6.24
+   },
+   {
+    "text": "in",
+    "start": 6.24,
+    "end": 6.44
+   },
+   {
+    "text": "one",
+    "start": 6.44,
+    "end": 6.62
+   },
+   {
+    "text": "place.",
+    "start": 6.62,
+    "end": 6.9
+   }
+  ]
+ },
+ "fw6": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Automated data validation runs immediately. Incomplete or inconsistent records are flagged, and returned to the officer with a clear reason.",
+  "duration": 8.493,
+  "words": [
+   {
+    "text": "Automated",
+    "start": 0.0,
+    "end": 0.54
+   },
+   {
+    "text": "data",
+    "start": 0.54,
+    "end": 0.8
+   },
+   {
+    "text": "validation",
+    "start": 0.8,
+    "end": 1.36
+   },
+   {
+    "text": "runs",
+    "start": 1.36,
+    "end": 1.84
+   },
+   {
+    "text": "immediately.",
+    "start": 1.84,
+    "end": 2.46
+   },
+   {
+    "text": "Incomplete",
+    "start": 3.38,
+    "end": 3.8
+   },
+   {
+    "text": "or",
+    "start": 3.8,
+    "end": 4.14
+   },
+   {
+    "text": "inconsistent",
+    "start": 4.14,
+    "end": 4.68
+   },
+   {
+    "text": "records",
+    "start": 4.68,
+    "end": 5.28
+   },
+   {
+    "text": "are",
+    "start": 5.28,
+    "end": 5.5
+   },
+   {
+    "text": "flagged,",
+    "start": 5.5,
+    "end": 5.86
+   },
+   {
+    "text": "and",
+    "start": 5.86,
+    "end": 6.44
+   },
+   {
+    "text": "returned",
+    "start": 6.44,
+    "end": 6.74
+   },
+   {
+    "text": "to",
+    "start": 6.74,
+    "end": 6.96
+   },
+   {
+    "text": "the",
+    "start": 6.96,
+    "end": 7.1
+   },
+   {
+    "text": "officer",
+    "start": 7.1,
+    "end": 7.36
+   },
+   {
+    "text": "with",
+    "start": 7.36,
+    "end": 7.68
+   },
+   {
+    "text": "a",
+    "start": 7.68,
+    "end": 7.78
+   },
+   {
+    "text": "clear",
+    "start": 7.78,
+    "end": 7.96
+   },
+   {
+    "text": "reason.",
+    "start": 7.96,
+    "end": 8.3
+   }
+  ]
+ },
+ "fw7": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Records that pass move to verification, where a reviewer focuses on judgement, such as whether an encroachment is real, rather than on checking empty fields.",
+  "duration": 9.297,
+  "words": [
+   {
+    "text": "Records",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "that",
+    "start": 0.52,
+    "end": 0.74
+   },
+   {
+    "text": "pass",
+    "start": 0.74,
+    "end": 1.0
+   },
+   {
+    "text": "move",
+    "start": 1.0,
+    "end": 1.28
+   },
+   {
+    "text": "to",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "verification,",
+    "start": 1.48,
+    "end": 2.02
+   },
+   {
+    "text": "where",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "a",
+    "start": 2.92,
+    "end": 3.04
+   },
+   {
+    "text": "reviewer",
+    "start": 3.04,
+    "end": 3.32
+   },
+   {
+    "text": "focuses",
+    "start": 3.32,
+    "end": 3.82
+   },
+   {
+    "text": "on",
+    "start": 3.82,
+    "end": 4.14
+   },
+   {
+    "text": "judgement,",
+    "start": 4.14,
+    "end": 5.04
+   },
+   {
+    "text": "such",
+    "start": 5.04,
+    "end": 5.24
+   },
+   {
+    "text": "as",
+    "start": 5.24,
+    "end": 5.4
+   },
+   {
+    "text": "whether",
+    "start": 5.4,
+    "end": 5.64
+   },
+   {
+    "text": "an",
+    "start": 5.64,
+    "end": 5.82
+   },
+   {
+    "text": "encroachment",
+    "start": 5.82,
+    "end": 6.38
+   },
+   {
+    "text": "is",
+    "start": 6.38,
+    "end": 6.62
+   },
+   {
+    "text": "real,",
+    "start": 6.62,
+    "end": 6.94
+   },
+   {
+    "text": "rather",
+    "start": 7.42,
+    "end": 7.6
+   },
+   {
+    "text": "than",
+    "start": 7.6,
+    "end": 7.86
+   },
+   {
+    "text": "on",
+    "start": 7.86,
+    "end": 8.0
+   },
+   {
+    "text": "checking",
+    "start": 8.0,
+    "end": 8.26
+   },
+   {
+    "text": "empty",
+    "start": 8.26,
+    "end": 8.64
+   },
+   {
+    "text": "fields.",
+    "start": 8.64,
+    "end": 9.04
+   }
+  ]
+ },
+ "fw8": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Verified results feed automated reporting, using standard templates, so reports no longer need to be compiled by hand.",
+  "duration": 7.422,
+  "words": [
+   {
+    "text": "Verified",
+    "start": 0.0,
+    "end": 0.54
+   },
+   {
+    "text": "results",
+    "start": 0.54,
+    "end": 0.84
+   },
+   {
+    "text": "feed",
+    "start": 0.84,
+    "end": 1.2
+   },
+   {
+    "text": "automated",
+    "start": 1.2,
+    "end": 1.7
+   },
+   {
+    "text": "reporting,",
+    "start": 1.7,
+    "end": 2.4
+   },
+   {
+    "text": "using",
+    "start": 2.4,
+    "end": 3.1
+   },
+   {
+    "text": "standard",
+    "start": 3.1,
+    "end": 3.6
+   },
+   {
+    "text": "templates,",
+    "start": 3.6,
+    "end": 4.26
+   },
+   {
+    "text": "so",
+    "start": 4.52,
+    "end": 4.78
+   },
+   {
+    "text": "reports",
+    "start": 4.78,
+    "end": 5.18
+   },
+   {
+    "text": "no",
+    "start": 5.18,
+    "end": 5.38
+   },
+   {
+    "text": "longer",
+    "start": 5.38,
+    "end": 5.64
+   },
+   {
+    "text": "need",
+    "start": 5.64,
+    "end": 5.9
+   },
+   {
+    "text": "to",
+    "start": 5.9,
+    "end": 6.02
+   },
+   {
+    "text": "be",
+    "start": 6.02,
+    "end": 6.14
+   },
+   {
+    "text": "compiled",
+    "start": 6.14,
+    "end": 6.58
+   },
+   {
+    "text": "by",
+    "start": 6.58,
+    "end": 6.88
+   },
+   {
+    "text": "hand.",
+    "start": 6.88,
+    "end": 7.16
+   }
+  ]
+ },
+ "fw9": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Finally, everything flows into a management dashboard, where managers can see progress, hotspots, and exceptions across the country.",
+  "duration": 7.391,
+  "words": [
+   {
+    "text": "Finally,",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "everything",
+    "start": 0.68,
+    "end": 1.0
+   },
+   {
+    "text": "flows",
+    "start": 1.0,
+    "end": 1.34
+   },
+   {
+    "text": "into",
+    "start": 1.34,
+    "end": 1.64
+   },
+   {
+    "text": "a",
+    "start": 1.64,
+    "end": 1.8
+   },
+   {
+    "text": "management",
+    "start": 1.8,
+    "end": 2.1
+   },
+   {
+    "text": "dashboard,",
+    "start": 2.1,
+    "end": 2.72
+   },
+   {
+    "text": "where",
+    "start": 3.34,
+    "end": 3.48
+   },
+   {
+    "text": "managers",
+    "start": 3.48,
+    "end": 3.8
+   },
+   {
+    "text": "can",
+    "start": 3.8,
+    "end": 4.1
+   },
+   {
+    "text": "see",
+    "start": 4.1,
+    "end": 4.32
+   },
+   {
+    "text": "progress,",
+    "start": 4.32,
+    "end": 4.82
+   },
+   {
+    "text": "hotspots,",
+    "start": 5.14,
+    "end": 5.52
+   },
+   {
+    "text": "and",
+    "start": 5.52,
+    "end": 5.76
+   },
+   {
+    "text": "exceptions",
+    "start": 5.76,
+    "end": 6.22
+   },
+   {
+    "text": "across",
+    "start": 6.22,
+    "end": 6.64
+   },
+   {
+    "text": "the",
+    "start": 6.64,
+    "end": 6.88
+   },
+   {
+    "text": "country.",
+    "start": 6.88,
+    "end": 7.1
+   }
+  ]
+ },
+ "fw10": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "What benefits do we expect? We present these as targets, not results.",
+  "duration": 4.181,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "benefits",
+    "start": 0.2,
+    "end": 0.64
+   },
+   {
+    "text": "do",
+    "start": 0.64,
+    "end": 0.92
+   },
+   {
+    "text": "we",
+    "start": 0.92,
+    "end": 1.06
+   },
+   {
+    "text": "expect?",
+    "start": 1.06,
+    "end": 1.48
+   },
+   {
+    "text": "We",
+    "start": 2.0,
+    "end": 2.12
+   },
+   {
+    "text": "present",
+    "start": 2.12,
+    "end": 2.4
+   },
+   {
+    "text": "these",
+    "start": 2.4,
+    "end": 2.66
+   },
+   {
+    "text": "as",
+    "start": 2.66,
+    "end": 2.82
+   },
+   {
+    "text": "targets,",
+    "start": 2.82,
+    "end": 3.2
+   },
+   {
+    "text": "not",
+    "start": 3.2,
+    "end": 3.48
+   },
+   {
+    "text": "results.",
+    "start": 3.48,
+    "end": 3.84
+   }
+  ]
+ },
+ "fw11": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "First, improved efficiency, because fewer records bounce back from review. Second, better data accuracy, because errors are prevented at the point of capture.",
+  "duration": 9.237,
+  "words": [
+   {
+    "text": "First,",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "improved",
+    "start": 0.88,
+    "end": 0.88
+   },
+   {
+    "text": "efficiency,",
+    "start": 0.88,
+    "end": 1.34
+   },
+   {
+    "text": "because",
+    "start": 1.34,
+    "end": 1.96
+   },
+   {
+    "text": "fewer",
+    "start": 1.96,
+    "end": 2.24
+   },
+   {
+    "text": "records",
+    "start": 2.24,
+    "end": 2.76
+   },
+   {
+    "text": "bounce",
+    "start": 2.76,
+    "end": 3.06
+   },
+   {
+    "text": "back",
+    "start": 3.06,
+    "end": 3.34
+   },
+   {
+    "text": "from",
+    "start": 3.34,
+    "end": 3.58
+   },
+   {
+    "text": "review.",
+    "start": 3.58,
+    "end": 3.94
+   },
+   {
+    "text": "Second,",
+    "start": 4.76,
+    "end": 5.12
+   },
+   {
+    "text": "better",
+    "start": 5.46,
+    "end": 5.62
+   },
+   {
+    "text": "data",
+    "start": 5.62,
+    "end": 5.94
+   },
+   {
+    "text": "accuracy,",
+    "start": 5.94,
+    "end": 6.5
+   },
+   {
+    "text": "because",
+    "start": 6.5,
+    "end": 7.12
+   },
+   {
+    "text": "errors",
+    "start": 7.12,
+    "end": 7.42
+   },
+   {
+    "text": "are",
+    "start": 7.42,
+    "end": 7.64
+   },
+   {
+    "text": "prevented",
+    "start": 7.64,
+    "end": 7.96
+   },
+   {
+    "text": "at",
+    "start": 7.96,
+    "end": 8.2
+   },
+   {
+    "text": "the",
+    "start": 8.2,
+    "end": 8.3
+   },
+   {
+    "text": "point",
+    "start": 8.3,
+    "end": 8.48
+   },
+   {
+    "text": "of",
+    "start": 8.48,
+    "end": 8.68
+   },
+   {
+    "text": "capture.",
+    "start": 8.68,
+    "end": 8.94
+   }
+  ]
+ },
+ "fw12": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Third, reduced repetitive work, because data is entered once, and reused across forms, reports, and the GIS core.",
+  "duration": 7.087,
+  "words": [
+   {
+    "text": "Third,",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "text": "reduced",
+    "start": 0.82,
+    "end": 0.82
+   },
+   {
+    "text": "repetitive",
+    "start": 0.82,
+    "end": 1.26
+   },
+   {
+    "text": "work,",
+    "start": 1.26,
+    "end": 1.74
+   },
+   {
+    "text": "because",
+    "start": 1.74,
+    "end": 2.42
+   },
+   {
+    "text": "data",
+    "start": 2.42,
+    "end": 2.68
+   },
+   {
+    "text": "is",
+    "start": 2.68,
+    "end": 2.94
+   },
+   {
+    "text": "entered",
+    "start": 2.94,
+    "end": 3.22
+   },
+   {
+    "text": "once,",
+    "start": 3.22,
+    "end": 3.58
+   },
+   {
+    "text": "and",
+    "start": 3.58,
+    "end": 4.16
+   },
+   {
+    "text": "reused",
+    "start": 4.16,
+    "end": 4.5
+   },
+   {
+    "text": "across",
+    "start": 4.5,
+    "end": 4.8
+   },
+   {
+    "text": "forms,",
+    "start": 4.8,
+    "end": 5.28
+   },
+   {
+    "text": "reports,",
+    "start": 5.28,
+    "end": 5.74
+   },
+   {
+    "text": "and",
+    "start": 5.74,
+    "end": 6.06
+   },
+   {
+    "text": "the",
+    "start": 6.06,
+    "end": 6.16
+   },
+   {
+    "text": "GIS",
+    "start": 6.16,
+    "end": 6.6
+   },
+   {
+    "text": "core.",
+    "start": 6.6,
+    "end": 6.94
+   }
+  ]
+ },
+ "fw13": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Fourth, improved monitoring, because managers can see exceptions as they happen. And fifth, better management decisions, because decisions are based on complete, consistent, and verified data.",
+  "duration": 11.337,
+  "words": [
+   {
+    "text": "Fourth,",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "improved",
+    "start": 0.88,
+    "end": 0.88
+   },
+   {
+    "text": "monitoring,",
+    "start": 0.88,
+    "end": 1.4
+   },
+   {
+    "text": "because",
+    "start": 1.82,
+    "end": 2.0
+   },
+   {
+    "text": "managers",
+    "start": 2.0,
+    "end": 2.4
+   },
+   {
+    "text": "can",
+    "start": 2.4,
+    "end": 2.68
+   },
+   {
+    "text": "see",
+    "start": 2.68,
+    "end": 2.9
+   },
+   {
+    "text": "exceptions",
+    "start": 2.9,
+    "end": 3.36
+   },
+   {
+    "text": "as",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "text": "they",
+    "start": 3.68,
+    "end": 3.86
+   },
+   {
+    "text": "happen.",
+    "start": 3.86,
+    "end": 4.22
+   },
+   {
+    "text": "And",
+    "start": 5.04,
+    "end": 5.22
+   },
+   {
+    "text": "fifth,",
+    "start": 5.22,
+    "end": 5.46
+   },
+   {
+    "text": "better",
+    "start": 5.78,
+    "end": 5.94
+   },
+   {
+    "text": "management",
+    "start": 5.94,
+    "end": 6.4
+   },
+   {
+    "text": "decisions,",
+    "start": 6.4,
+    "end": 6.9
+   },
+   {
+    "text": "because",
+    "start": 7.5,
+    "end": 7.7
+   },
+   {
+    "text": "decisions",
+    "start": 7.7,
+    "end": 8.1
+   },
+   {
+    "text": "are",
+    "start": 8.1,
+    "end": 8.4
+   },
+   {
+    "text": "based",
+    "start": 8.4,
+    "end": 8.6
+   },
+   {
+    "text": "on",
+    "start": 8.6,
+    "end": 8.84
+   },
+   {
+    "text": "complete,",
+    "start": 8.84,
+    "end": 9.26
+   },
+   {
+    "text": "consistent,",
+    "start": 9.52,
+    "end": 9.9
+   },
+   {
+    "text": "and",
+    "start": 9.9,
+    "end": 10.26
+   },
+   {
+    "text": "verified",
+    "start": 10.26,
+    "end": 10.64
+   },
+   {
+    "text": "data.",
+    "start": 10.64,
+    "end": 11.04
+   }
+  ]
+ },
+ "fw14": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "To measure success, we suggest three key performance indicators: the percentage of records that pass validation the first time, the average time from site visit to approved report, and the number of manual corrections per hundred records.",
+  "duration": 14.065,
+  "words": [
+   {
+    "text": "To",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "measure",
+    "start": 0.14,
+    "end": 0.34
+   },
+   {
+    "text": "success,",
+    "start": 0.34,
+    "end": 0.82
+   },
+   {
+    "text": "we",
+    "start": 1.32,
+    "end": 1.44
+   },
+   {
+    "text": "suggest",
+    "start": 1.44,
+    "end": 1.8
+   },
+   {
+    "text": "three",
+    "start": 1.8,
+    "end": 2.12
+   },
+   {
+    "text": "key",
+    "start": 2.12,
+    "end": 2.4
+   },
+   {
+    "text": "performance",
+    "start": 2.4,
+    "end": 2.82
+   },
+   {
+    "text": "indicators:",
+    "start": 2.82,
+    "end": 3.42
+   },
+   {
+    "text": "the",
+    "start": 4.42,
+    "end": 4.5
+   },
+   {
+    "text": "percentage",
+    "start": 4.5,
+    "end": 4.78
+   },
+   {
+    "text": "of",
+    "start": 4.78,
+    "end": 5.06
+   },
+   {
+    "text": "records",
+    "start": 5.06,
+    "end": 5.42
+   },
+   {
+    "text": "that",
+    "start": 5.42,
+    "end": 5.72
+   },
+   {
+    "text": "pass",
+    "start": 5.72,
+    "end": 5.94
+   },
+   {
+    "text": "validation",
+    "start": 5.94,
+    "end": 6.44
+   },
+   {
+    "text": "the",
+    "start": 6.44,
+    "end": 6.8
+   },
+   {
+    "text": "first",
+    "start": 6.8,
+    "end": 7.06
+   },
+   {
+    "text": "time,",
+    "start": 7.06,
+    "end": 7.48
+   },
+   {
+    "text": "the",
+    "start": 8.0,
+    "end": 8.12
+   },
+   {
+    "text": "average",
+    "start": 8.12,
+    "end": 8.4
+   },
+   {
+    "text": "time",
+    "start": 8.4,
+    "end": 8.76
+   },
+   {
+    "text": "from",
+    "start": 8.76,
+    "end": 9.0
+   },
+   {
+    "text": "site",
+    "start": 9.0,
+    "end": 9.28
+   },
+   {
+    "text": "visit",
+    "start": 9.28,
+    "end": 9.54
+   },
+   {
+    "text": "to",
+    "start": 9.54,
+    "end": 9.88
+   },
+   {
+    "text": "approved",
+    "start": 9.88,
+    "end": 10.22
+   },
+   {
+    "text": "report,",
+    "start": 10.22,
+    "end": 10.7
+   },
+   {
+    "text": "and",
+    "start": 11.18,
+    "end": 11.36
+   },
+   {
+    "text": "the",
+    "start": 11.36,
+    "end": 11.46
+   },
+   {
+    "text": "number",
+    "start": 11.46,
+    "end": 11.66
+   },
+   {
+    "text": "of",
+    "start": 11.66,
+    "end": 11.86
+   },
+   {
+    "text": "manual",
+    "start": 11.86,
+    "end": 12.18
+   },
+   {
+    "text": "corrections",
+    "start": 12.18,
+    "end": 12.7
+   },
+   {
+    "text": "per",
+    "start": 12.7,
+    "end": 13.02
+   },
+   {
+    "text": "hundred",
+    "start": 13.02,
+    "end": 13.28
+   },
+   {
+    "text": "records.",
+    "start": 13.28,
+    "end": 13.76
+   }
+  ]
+ },
+ "ga1": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "Thank you. I will now present the Gap Analysis. A gap analysis compares where we are today, the current state, with where we want to be, the future state.",
+  "duration": 10.015,
+  "words": [
+   {
+    "text": "Thank",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "you.",
+    "start": 0.22,
+    "end": 0.54
+   },
+   {
+    "text": "I",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "will",
+    "start": 0.8,
+    "end": 0.92
+   },
+   {
+    "text": "now",
+    "start": 0.92,
+    "end": 1.16
+   },
+   {
+    "text": "present",
+    "start": 1.16,
+    "end": 1.52
+   },
+   {
+    "text": "the",
+    "start": 1.52,
+    "end": 1.82
+   },
+   {
+    "text": "Gap",
+    "start": 1.82,
+    "end": 2.02
+   },
+   {
+    "text": "Analysis.",
+    "start": 2.02,
+    "end": 2.64
+   },
+   {
+    "text": "A",
+    "start": 3.36,
+    "end": 3.46
+   },
+   {
+    "text": "gap",
+    "start": 3.46,
+    "end": 3.7
+   },
+   {
+    "text": "analysis",
+    "start": 3.7,
+    "end": 4.24
+   },
+   {
+    "text": "compares",
+    "start": 4.24,
+    "end": 4.72
+   },
+   {
+    "text": "where",
+    "start": 4.72,
+    "end": 5.1
+   },
+   {
+    "text": "we",
+    "start": 5.1,
+    "end": 5.28
+   },
+   {
+    "text": "are",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "text": "today,",
+    "start": 5.44,
+    "end": 5.82
+   },
+   {
+    "text": "the",
+    "start": 6.26,
+    "end": 6.36
+   },
+   {
+    "text": "current",
+    "start": 6.36,
+    "end": 6.64
+   },
+   {
+    "text": "state,",
+    "start": 6.64,
+    "end": 7.08
+   },
+   {
+    "text": "with",
+    "start": 7.08,
+    "end": 7.66
+   },
+   {
+    "text": "where",
+    "start": 7.66,
+    "end": 7.88
+   },
+   {
+    "text": "we",
+    "start": 7.88,
+    "end": 8.04
+   },
+   {
+    "text": "want",
+    "start": 8.04,
+    "end": 8.22
+   },
+   {
+    "text": "to",
+    "start": 8.22,
+    "end": 8.36
+   },
+   {
+    "text": "be,",
+    "start": 8.36,
+    "end": 8.62
+   },
+   {
+    "text": "the",
+    "start": 8.86,
+    "end": 9.06
+   },
+   {
+    "text": "future",
+    "start": 9.06,
+    "end": 9.32
+   },
+   {
+    "text": "state.",
+    "start": 9.32,
+    "end": 9.82
+   }
+  ]
+ },
+ "ga2": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "We focus on three dimensions: data, people, and skills.",
+  "duration": 4.286,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "focus",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "on",
+    "start": 0.46,
+    "end": 0.8
+   },
+   {
+    "text": "three",
+    "start": 0.8,
+    "end": 1.16
+   },
+   {
+    "text": "dimensions:",
+    "start": 1.16,
+    "end": 1.8
+   },
+   {
+    "text": "data,",
+    "start": 2.46,
+    "end": 2.68
+   },
+   {
+    "text": "people,",
+    "start": 3.0,
+    "end": 3.3
+   },
+   {
+    "text": "and",
+    "start": 3.3,
+    "end": 3.56
+   },
+   {
+    "text": "skills.",
+    "start": 3.56,
+    "end": 3.92
+   }
+  ]
+ },
+ "ga3": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "First, it is fair to recognise the current state. LMU-PSD already has digital workflows, from work assignment to dashboarding. Data management is GIS-based, and reporting is partly automated with standard templates.",
+  "duration": 15.504,
+  "words": [
+   {
+    "text": "First,",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "text": "it",
+    "start": 0.52,
+    "end": 0.6
+   },
+   {
+    "text": "is",
+    "start": 0.6,
+    "end": 0.74
+   },
+   {
+    "text": "fair",
+    "start": 0.74,
+    "end": 1.0
+   },
+   {
+    "text": "to",
+    "start": 1.0,
+    "end": 1.22
+   },
+   {
+    "text": "recognise",
+    "start": 1.22,
+    "end": 1.62
+   },
+   {
+    "text": "the",
+    "start": 1.62,
+    "end": 2.02
+   },
+   {
+    "text": "current",
+    "start": 2.02,
+    "end": 2.26
+   },
+   {
+    "text": "state.",
+    "start": 2.26,
+    "end": 2.7
+   },
+   {
+    "text": "LMU-PSD",
+    "start": 3.52,
+    "end": 4.32
+   },
+   {
+    "text": "already",
+    "start": 4.32,
+    "end": 4.72
+   },
+   {
+    "text": "has",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "digital",
+    "start": 5.04,
+    "end": 5.44
+   },
+   {
+    "text": "workflows,",
+    "start": 5.44,
+    "end": 6.02
+   },
+   {
+    "text": "from",
+    "start": 6.02,
+    "end": 6.66
+   },
+   {
+    "text": "work",
+    "start": 6.66,
+    "end": 6.92
+   },
+   {
+    "text": "assignment",
+    "start": 6.92,
+    "end": 7.36
+   },
+   {
+    "text": "to",
+    "start": 7.36,
+    "end": 7.74
+   },
+   {
+    "text": "dashboarding.",
+    "start": 7.74,
+    "end": 8.38
+   },
+   {
+    "text": "Data",
+    "start": 9.1,
+    "end": 9.24
+   },
+   {
+    "text": "management",
+    "start": 9.24,
+    "end": 9.76
+   },
+   {
+    "text": "is",
+    "start": 9.76,
+    "end": 10.3
+   },
+   {
+    "text": "GIS-based,",
+    "start": 10.3,
+    "end": 11.28
+   },
+   {
+    "text": "and",
+    "start": 11.28,
+    "end": 11.86
+   },
+   {
+    "text": "reporting",
+    "start": 11.86,
+    "end": 12.3
+   },
+   {
+    "text": "is",
+    "start": 12.3,
+    "end": 12.66
+   },
+   {
+    "text": "partly",
+    "start": 12.66,
+    "end": 13.04
+   },
+   {
+    "text": "automated",
+    "start": 13.04,
+    "end": 13.64
+   },
+   {
+    "text": "with",
+    "start": 13.64,
+    "end": 14.12
+   },
+   {
+    "text": "standard",
+    "start": 14.12,
+    "end": 14.6
+   },
+   {
+    "text": "templates.",
+    "start": 14.6,
+    "end": 15.1
+   }
+  ]
+ },
+ "ga4": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "Let's start with data. Today, quality is protected mainly by review after submission, and data moves between two GIS environments. In the future state, we want better data integration, standardised digital information, and automated validation at the point of capture.",
+  "duration": 18.765,
+  "words": [
+   {
+    "text": "Let's",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "start",
+    "start": 0.3,
+    "end": 0.54
+   },
+   {
+    "text": "with",
+    "start": 0.54,
+    "end": 0.78
+   },
+   {
+    "text": "data.",
+    "start": 0.78,
+    "end": 1.14
+   },
+   {
+    "text": "Today,",
+    "start": 1.72,
+    "end": 2.06
+   },
+   {
+    "text": "quality",
+    "start": 2.46,
+    "end": 2.64
+   },
+   {
+    "text": "is",
+    "start": 2.64,
+    "end": 2.98
+   },
+   {
+    "text": "protected",
+    "start": 2.98,
+    "end": 3.36
+   },
+   {
+    "text": "mainly",
+    "start": 3.36,
+    "end": 3.72
+   },
+   {
+    "text": "by",
+    "start": 3.72,
+    "end": 4.08
+   },
+   {
+    "text": "review",
+    "start": 4.08,
+    "end": 4.42
+   },
+   {
+    "text": "after",
+    "start": 4.42,
+    "end": 4.74
+   },
+   {
+    "text": "submission,",
+    "start": 4.74,
+    "end": 5.3
+   },
+   {
+    "text": "and",
+    "start": 5.3,
+    "end": 5.92
+   },
+   {
+    "text": "data",
+    "start": 5.92,
+    "end": 6.18
+   },
+   {
+    "text": "moves",
+    "start": 6.18,
+    "end": 6.64
+   },
+   {
+    "text": "between",
+    "start": 6.64,
+    "end": 7.06
+   },
+   {
+    "text": "two",
+    "start": 7.06,
+    "end": 7.44
+   },
+   {
+    "text": "GIS",
+    "start": 7.44,
+    "end": 8.12
+   },
+   {
+    "text": "environments.",
+    "start": 8.12,
+    "end": 8.72
+   },
+   {
+    "text": "In",
+    "start": 9.6,
+    "end": 9.78
+   },
+   {
+    "text": "the",
+    "start": 9.78,
+    "end": 9.9
+   },
+   {
+    "text": "future",
+    "start": 9.9,
+    "end": 10.18
+   },
+   {
+    "text": "state,",
+    "start": 10.18,
+    "end": 10.62
+   },
+   {
+    "text": "we",
+    "start": 10.92,
+    "end": 11.1
+   },
+   {
+    "text": "want",
+    "start": 11.1,
+    "end": 11.28
+   },
+   {
+    "text": "better",
+    "start": 11.28,
+    "end": 11.58
+   },
+   {
+    "text": "data",
+    "start": 11.58,
+    "end": 11.88
+   },
+   {
+    "text": "integration,",
+    "start": 11.88,
+    "end": 12.66
+   },
+   {
+    "text": "standardised",
+    "start": 12.66,
+    "end": 13.64
+   },
+   {
+    "text": "digital",
+    "start": 13.64,
+    "end": 14.36
+   },
+   {
+    "text": "information,",
+    "start": 14.36,
+    "end": 15.08
+   },
+   {
+    "text": "and",
+    "start": 15.5,
+    "end": 15.7
+   },
+   {
+    "text": "automated",
+    "start": 15.7,
+    "end": 16.24
+   },
+   {
+    "text": "validation",
+    "start": 16.24,
+    "end": 16.94
+   },
+   {
+    "text": "at",
+    "start": 16.94,
+    "end": 17.56
+   },
+   {
+    "text": "the",
+    "start": 17.56,
+    "end": 17.7
+   },
+   {
+    "text": "point",
+    "start": 17.7,
+    "end": 17.92
+   },
+   {
+    "text": "of",
+    "start": 17.92,
+    "end": 18.16
+   },
+   {
+    "text": "capture.",
+    "start": 18.16,
+    "end": 18.38
+   }
+  ]
+ },
+ "ga5": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "The gap is about trust in the data. To close it, LMU needs agreed data standards, validation rules, and clear ownership for each parcel record.",
+  "duration": 10.315,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "gap",
+    "start": 0.14,
+    "end": 0.34
+   },
+   {
+    "text": "is",
+    "start": 0.34,
+    "end": 0.58
+   },
+   {
+    "text": "about",
+    "start": 0.58,
+    "end": 0.88
+   },
+   {
+    "text": "trust",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "in",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "text": "the",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "text": "data.",
+    "start": 1.68,
+    "end": 2.02
+   },
+   {
+    "text": "To",
+    "start": 2.66,
+    "end": 2.8
+   },
+   {
+    "text": "close",
+    "start": 2.8,
+    "end": 3.1
+   },
+   {
+    "text": "it,",
+    "start": 3.1,
+    "end": 3.42
+   },
+   {
+    "text": "LMU",
+    "start": 3.94,
+    "end": 4.24
+   },
+   {
+    "text": "needs",
+    "start": 4.24,
+    "end": 4.54
+   },
+   {
+    "text": "agreed",
+    "start": 4.54,
+    "end": 4.86
+   },
+   {
+    "text": "data",
+    "start": 4.86,
+    "end": 5.26
+   },
+   {
+    "text": "standards,",
+    "start": 5.26,
+    "end": 5.9
+   },
+   {
+    "text": "validation",
+    "start": 6.38,
+    "end": 6.7
+   },
+   {
+    "text": "rules,",
+    "start": 6.7,
+    "end": 7.3
+   },
+   {
+    "text": "and",
+    "start": 7.7,
+    "end": 7.88
+   },
+   {
+    "text": "clear",
+    "start": 7.88,
+    "end": 8.14
+   },
+   {
+    "text": "ownership",
+    "start": 8.14,
+    "end": 8.62
+   },
+   {
+    "text": "for",
+    "start": 8.62,
+    "end": 8.92
+   },
+   {
+    "text": "each",
+    "start": 8.92,
+    "end": 9.2
+   },
+   {
+    "text": "parcel",
+    "start": 9.2,
+    "end": 9.56
+   },
+   {
+    "text": "record.",
+    "start": 9.56,
+    "end": 9.94
+   }
+  ]
+ },
+ "ga6": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "Next, people. Today, field crews, office users, and quality reviewers each play their part in the workflow. In the future, their roles shift. Reviewers spend more time on judgement, and managers act on the exceptions shown in the dashboard.",
+  "duration": 15.94,
+  "words": [
+   {
+    "text": "Next,",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "people.",
+    "start": 0.3,
+    "end": 0.68
+   },
+   {
+    "text": "Today,",
+    "start": 1.16,
+    "end": 1.46
+   },
+   {
+    "text": "field",
+    "start": 1.86,
+    "end": 2.02
+   },
+   {
+    "text": "crews,",
+    "start": 2.02,
+    "end": 2.44
+   },
+   {
+    "text": "office",
+    "start": 2.82,
+    "end": 3.04
+   },
+   {
+    "text": "users,",
+    "start": 3.04,
+    "end": 3.44
+   },
+   {
+    "text": "and",
+    "start": 3.44,
+    "end": 3.92
+   },
+   {
+    "text": "quality",
+    "start": 3.92,
+    "end": 4.32
+   },
+   {
+    "text": "reviewers",
+    "start": 4.32,
+    "end": 4.82
+   },
+   {
+    "text": "each",
+    "start": 4.82,
+    "end": 5.28
+   },
+   {
+    "text": "play",
+    "start": 5.28,
+    "end": 5.58
+   },
+   {
+    "text": "their",
+    "start": 5.58,
+    "end": 5.84
+   },
+   {
+    "text": "part",
+    "start": 5.84,
+    "end": 6.1
+   },
+   {
+    "text": "in",
+    "start": 6.1,
+    "end": 6.34
+   },
+   {
+    "text": "the",
+    "start": 6.34,
+    "end": 6.46
+   },
+   {
+    "text": "workflow.",
+    "start": 6.46,
+    "end": 6.82
+   },
+   {
+    "text": "In",
+    "start": 7.56,
+    "end": 7.66
+   },
+   {
+    "text": "the",
+    "start": 7.66,
+    "end": 7.8
+   },
+   {
+    "text": "future,",
+    "start": 7.8,
+    "end": 8.2
+   },
+   {
+    "text": "their",
+    "start": 8.46,
+    "end": 8.76
+   },
+   {
+    "text": "roles",
+    "start": 8.76,
+    "end": 9.04
+   },
+   {
+    "text": "shift.",
+    "start": 9.04,
+    "end": 9.5
+   },
+   {
+    "text": "Reviewers",
+    "start": 10.38,
+    "end": 10.66
+   },
+   {
+    "text": "spend",
+    "start": 10.66,
+    "end": 10.92
+   },
+   {
+    "text": "more",
+    "start": 10.92,
+    "end": 11.18
+   },
+   {
+    "text": "time",
+    "start": 11.18,
+    "end": 11.48
+   },
+   {
+    "text": "on",
+    "start": 11.48,
+    "end": 11.72
+   },
+   {
+    "text": "judgement,",
+    "start": 11.72,
+    "end": 12.12
+   },
+   {
+    "text": "and",
+    "start": 12.12,
+    "end": 12.78
+   },
+   {
+    "text": "managers",
+    "start": 12.78,
+    "end": 13.18
+   },
+   {
+    "text": "act",
+    "start": 13.18,
+    "end": 13.58
+   },
+   {
+    "text": "on",
+    "start": 13.58,
+    "end": 13.84
+   },
+   {
+    "text": "the",
+    "start": 13.84,
+    "end": 13.96
+   },
+   {
+    "text": "exceptions",
+    "start": 13.96,
+    "end": 14.38
+   },
+   {
+    "text": "shown",
+    "start": 14.38,
+    "end": 14.9
+   },
+   {
+    "text": "in",
+    "start": 14.9,
+    "end": 15.14
+   },
+   {
+    "text": "the",
+    "start": 15.14,
+    "end": 15.26
+   },
+   {
+    "text": "dashboard.",
+    "start": 15.26,
+    "end": 15.54
+   }
+  ]
+ },
+ "ga7": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "The gap here is change management. Standard operating procedures must be updated, and each role must understand why the new model helps them, not only which buttons to press.",
+  "duration": 12.225,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "gap",
+    "start": 0.14,
+    "end": 0.3
+   },
+   {
+    "text": "here",
+    "start": 0.3,
+    "end": 0.72
+   },
+   {
+    "text": "is",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "change",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "management.",
+    "start": 1.36,
+    "end": 2.0
+   },
+   {
+    "text": "Standard",
+    "start": 3.1,
+    "end": 3.14
+   },
+   {
+    "text": "operating",
+    "start": 3.14,
+    "end": 3.72
+   },
+   {
+    "text": "procedures",
+    "start": 3.72,
+    "end": 4.42
+   },
+   {
+    "text": "must",
+    "start": 4.42,
+    "end": 4.98
+   },
+   {
+    "text": "be",
+    "start": 4.98,
+    "end": 5.22
+   },
+   {
+    "text": "updated,",
+    "start": 5.22,
+    "end": 5.76
+   },
+   {
+    "text": "and",
+    "start": 5.76,
+    "end": 6.4
+   },
+   {
+    "text": "each",
+    "start": 6.4,
+    "end": 6.68
+   },
+   {
+    "text": "role",
+    "start": 6.68,
+    "end": 7.06
+   },
+   {
+    "text": "must",
+    "start": 7.06,
+    "end": 7.4
+   },
+   {
+    "text": "understand",
+    "start": 7.4,
+    "end": 8.0
+   },
+   {
+    "text": "why",
+    "start": 8.0,
+    "end": 8.46
+   },
+   {
+    "text": "the",
+    "start": 8.46,
+    "end": 8.62
+   },
+   {
+    "text": "new",
+    "start": 8.62,
+    "end": 8.82
+   },
+   {
+    "text": "model",
+    "start": 8.82,
+    "end": 9.04
+   },
+   {
+    "text": "helps",
+    "start": 9.04,
+    "end": 9.42
+   },
+   {
+    "text": "them,",
+    "start": 9.42,
+    "end": 9.74
+   },
+   {
+    "text": "not",
+    "start": 10.1,
+    "end": 10.32
+   },
+   {
+    "text": "only",
+    "start": 10.32,
+    "end": 10.7
+   },
+   {
+    "text": "which",
+    "start": 10.7,
+    "end": 11.0
+   },
+   {
+    "text": "buttons",
+    "start": 11.0,
+    "end": 11.34
+   },
+   {
+    "text": "to",
+    "start": 11.34,
+    "end": 11.64
+   },
+   {
+    "text": "press.",
+    "start": 11.64,
+    "end": 11.88
+   }
+  ]
+ },
+ "ga8": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "Finally, skills. Today, staff are trained to use MoWA for their own tasks. The future state needs continuous digital upskilling: GIS literacy, data quality awareness, basic dashboard analysis, and cybersecurity hygiene.",
+  "duration": 16.389,
+  "words": [
+   {
+    "text": "Finally,",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "skills.",
+    "start": 0.92,
+    "end": 0.92
+   },
+   {
+    "text": "Today,",
+    "start": 1.64,
+    "end": 1.94
+   },
+   {
+    "text": "staff",
+    "start": 2.4,
+    "end": 2.46
+   },
+   {
+    "text": "are",
+    "start": 2.46,
+    "end": 2.66
+   },
+   {
+    "text": "trained",
+    "start": 2.66,
+    "end": 2.92
+   },
+   {
+    "text": "to",
+    "start": 2.92,
+    "end": 3.14
+   },
+   {
+    "text": "use",
+    "start": 3.14,
+    "end": 3.36
+   },
+   {
+    "text": "MoWA",
+    "start": 3.36,
+    "end": 4.14
+   },
+   {
+    "text": "for",
+    "start": 4.14,
+    "end": 4.36
+   },
+   {
+    "text": "their",
+    "start": 4.36,
+    "end": 4.54
+   },
+   {
+    "text": "own",
+    "start": 4.54,
+    "end": 4.8
+   },
+   {
+    "text": "tasks.",
+    "start": 4.8,
+    "end": 5.28
+   },
+   {
+    "text": "The",
+    "start": 5.98,
+    "end": 6.06
+   },
+   {
+    "text": "future",
+    "start": 6.06,
+    "end": 6.32
+   },
+   {
+    "text": "state",
+    "start": 6.32,
+    "end": 6.68
+   },
+   {
+    "text": "needs",
+    "start": 6.68,
+    "end": 7.04
+   },
+   {
+    "text": "continuous",
+    "start": 7.04,
+    "end": 7.7
+   },
+   {
+    "text": "digital",
+    "start": 7.7,
+    "end": 8.2
+   },
+   {
+    "text": "upskilling:",
+    "start": 8.2,
+    "end": 8.88
+   },
+   {
+    "text": "GIS",
+    "start": 9.5,
+    "end": 9.88
+   },
+   {
+    "text": "literacy,",
+    "start": 9.88,
+    "end": 10.42
+   },
+   {
+    "text": "data",
+    "start": 10.98,
+    "end": 11.14
+   },
+   {
+    "text": "quality",
+    "start": 11.14,
+    "end": 11.6
+   },
+   {
+    "text": "awareness,",
+    "start": 11.6,
+    "end": 12.06
+   },
+   {
+    "text": "basic",
+    "start": 12.64,
+    "end": 12.9
+   },
+   {
+    "text": "dashboard",
+    "start": 12.9,
+    "end": 13.46
+   },
+   {
+    "text": "analysis,",
+    "start": 13.46,
+    "end": 14.04
+   },
+   {
+    "text": "and",
+    "start": 14.58,
+    "end": 14.68
+   },
+   {
+    "text": "cybersecurity",
+    "start": 14.68,
+    "end": 15.32
+   },
+   {
+    "text": "hygiene.",
+    "start": 15.32,
+    "end": 15.98
+   }
+  ]
+ },
+ "ga9": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "The gap is that digital skills cannot be a one-time course. We recommend a structured learning path, digital champions in each team, and short refresher sessions whenever the system changes.",
+  "duration": 12.879,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "gap",
+    "start": 0.12,
+    "end": 0.32
+   },
+   {
+    "text": "is",
+    "start": 0.32,
+    "end": 0.62
+   },
+   {
+    "text": "that",
+    "start": 0.62,
+    "end": 0.86
+   },
+   {
+    "text": "digital",
+    "start": 0.86,
+    "end": 1.24
+   },
+   {
+    "text": "skills",
+    "start": 1.24,
+    "end": 1.86
+   },
+   {
+    "text": "cannot",
+    "start": 1.86,
+    "end": 2.36
+   },
+   {
+    "text": "be",
+    "start": 2.36,
+    "end": 2.64
+   },
+   {
+    "text": "a",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "one-time",
+    "start": 2.8,
+    "end": 3.28
+   },
+   {
+    "text": "course.",
+    "start": 3.28,
+    "end": 3.78
+   },
+   {
+    "text": "We",
+    "start": 4.44,
+    "end": 4.56
+   },
+   {
+    "text": "recommend",
+    "start": 4.56,
+    "end": 4.96
+   },
+   {
+    "text": "a",
+    "start": 4.96,
+    "end": 5.18
+   },
+   {
+    "text": "structured",
+    "start": 5.18,
+    "end": 5.52
+   },
+   {
+    "text": "learning",
+    "start": 5.52,
+    "end": 6.04
+   },
+   {
+    "text": "path,",
+    "start": 6.04,
+    "end": 6.44
+   },
+   {
+    "text": "digital",
+    "start": 6.94,
+    "end": 7.24
+   },
+   {
+    "text": "champions",
+    "start": 7.24,
+    "end": 7.86
+   },
+   {
+    "text": "in",
+    "start": 7.86,
+    "end": 8.14
+   },
+   {
+    "text": "each",
+    "start": 8.14,
+    "end": 8.38
+   },
+   {
+    "text": "team,",
+    "start": 8.38,
+    "end": 8.82
+   },
+   {
+    "text": "and",
+    "start": 9.22,
+    "end": 9.34
+   },
+   {
+    "text": "short",
+    "start": 9.34,
+    "end": 9.64
+   },
+   {
+    "text": "refresher",
+    "start": 9.64,
+    "end": 10.16
+   },
+   {
+    "text": "sessions",
+    "start": 10.16,
+    "end": 10.72
+   },
+   {
+    "text": "whenever",
+    "start": 10.72,
+    "end": 11.32
+   },
+   {
+    "text": "the",
+    "start": 11.32,
+    "end": 11.68
+   },
+   {
+    "text": "system",
+    "start": 11.68,
+    "end": 12.02
+   },
+   {
+    "text": "changes.",
+    "start": 12.02,
+    "end": 12.5
+   }
+  ]
+ },
+ "ga10": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "To summarise: the technology foundation is strong. The remaining gap is about connected data, prepared people, and continuously growing skills.",
+  "duration": 9.989,
+  "words": [
+   {
+    "text": "To",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "summarise:",
+    "start": 0.16,
+    "end": 0.84
+   },
+   {
+    "text": "the",
+    "start": 1.2,
+    "end": 1.3
+   },
+   {
+    "text": "technology",
+    "start": 1.3,
+    "end": 1.74
+   },
+   {
+    "text": "foundation",
+    "start": 1.74,
+    "end": 2.26
+   },
+   {
+    "text": "is",
+    "start": 2.26,
+    "end": 2.78
+   },
+   {
+    "text": "strong.",
+    "start": 2.78,
+    "end": 3.18
+   },
+   {
+    "text": "The",
+    "start": 3.9,
+    "end": 4.0
+   },
+   {
+    "text": "remaining",
+    "start": 4.0,
+    "end": 4.38
+   },
+   {
+    "text": "gap",
+    "start": 4.38,
+    "end": 4.76
+   },
+   {
+    "text": "is",
+    "start": 4.76,
+    "end": 5.08
+   },
+   {
+    "text": "about",
+    "start": 5.08,
+    "end": 5.38
+   },
+   {
+    "text": "connected",
+    "start": 5.38,
+    "end": 5.82
+   },
+   {
+    "text": "data,",
+    "start": 5.82,
+    "end": 6.34
+   },
+   {
+    "text": "prepared",
+    "start": 6.78,
+    "end": 7.1
+   },
+   {
+    "text": "people,",
+    "start": 7.1,
+    "end": 7.54
+   },
+   {
+    "text": "and",
+    "start": 7.96,
+    "end": 8.1
+   },
+   {
+    "text": "continuously",
+    "start": 8.1,
+    "end": 8.64
+   },
+   {
+    "text": "growing",
+    "start": 8.64,
+    "end": 9.14
+   },
+   {
+    "text": "skills.",
+    "start": 9.14,
+    "end": 9.6
+   }
+  ]
+ },
+ "ga11": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "So, does LMU-MoWA facilitate work effectiveness? Based on the organisation's reported results, yes. And those who benefit include field crews, supervisors, quality reviewers, and management.",
+  "duration": 14.347,
+  "words": [
+   {
+    "text": "So,",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "does",
+    "start": 0.26,
+    "end": 0.5
+   },
+   {
+    "text": "LMU-MoWA",
+    "start": 0.5,
+    "end": 1.62
+   },
+   {
+    "text": "facilitate",
+    "start": 1.62,
+    "end": 2.06
+   },
+   {
+    "text": "work",
+    "start": 2.06,
+    "end": 2.6
+   },
+   {
+    "text": "effectiveness?",
+    "start": 2.6,
+    "end": 3.2
+   },
+   {
+    "text": "Based",
+    "start": 3.78,
+    "end": 4.18
+   },
+   {
+    "text": "on",
+    "start": 4.18,
+    "end": 4.42
+   },
+   {
+    "text": "the",
+    "start": 4.42,
+    "end": 4.58
+   },
+   {
+    "text": "organisation's",
+    "start": 4.58,
+    "end": 5.64
+   },
+   {
+    "text": "reported",
+    "start": 5.64,
+    "end": 5.98
+   },
+   {
+    "text": "results,",
+    "start": 5.98,
+    "end": 6.64
+   },
+   {
+    "text": "yes.",
+    "start": 7.1,
+    "end": 7.32
+   },
+   {
+    "text": "And",
+    "start": 8.08,
+    "end": 8.18
+   },
+   {
+    "text": "those",
+    "start": 8.18,
+    "end": 8.42
+   },
+   {
+    "text": "who",
+    "start": 8.42,
+    "end": 8.64
+   },
+   {
+    "text": "benefit",
+    "start": 8.64,
+    "end": 9.04
+   },
+   {
+    "text": "include",
+    "start": 9.04,
+    "end": 9.62
+   },
+   {
+    "text": "field",
+    "start": 9.62,
+    "end": 10.06
+   },
+   {
+    "text": "crews,",
+    "start": 10.06,
+    "end": 10.5
+   },
+   {
+    "text": "supervisors,",
+    "start": 11.06,
+    "end": 11.62
+   },
+   {
+    "text": "quality",
+    "start": 12.28,
+    "end": 12.5
+   },
+   {
+    "text": "reviewers,",
+    "start": 12.5,
+    "end": 13.04
+   },
+   {
+    "text": "and",
+    "start": 13.04,
+    "end": 13.62
+   },
+   {
+    "text": "management.",
+    "start": 13.62,
+    "end": 14.0
+   }
+  ]
+ },
+ "q3a": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "Here is our final knowledge check. What are the three key dimensions of the gap analysis in this presentation?",
+  "duration": 7.31,
+  "words": [
+   {
+    "text": "Here",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "is",
+    "start": 0.28,
+    "end": 0.6
+   },
+   {
+    "text": "our",
+    "start": 0.6,
+    "end": 0.78
+   },
+   {
+    "text": "final",
+    "start": 0.78,
+    "end": 1.16
+   },
+   {
+    "text": "knowledge",
+    "start": 1.16,
+    "end": 1.58
+   },
+   {
+    "text": "check.",
+    "start": 1.58,
+    "end": 2.0
+   },
+   {
+    "text": "What",
+    "start": 2.6,
+    "end": 2.7
+   },
+   {
+    "text": "are",
+    "start": 2.7,
+    "end": 2.8
+   },
+   {
+    "text": "the",
+    "start": 2.8,
+    "end": 2.94
+   },
+   {
+    "text": "three",
+    "start": 2.94,
+    "end": 3.18
+   },
+   {
+    "text": "key",
+    "start": 3.18,
+    "end": 3.52
+   },
+   {
+    "text": "dimensions",
+    "start": 3.52,
+    "end": 4.14
+   },
+   {
+    "text": "of",
+    "start": 4.14,
+    "end": 4.6
+   },
+   {
+    "text": "the",
+    "start": 4.6,
+    "end": 4.72
+   },
+   {
+    "text": "gap",
+    "start": 4.72,
+    "end": 4.94
+   },
+   {
+    "text": "analysis",
+    "start": 4.94,
+    "end": 5.52
+   },
+   {
+    "text": "in",
+    "start": 5.52,
+    "end": 6.12
+   },
+   {
+    "text": "this",
+    "start": 6.12,
+    "end": 6.3
+   },
+   {
+    "text": "presentation?",
+    "start": 6.3,
+    "end": 6.78
+   }
+  ]
+ },
+ "q3b": {
+  "scene": "s7",
+  "presenter": "P4",
+  "text": "The answer is A. Data, people, and skills.",
+  "duration": 3.225,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "answer",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "is",
+    "start": 0.46,
+    "end": 0.78
+   },
+   {
+    "text": "A.",
+    "start": 0.78,
+    "end": 1.08
+   },
+   {
+    "text": "Data,",
+    "start": 1.74,
+    "end": 1.74
+   },
+   {
+    "text": "people,",
+    "start": 1.96,
+    "end": 2.26
+   },
+   {
+    "text": "and",
+    "start": 2.26,
+    "end": 2.5
+   },
+   {
+    "text": "skills.",
+    "start": 2.5,
+    "end": 2.84
+   }
+  ]
+ },
+ "bc1": {
+  "scene": "s8",
+  "presenter": "P4",
+  "text": "Let's bring the benefits and challenges together.",
+  "duration": 3.158,
+  "words": [
+   {
+    "text": "Let's",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "text": "bring",
+    "start": 0.36,
+    "end": 0.52
+   },
+   {
+    "text": "the",
+    "start": 0.52,
+    "end": 0.72
+   },
+   {
+    "text": "benefits",
+    "start": 0.72,
+    "end": 1.18
+   },
+   {
+    "text": "and",
+    "start": 1.18,
+    "end": 1.78
+   },
+   {
+    "text": "challenges",
+    "start": 1.78,
+    "end": 2.34
+   },
+   {
+    "text": "together.",
+    "start": 2.34,
+    "end": 2.82
+   }
+  ]
+ },
+ "bc2": {
+  "scene": "s8",
+  "presenter": "P4",
+  "text": "The benefits are operational efficiency, better data quality, improved productivity, and better decision-making.",
+  "duration": 7.885,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "benefits",
+    "start": 0.14,
+    "end": 0.56
+   },
+   {
+    "text": "are",
+    "start": 0.56,
+    "end": 0.92
+   },
+   {
+    "text": "operational",
+    "start": 0.92,
+    "end": 1.52
+   },
+   {
+    "text": "efficiency,",
+    "start": 1.52,
+    "end": 2.34
+   },
+   {
+    "text": "better",
+    "start": 3.0,
+    "end": 3.18
+   },
+   {
+    "text": "data",
+    "start": 3.18,
+    "end": 3.46
+   },
+   {
+    "text": "quality,",
+    "start": 3.46,
+    "end": 4.02
+   },
+   {
+    "text": "improved",
+    "start": 4.5,
+    "end": 4.98
+   },
+   {
+    "text": "productivity,",
+    "start": 4.98,
+    "end": 5.62
+   },
+   {
+    "text": "and",
+    "start": 6.32,
+    "end": 6.44
+   },
+   {
+    "text": "better",
+    "start": 6.44,
+    "end": 6.72
+   },
+   {
+    "text": "decision-making.",
+    "start": 6.72,
+    "end": 7.835
+   }
+  ]
+ },
+ "bc3": {
+  "scene": "s8",
+  "presenter": "P4",
+  "text": "But digital transformation also brings challenges. Implementation costs must be justified. Internet connectivity is limited at some remote sites. Cybersecurity is critical, because land and asset locations are sensitive information. Employees need ongoing training. And system integration between platforms must be carefully managed.",
+  "duration": 23.523,
+  "words": [
+   {
+    "text": "But",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "digital",
+    "start": 0.14,
+    "end": 0.5
+   },
+   {
+    "text": "transformation",
+    "start": 0.5,
+    "end": 1.14
+   },
+   {
+    "text": "also",
+    "start": 1.14,
+    "end": 1.72
+   },
+   {
+    "text": "brings",
+    "start": 1.72,
+    "end": 2.16
+   },
+   {
+    "text": "challenges.",
+    "start": 2.16,
+    "end": 2.84
+   },
+   {
+    "text": "Implementation",
+    "start": 3.64,
+    "end": 3.96
+   },
+   {
+    "text": "costs",
+    "start": 3.96,
+    "end": 4.56
+   },
+   {
+    "text": "must",
+    "start": 4.56,
+    "end": 4.92
+   },
+   {
+    "text": "be",
+    "start": 4.92,
+    "end": 5.16
+   },
+   {
+    "text": "justified.",
+    "start": 5.16,
+    "end": 5.78
+   },
+   {
+    "text": "Internet",
+    "start": 6.5,
+    "end": 6.72
+   },
+   {
+    "text": "connectivity",
+    "start": 6.72,
+    "end": 7.28
+   },
+   {
+    "text": "is",
+    "start": 7.28,
+    "end": 7.92
+   },
+   {
+    "text": "limited",
+    "start": 7.92,
+    "end": 8.24
+   },
+   {
+    "text": "at",
+    "start": 8.24,
+    "end": 8.6
+   },
+   {
+    "text": "some",
+    "start": 8.6,
+    "end": 8.86
+   },
+   {
+    "text": "remote",
+    "start": 8.86,
+    "end": 9.2
+   },
+   {
+    "text": "sites.",
+    "start": 9.2,
+    "end": 9.8
+   },
+   {
+    "text": "Cybersecurity",
+    "start": 10.54,
+    "end": 10.94
+   },
+   {
+    "text": "is",
+    "start": 10.94,
+    "end": 11.48
+   },
+   {
+    "text": "critical,",
+    "start": 11.48,
+    "end": 11.9
+   },
+   {
+    "text": "because",
+    "start": 11.9,
+    "end": 12.64
+   },
+   {
+    "text": "land",
+    "start": 12.64,
+    "end": 13.06
+   },
+   {
+    "text": "and",
+    "start": 13.06,
+    "end": 13.3
+   },
+   {
+    "text": "asset",
+    "start": 13.3,
+    "end": 13.64
+   },
+   {
+    "text": "locations",
+    "start": 13.64,
+    "end": 14.26
+   },
+   {
+    "text": "are",
+    "start": 14.26,
+    "end": 14.8
+   },
+   {
+    "text": "sensitive",
+    "start": 14.8,
+    "end": 15.3
+   },
+   {
+    "text": "information.",
+    "start": 15.3,
+    "end": 16.08
+   },
+   {
+    "text": "Employees",
+    "start": 17.0,
+    "end": 17.24
+   },
+   {
+    "text": "need",
+    "start": 17.24,
+    "end": 17.64
+   },
+   {
+    "text": "ongoing",
+    "start": 17.64,
+    "end": 18.12
+   },
+   {
+    "text": "training.",
+    "start": 18.12,
+    "end": 18.7
+   },
+   {
+    "text": "And",
+    "start": 19.1,
+    "end": 19.36
+   },
+   {
+    "text": "system",
+    "start": 19.36,
+    "end": 19.76
+   },
+   {
+    "text": "integration",
+    "start": 19.76,
+    "end": 20.42
+   },
+   {
+    "text": "between",
+    "start": 20.42,
+    "end": 20.8
+   },
+   {
+    "text": "platforms",
+    "start": 20.8,
+    "end": 21.44
+   },
+   {
+    "text": "must",
+    "start": 21.44,
+    "end": 22.08
+   },
+   {
+    "text": "be",
+    "start": 22.08,
+    "end": 22.34
+   },
+   {
+    "text": "carefully",
+    "start": 22.34,
+    "end": 22.76
+   },
+   {
+    "text": "managed.",
+    "start": 22.76,
+    "end": 23.24
+   }
+  ]
+ },
+ "bc4": {
+  "scene": "s8",
+  "presenter": "P4",
+  "text": "These challenges are manageable, but only if they are planned for from the beginning.",
+  "duration": 5.235,
+  "words": [
+   {
+    "text": "These",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "challenges",
+    "start": 0.26,
+    "end": 0.86
+   },
+   {
+    "text": "are",
+    "start": 0.86,
+    "end": 1.46
+   },
+   {
+    "text": "manageable,",
+    "start": 1.46,
+    "end": 1.98
+   },
+   {
+    "text": "but",
+    "start": 1.98,
+    "end": 2.66
+   },
+   {
+    "text": "only",
+    "start": 2.66,
+    "end": 2.98
+   },
+   {
+    "text": "if",
+    "start": 2.98,
+    "end": 3.22
+   },
+   {
+    "text": "they",
+    "start": 3.22,
+    "end": 3.4
+   },
+   {
+    "text": "are",
+    "start": 3.4,
+    "end": 3.58
+   },
+   {
+    "text": "planned",
+    "start": 3.58,
+    "end": 3.9
+   },
+   {
+    "text": "for",
+    "start": 3.9,
+    "end": 4.22
+   },
+   {
+    "text": "from",
+    "start": 4.22,
+    "end": 4.44
+   },
+   {
+    "text": "the",
+    "start": 4.44,
+    "end": 4.6
+   },
+   {
+    "text": "beginning.",
+    "start": 4.6,
+    "end": 4.92
+   }
+  ]
+ },
+ "cc1": {
+  "scene": "s9",
+  "presenter": "P4",
+  "text": "To conclude. Land is one of TNB's most valuable assets, and land data is what protects it.",
+  "duration": 6.965,
+  "words": [
+   {
+    "text": "To",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "conclude.",
+    "start": 0.14,
+    "end": 0.7
+   },
+   {
+    "text": "Land",
+    "start": 1.52,
+    "end": 1.58
+   },
+   {
+    "text": "is",
+    "start": 1.58,
+    "end": 1.88
+   },
+   {
+    "text": "one",
+    "start": 1.88,
+    "end": 2.06
+   },
+   {
+    "text": "of",
+    "start": 2.06,
+    "end": 2.2
+   },
+   {
+    "text": "TNB's",
+    "start": 2.2,
+    "end": 2.96
+   },
+   {
+    "text": "most",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "valuable",
+    "start": 3.2,
+    "end": 3.74
+   },
+   {
+    "text": "assets,",
+    "start": 3.74,
+    "end": 4.28
+   },
+   {
+    "text": "and",
+    "start": 4.28,
+    "end": 4.94
+   },
+   {
+    "text": "land",
+    "start": 4.94,
+    "end": 5.18
+   },
+   {
+    "text": "data",
+    "start": 5.18,
+    "end": 5.62
+   },
+   {
+    "text": "is",
+    "start": 5.62,
+    "end": 5.98
+   },
+   {
+    "text": "what",
+    "start": 5.98,
+    "end": 6.18
+   },
+   {
+    "text": "protects",
+    "start": 6.18,
+    "end": 6.5
+   },
+   {
+    "text": "it.",
+    "start": 6.5,
+    "end": 6.82
+   }
+  ]
+ },
+ "cc2": {
+  "scene": "s9",
+  "presenter": "P4",
+  "text": "Using the HINGE approach, we scanned the horizon, audited the current workflow, generated a new model, and analysed the gaps in data, people, and skills.",
+  "duration": 10.54,
+  "words": [
+   {
+    "text": "Using",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "the",
+    "start": 0.3,
+    "end": 0.5
+   },
+   {
+    "text": "HINGE",
+    "start": 0.5,
+    "end": 0.76
+   },
+   {
+    "text": "approach,",
+    "start": 0.76,
+    "end": 1.14
+   },
+   {
+    "text": "we",
+    "start": 1.68,
+    "end": 1.82
+   },
+   {
+    "text": "scanned",
+    "start": 1.82,
+    "end": 2.18
+   },
+   {
+    "text": "the",
+    "start": 2.18,
+    "end": 2.34
+   },
+   {
+    "text": "horizon,",
+    "start": 2.34,
+    "end": 2.9
+   },
+   {
+    "text": "audited",
+    "start": 3.5,
+    "end": 3.74
+   },
+   {
+    "text": "the",
+    "start": 3.74,
+    "end": 3.96
+   },
+   {
+    "text": "current",
+    "start": 3.96,
+    "end": 4.26
+   },
+   {
+    "text": "workflow,",
+    "start": 4.26,
+    "end": 4.8
+   },
+   {
+    "text": "generated",
+    "start": 5.28,
+    "end": 5.8
+   },
+   {
+    "text": "a",
+    "start": 5.8,
+    "end": 6.12
+   },
+   {
+    "text": "new",
+    "start": 6.12,
+    "end": 6.28
+   },
+   {
+    "text": "model,",
+    "start": 6.28,
+    "end": 6.58
+   },
+   {
+    "text": "and",
+    "start": 6.94,
+    "end": 7.16
+   },
+   {
+    "text": "analysed",
+    "start": 7.16,
+    "end": 7.6
+   },
+   {
+    "text": "the",
+    "start": 7.6,
+    "end": 7.94
+   },
+   {
+    "text": "gaps",
+    "start": 7.94,
+    "end": 8.16
+   },
+   {
+    "text": "in",
+    "start": 8.16,
+    "end": 8.48
+   },
+   {
+    "text": "data,",
+    "start": 8.48,
+    "end": 8.78
+   },
+   {
+    "text": "people,",
+    "start": 9.14,
+    "end": 9.4
+   },
+   {
+    "text": "and",
+    "start": 9.68,
+    "end": 9.78
+   },
+   {
+    "text": "skills.",
+    "start": 9.78,
+    "end": 10.16
+   }
+  ]
+ },
+ "cc3": {
+  "scene": "s9",
+  "presenter": "P4",
+  "text": "LMU-MoWA shows that digital transformation is already delivering results. The next step is to make that data more connected, more validated, and more useful for decisions.",
+  "duration": 12.715,
+  "words": [
+   {
+    "text": "LMU-MoWA",
+    "start": 0.05,
+    "end": 1.14
+   },
+   {
+    "text": "shows",
+    "start": 1.14,
+    "end": 1.6
+   },
+   {
+    "text": "that",
+    "start": 1.6,
+    "end": 2.02
+   },
+   {
+    "text": "digital",
+    "start": 2.02,
+    "end": 2.4
+   },
+   {
+    "text": "transformation",
+    "start": 2.4,
+    "end": 3.08
+   },
+   {
+    "text": "is",
+    "start": 3.08,
+    "end": 3.88
+   },
+   {
+    "text": "already",
+    "start": 3.88,
+    "end": 4.24
+   },
+   {
+    "text": "delivering",
+    "start": 4.24,
+    "end": 4.86
+   },
+   {
+    "text": "results.",
+    "start": 4.86,
+    "end": 5.44
+   },
+   {
+    "text": "The",
+    "start": 6.2,
+    "end": 6.3
+   },
+   {
+    "text": "next",
+    "start": 6.3,
+    "end": 6.5
+   },
+   {
+    "text": "step",
+    "start": 6.5,
+    "end": 6.82
+   },
+   {
+    "text": "is",
+    "start": 6.82,
+    "end": 7.26
+   },
+   {
+    "text": "to",
+    "start": 7.26,
+    "end": 7.42
+   },
+   {
+    "text": "make",
+    "start": 7.42,
+    "end": 7.64
+   },
+   {
+    "text": "that",
+    "start": 7.64,
+    "end": 7.9
+   },
+   {
+    "text": "data",
+    "start": 7.9,
+    "end": 8.24
+   },
+   {
+    "text": "more",
+    "start": 8.24,
+    "end": 8.54
+   },
+   {
+    "text": "connected,",
+    "start": 8.54,
+    "end": 9.06
+   },
+   {
+    "text": "more",
+    "start": 9.54,
+    "end": 9.74
+   },
+   {
+    "text": "validated,",
+    "start": 9.74,
+    "end": 10.26
+   },
+   {
+    "text": "and",
+    "start": 10.88,
+    "end": 11.02
+   },
+   {
+    "text": "more",
+    "start": 11.02,
+    "end": 11.22
+   },
+   {
+    "text": "useful",
+    "start": 11.22,
+    "end": 11.58
+   },
+   {
+    "text": "for",
+    "start": 11.58,
+    "end": 11.88
+   },
+   {
+    "text": "decisions.",
+    "start": 11.88,
+    "end": 12.28
+   }
+  ]
+ },
+ "cc4": {
+  "scene": "s9",
+  "presenter": "P4",
+  "text": "Better data. Smarter decisions. More efficient land management. Thank you for watching.",
+  "duration": 5.784,
+  "words": [
+   {
+    "text": "Better",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "data.",
+    "start": 0.28,
+    "end": 0.68
+   },
+   {
+    "text": "Smarter",
+    "start": 1.36,
+    "end": 1.5
+   },
+   {
+    "text": "decisions.",
+    "start": 1.5,
+    "end": 2.16
+   },
+   {
+    "text": "More",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "text": "efficient",
+    "start": 2.84,
+    "end": 3.28
+   },
+   {
+    "text": "land",
+    "start": 3.28,
+    "end": 3.66
+   },
+   {
+    "text": "management.",
+    "start": 3.66,
+    "end": 4.18
+   },
+   {
+    "text": "Thank",
+    "start": 4.7,
+    "end": 4.78
+   },
+   {
+    "text": "you",
+    "start": 4.78,
+    "end": 4.98
+   },
+   {
+    "text": "for",
+    "start": 4.98,
+    "end": 5.14
+   },
+   {
+    "text": "watching.",
+    "start": 5.14,
+    "end": 5.44
+   }
+  ]
+ },
+ "nm9": {
+  "scene": "s5",
+  "presenter": "P3",
+  "text": "We chose these six proposals because each one responds to a question raised in the internal audit: how well the systems connect, how data is checked, and how ready people are to use them.",
+  "duration": 11.014,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "chose",
+    "start": 0.14,
+    "end": 0.4
+   },
+   {
+    "text": "these",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "six",
+    "start": 0.72,
+    "end": 0.98
+   },
+   {
+    "text": "proposals",
+    "start": 0.98,
+    "end": 1.52
+   },
+   {
+    "text": "because",
+    "start": 1.52,
+    "end": 2.08
+   },
+   {
+    "text": "each",
+    "start": 2.08,
+    "end": 2.34
+   },
+   {
+    "text": "one",
+    "start": 2.34,
+    "end": 2.58
+   },
+   {
+    "text": "responds",
+    "start": 2.58,
+    "end": 2.9
+   },
+   {
+    "text": "to",
+    "start": 2.9,
+    "end": 3.16
+   },
+   {
+    "text": "a",
+    "start": 3.16,
+    "end": 3.26
+   },
+   {
+    "text": "question",
+    "start": 3.26,
+    "end": 3.54
+   },
+   {
+    "text": "raised",
+    "start": 3.54,
+    "end": 4.0
+   },
+   {
+    "text": "in",
+    "start": 4.0,
+    "end": 4.3
+   },
+   {
+    "text": "the",
+    "start": 4.3,
+    "end": 4.42
+   },
+   {
+    "text": "internal",
+    "start": 4.42,
+    "end": 4.78
+   },
+   {
+    "text": "audit:",
+    "start": 4.78,
+    "end": 5.18
+   },
+   {
+    "text": "how",
+    "start": 6.1,
+    "end": 6.22
+   },
+   {
+    "text": "well",
+    "start": 6.22,
+    "end": 6.44
+   },
+   {
+    "text": "the",
+    "start": 6.44,
+    "end": 6.6
+   },
+   {
+    "text": "systems",
+    "start": 6.6,
+    "end": 6.88
+   },
+   {
+    "text": "connect,",
+    "start": 6.88,
+    "end": 7.32
+   },
+   {
+    "text": "how",
+    "start": 7.74,
+    "end": 7.94
+   },
+   {
+    "text": "data",
+    "start": 7.94,
+    "end": 8.22
+   },
+   {
+    "text": "is",
+    "start": 8.22,
+    "end": 8.48
+   },
+   {
+    "text": "checked,",
+    "start": 8.48,
+    "end": 8.8
+   },
+   {
+    "text": "and",
+    "start": 9.26,
+    "end": 9.36
+   },
+   {
+    "text": "how",
+    "start": 9.36,
+    "end": 9.56
+   },
+   {
+    "text": "ready",
+    "start": 9.56,
+    "end": 9.78
+   },
+   {
+    "text": "people",
+    "start": 9.78,
+    "end": 10.1
+   },
+   {
+    "text": "are",
+    "start": 10.1,
+    "end": 10.36
+   },
+   {
+    "text": "to",
+    "start": 10.36,
+    "end": 10.48
+   },
+   {
+    "text": "use",
+    "start": 10.48,
+    "end": 10.64
+   },
+   {
+    "text": "them.",
+    "start": 10.64,
+    "end": 10.88
+   }
+  ]
+ },
+ "fw15": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "Each target should be set only after LMU measures a baseline from current MoWA records, so that any improvement is proven, not assumed.",
+  "duration": 8.564,
+  "words": [
+   {
+    "text": "Each",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "target",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "text": "should",
+    "start": 0.6,
+    "end": 0.84
+   },
+   {
+    "text": "be",
+    "start": 0.84,
+    "end": 0.98
+   },
+   {
+    "text": "set",
+    "start": 0.98,
+    "end": 1.24
+   },
+   {
+    "text": "only",
+    "start": 1.24,
+    "end": 1.62
+   },
+   {
+    "text": "after",
+    "start": 1.62,
+    "end": 1.98
+   },
+   {
+    "text": "LMU",
+    "start": 1.98,
+    "end": 2.48
+   },
+   {
+    "text": "measures",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "text": "a",
+    "start": 2.76,
+    "end": 2.98
+   },
+   {
+    "text": "baseline",
+    "start": 2.98,
+    "end": 3.3
+   },
+   {
+    "text": "from",
+    "start": 3.3,
+    "end": 3.7
+   },
+   {
+    "text": "current",
+    "start": 3.7,
+    "end": 4.08
+   },
+   {
+    "text": "MoWA",
+    "start": 4.08,
+    "end": 4.88
+   },
+   {
+    "text": "records,",
+    "start": 4.88,
+    "end": 5.4
+   },
+   {
+    "text": "so",
+    "start": 5.86,
+    "end": 6.16
+   },
+   {
+    "text": "that",
+    "start": 6.16,
+    "end": 6.28
+   },
+   {
+    "text": "any",
+    "start": 6.28,
+    "end": 6.48
+   },
+   {
+    "text": "improvement",
+    "start": 6.48,
+    "end": 6.9
+   },
+   {
+    "text": "is",
+    "start": 6.9,
+    "end": 7.26
+   },
+   {
+    "text": "proven,",
+    "start": 7.26,
+    "end": 7.52
+   },
+   {
+    "text": "not",
+    "start": 7.84,
+    "end": 7.94
+   },
+   {
+    "text": "assumed.",
+    "start": 7.94,
+    "end": 8.36
+   }
+  ]
+ },
+ "fw16": {
+  "scene": "s6",
+  "presenter": "P3",
+  "text": "We also recommend a phased rollout: a pilot in one region, a review of the results together with field crews, and only then a wider deployment.",
+  "duration": 8.741,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "also",
+    "start": 0.14,
+    "end": 0.48
+   },
+   {
+    "text": "recommend",
+    "start": 0.48,
+    "end": 0.94
+   },
+   {
+    "text": "a",
+    "start": 0.94,
+    "end": 1.14
+   },
+   {
+    "text": "phased",
+    "start": 1.14,
+    "end": 1.46
+   },
+   {
+    "text": "rollout:",
+    "start": 1.46,
+    "end": 1.94
+   },
+   {
+    "text": "a",
+    "start": 2.66,
+    "end": 2.78
+   },
+   {
+    "text": "pilot",
+    "start": 2.78,
+    "end": 3.06
+   },
+   {
+    "text": "in",
+    "start": 3.06,
+    "end": 3.3
+   },
+   {
+    "text": "one",
+    "start": 3.3,
+    "end": 3.52
+   },
+   {
+    "text": "region,",
+    "start": 3.52,
+    "end": 3.92
+   },
+   {
+    "text": "a",
+    "start": 4.3,
+    "end": 4.38
+   },
+   {
+    "text": "review",
+    "start": 4.38,
+    "end": 4.6
+   },
+   {
+    "text": "of",
+    "start": 4.6,
+    "end": 4.78
+   },
+   {
+    "text": "the",
+    "start": 4.78,
+    "end": 4.86
+   },
+   {
+    "text": "results",
+    "start": 4.86,
+    "end": 5.22
+   },
+   {
+    "text": "together",
+    "start": 5.22,
+    "end": 5.54
+   },
+   {
+    "text": "with",
+    "start": 5.54,
+    "end": 5.82
+   },
+   {
+    "text": "field",
+    "start": 5.82,
+    "end": 6.1
+   },
+   {
+    "text": "crews,",
+    "start": 6.1,
+    "end": 6.4
+   },
+   {
+    "text": "and",
+    "start": 6.88,
+    "end": 7.02
+   },
+   {
+    "text": "only",
+    "start": 7.02,
+    "end": 7.32
+   },
+   {
+    "text": "then",
+    "start": 7.32,
+    "end": 7.54
+   },
+   {
+    "text": "a",
+    "start": 7.54,
+    "end": 7.7
+   },
+   {
+    "text": "wider",
+    "start": 7.7,
+    "end": 7.96
+   },
+   {
+    "text": "deployment.",
+    "start": 7.96,
+    "end": 8.36
+   }
+  ]
+ },
+ "bc3b": {
+  "scene": "s8",
+  "presenter": "P4",
+  "text": "For each challenge, we propose a response: a phased budget tied to the pilot, offline-first forms for weak coverage, role-based access and encryption for sensitive data, a structured training plan, and an integration roadmap agreed with the GIS core team.",
+  "duration": 17.985,
+  "words": [
+   {
+    "text": "For",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "each",
+    "start": 0.14,
+    "end": 0.36
+   },
+   {
+    "text": "challenge,",
+    "start": 0.36,
+    "end": 0.82
+   },
+   {
+    "text": "we",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "text": "propose",
+    "start": 1.32,
+    "end": 1.66
+   },
+   {
+    "text": "a",
+    "start": 1.66,
+    "end": 1.92
+   },
+   {
+    "text": "response:",
+    "start": 1.92,
+    "end": 2.34
+   },
+   {
+    "text": "a",
+    "start": 3.16,
+    "end": 3.24
+   },
+   {
+    "text": "phased",
+    "start": 3.24,
+    "end": 3.62
+   },
+   {
+    "text": "budget",
+    "start": 3.62,
+    "end": 4.04
+   },
+   {
+    "text": "tied",
+    "start": 4.04,
+    "end": 4.4
+   },
+   {
+    "text": "to",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "the",
+    "start": 4.64,
+    "end": 4.78
+   },
+   {
+    "text": "pilot,",
+    "start": 4.78,
+    "end": 5.16
+   },
+   {
+    "text": "offline-first",
+    "start": 5.16,
+    "end": 6.3
+   },
+   {
+    "text": "forms",
+    "start": 6.3,
+    "end": 6.72
+   },
+   {
+    "text": "for",
+    "start": 6.72,
+    "end": 7.02
+   },
+   {
+    "text": "weak",
+    "start": 7.02,
+    "end": 7.22
+   },
+   {
+    "text": "coverage,",
+    "start": 7.22,
+    "end": 7.66
+   },
+   {
+    "text": "role-based",
+    "start": 7.66,
+    "end": 8.78
+   },
+   {
+    "text": "access",
+    "start": 8.78,
+    "end": 9.28
+   },
+   {
+    "text": "and",
+    "start": 9.28,
+    "end": 9.6
+   },
+   {
+    "text": "encryption",
+    "start": 9.6,
+    "end": 10.0
+   },
+   {
+    "text": "for",
+    "start": 10.0,
+    "end": 10.38
+   },
+   {
+    "text": "sensitive",
+    "start": 10.38,
+    "end": 10.82
+   },
+   {
+    "text": "data,",
+    "start": 10.82,
+    "end": 11.34
+   },
+   {
+    "text": "a",
+    "start": 11.98,
+    "end": 12.08
+   },
+   {
+    "text": "structured",
+    "start": 12.08,
+    "end": 12.44
+   },
+   {
+    "text": "training",
+    "start": 12.44,
+    "end": 12.9
+   },
+   {
+    "text": "plan,",
+    "start": 12.9,
+    "end": 13.34
+   },
+   {
+    "text": "and",
+    "start": 13.76,
+    "end": 13.96
+   },
+   {
+    "text": "an",
+    "start": 13.96,
+    "end": 14.06
+   },
+   {
+    "text": "integration",
+    "start": 14.06,
+    "end": 14.54
+   },
+   {
+    "text": "roadmap",
+    "start": 14.54,
+    "end": 15.2
+   },
+   {
+    "text": "agreed",
+    "start": 15.2,
+    "end": 15.94
+   },
+   {
+    "text": "with",
+    "start": 15.94,
+    "end": 16.36
+   },
+   {
+    "text": "the",
+    "start": 16.36,
+    "end": 16.52
+   },
+   {
+    "text": "GIS",
+    "start": 16.52,
+    "end": 17.14
+   },
+   {
+    "text": "core",
+    "start": 17.14,
+    "end": 17.44
+   },
+   {
+    "text": "team.",
+    "start": 17.44,
+    "end": 17.76
+   }
+  ]
+ },
+ "cc3b": {
+  "scene": "s9",
+  "presenter": "P4",
+  "text": "Our three key recommendations are: automate validation at the point of capture, strengthen integration between the Esri environment and the GIS core, and invest continuously in people and digital skills.",
+  "duration": 14.268,
+  "words": [
+   {
+    "text": "Our",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "three",
+    "start": 0.14,
+    "end": 0.44
+   },
+   {
+    "text": "key",
+    "start": 0.44,
+    "end": 0.7
+   },
+   {
+    "text": "recommendations",
+    "start": 0.7,
+    "end": 1.48
+   },
+   {
+    "text": "are:",
+    "start": 1.48,
+    "end": 2.06
+   },
+   {
+    "text": "automate",
+    "start": 2.06,
+    "end": 2.88
+   },
+   {
+    "text": "validation",
+    "start": 2.88,
+    "end": 3.58
+   },
+   {
+    "text": "at",
+    "start": 3.58,
+    "end": 3.96
+   },
+   {
+    "text": "the",
+    "start": 3.96,
+    "end": 4.08
+   },
+   {
+    "text": "point",
+    "start": 4.08,
+    "end": 4.3
+   },
+   {
+    "text": "of",
+    "start": 4.3,
+    "end": 4.5
+   },
+   {
+    "text": "capture,",
+    "start": 4.5,
+    "end": 4.98
+   },
+   {
+    "text": "strengthen",
+    "start": 5.74,
+    "end": 5.9
+   },
+   {
+    "text": "integration",
+    "start": 5.9,
+    "end": 6.72
+   },
+   {
+    "text": "between",
+    "start": 6.72,
+    "end": 7.22
+   },
+   {
+    "text": "the",
+    "start": 7.22,
+    "end": 7.42
+   },
+   {
+    "text": "Esri",
+    "start": 7.42,
+    "end": 7.74
+   },
+   {
+    "text": "environment",
+    "start": 7.74,
+    "end": 8.3
+   },
+   {
+    "text": "and",
+    "start": 8.3,
+    "end": 8.96
+   },
+   {
+    "text": "the",
+    "start": 8.96,
+    "end": 9.08
+   },
+   {
+    "text": "GIS",
+    "start": 9.08,
+    "end": 9.64
+   },
+   {
+    "text": "core,",
+    "start": 9.64,
+    "end": 10.08
+   },
+   {
+    "text": "and",
+    "start": 10.64,
+    "end": 10.74
+   },
+   {
+    "text": "invest",
+    "start": 10.74,
+    "end": 11.1
+   },
+   {
+    "text": "continuously",
+    "start": 11.1,
+    "end": 11.74
+   },
+   {
+    "text": "in",
+    "start": 11.74,
+    "end": 12.24
+   },
+   {
+    "text": "people",
+    "start": 12.24,
+    "end": 12.58
+   },
+   {
+    "text": "and",
+    "start": 12.58,
+    "end": 13.1
+   },
+   {
+    "text": "digital",
+    "start": 13.1,
+    "end": 13.44
+   },
+   {
+    "text": "skills.",
+    "start": 13.44,
+    "end": 13.86
+   }
+  ]
+ }
+}
