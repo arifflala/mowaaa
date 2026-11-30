@@ -1051,113 +1051,128 @@
  "i6": {
   "scene": "s1",
   "presenter": "P1",
-  "text": "We use the HINGE approach: Horizon Scanning, Internal Audit, New Model Generation, and Gap Analysis. Two presenters, four stages. Let's begin.",
-  "duration": 10.789,
+  "text": "We use the HINGE approach: Horizon Scanning, Internal Audit, New Model Generation, Gap Analysis, and Evaluation of Options. Two presenters, five stages. Let's begin.",
+  "duration": 12.82,
   "words": [
    {
     "text": "We",
     "start": 0.0,
-    "end": 0.14
+    "end": 0.16
    },
    {
     "text": "use",
-    "start": 0.14,
-    "end": 0.4
+    "start": 0.16,
+    "end": 0.42
    },
    {
     "text": "the",
-    "start": 0.4,
-    "end": 0.58
+    "start": 0.42,
+    "end": 0.6
    },
    {
     "text": "HINGE",
-    "start": 0.58,
-    "end": 0.86
+    "start": 0.6,
+    "end": 0.92
    },
    {
     "text": "approach:",
-    "start": 0.86,
-    "end": 1.3
+    "start": 0.92,
+    "end": 1.36
    },
    {
     "text": "Horizon",
-    "start": 2.28,
-    "end": 2.48
+    "start": 2.42,
+    "end": 2.58
    },
    {
     "text": "Scanning,",
-    "start": 2.48,
-    "end": 2.98
+    "start": 2.58,
+    "end": 3.1
    },
    {
     "text": "Internal",
-    "start": 3.36,
-    "end": 3.68
+    "start": 3.52,
+    "end": 3.86
    },
    {
     "text": "Audit,",
-    "start": 3.68,
-    "end": 4.22
+    "start": 3.86,
+    "end": 4.44
    },
    {
     "text": "New",
-    "start": 4.46,
-    "end": 4.58
+    "start": 4.68,
+    "end": 4.82
    },
    {
     "text": "Model",
-    "start": 4.58,
-    "end": 4.96
+    "start": 4.82,
+    "end": 5.2
    },
    {
     "text": "Generation,",
-    "start": 4.96,
-    "end": 5.56
-   },
-   {
-    "text": "and",
-    "start": 5.88,
-    "end": 5.96
+    "start": 5.2,
+    "end": 5.82
    },
    {
     "text": "Gap",
-    "start": 5.96,
-    "end": 6.2
+    "start": 6.3,
+    "end": 6.5
    },
    {
-    "text": "Analysis.",
-    "start": 6.2,
-    "end": 6.84
+    "text": "Analysis,",
+    "start": 6.5,
+    "end": 7.1
+   },
+   {
+    "text": "and",
+    "start": 7.38,
+    "end": 7.42
+   },
+   {
+    "text": "Evaluation",
+    "start": 7.42,
+    "end": 7.96
+   },
+   {
+    "text": "of",
+    "start": 7.96,
+    "end": 8.3
+   },
+   {
+    "text": "Options.",
+    "start": 8.3,
+    "end": 8.84
    },
    {
     "text": "Two",
-    "start": 7.48,
-    "end": 7.78
+    "start": 9.5,
+    "end": 9.78
    },
    {
     "text": "presenters,",
-    "start": 7.78,
-    "end": 8.42
+    "start": 9.78,
+    "end": 10.42
    },
    {
-    "text": "four",
-    "start": 8.68,
-    "end": 8.78
+    "text": "five",
+    "start": 10.58,
+    "end": 10.84
    },
    {
     "text": "stages.",
-    "start": 8.78,
-    "end": 9.32
+    "start": 10.84,
+    "end": 11.44
    },
    {
     "text": "Let's",
-    "start": 10.04,
-    "end": 10.28
+    "start": 12.12,
+    "end": 12.36
    },
    {
     "text": "begin.",
-    "start": 10.28,
-    "end": 10.6
+    "start": 12.36,
+    "end": 12.66
    }
   ]
  },
@@ -2678,129 +2693,6 @@
     "text": "satisfaction.",
     "start": 17.48,
     "end": 18.1
-   }
-  ]
- },
- "hs11": {
-  "scene": "s2",
-  "presenter": "P1",
-  "text": "This is why land data collection is a strong candidate for digital transformation. The technology is mature, and the pain points are real.",
-  "duration": 9.873,
-  "words": [
-   {
-    "text": "This",
-    "start": 0.0,
-    "end": 0.22
-   },
-   {
-    "text": "is",
-    "start": 0.22,
-    "end": 0.42
-   },
-   {
-    "text": "why",
-    "start": 0.42,
-    "end": 0.72
-   },
-   {
-    "text": "land",
-    "start": 0.72,
-    "end": 1.08
-   },
-   {
-    "text": "data",
-    "start": 1.08,
-    "end": 1.42
-   },
-   {
-    "text": "collection",
-    "start": 1.42,
-    "end": 1.84
-   },
-   {
-    "text": "is",
-    "start": 1.84,
-    "end": 2.34
-   },
-   {
-    "text": "a",
-    "start": 2.34,
-    "end": 2.66
-   },
-   {
-    "text": "strong",
-    "start": 2.66,
-    "end": 2.88
-   },
-   {
-    "text": "candidate",
-    "start": 2.88,
-    "end": 3.52
-   },
-   {
-    "text": "for",
-    "start": 3.52,
-    "end": 3.84
-   },
-   {
-    "text": "digital",
-    "start": 3.84,
-    "end": 4.28
-   },
-   {
-    "text": "transformation.",
-    "start": 4.28,
-    "end": 5.04
-   },
-   {
-    "text": "The",
-    "start": 6.02,
-    "end": 6.08
-   },
-   {
-    "text": "technology",
-    "start": 6.08,
-    "end": 6.54
-   },
-   {
-    "text": "is",
-    "start": 6.54,
-    "end": 7.08
-   },
-   {
-    "text": "mature,",
-    "start": 7.08,
-    "end": 7.62
-   },
-   {
-    "text": "and",
-    "start": 7.62,
-    "end": 8.3
-   },
-   {
-    "text": "the",
-    "start": 8.3,
-    "end": 8.42
-   },
-   {
-    "text": "pain",
-    "start": 8.42,
-    "end": 8.74
-   },
-   {
-    "text": "points",
-    "start": 8.74,
-    "end": 9.08
-   },
-   {
-    "text": "are",
-    "start": 9.08,
-    "end": 9.34
-   },
-   {
-    "text": "real.",
-    "start": 9.34,
-    "end": 9.66
    }
   ]
  },
@@ -7091,18 +6983,18 @@
  },
  "cc2": {
   "scene": "s9",
-  "presenter": "P4",
-  "text": "Using the HINGE approach, we scanned the horizon, audited the current workflow, generated a new model, and analysed the gaps in data, people, and skills.",
-  "duration": 10.54,
+  "presenter": "P2",
+  "text": "Using the HINGE approach, we scanned the horizon, audited the current workflow, generated a new model, analysed the gaps in data, people, and skills, and evaluated the options to choose a pilot.",
+  "duration": 13.362,
   "words": [
    {
     "text": "Using",
     "start": 0.0,
-    "end": 0.3
+    "end": 0.32
    },
    {
     "text": "the",
-    "start": 0.3,
+    "start": 0.32,
     "end": 0.5
    },
    {
@@ -7118,46 +7010,46 @@
    {
     "text": "we",
     "start": 1.68,
-    "end": 1.82
+    "end": 1.84
    },
    {
     "text": "scanned",
-    "start": 1.82,
-    "end": 2.18
+    "start": 1.84,
+    "end": 2.2
    },
    {
     "text": "the",
-    "start": 2.18,
-    "end": 2.34
+    "start": 2.2,
+    "end": 2.38
    },
    {
     "text": "horizon,",
-    "start": 2.34,
-    "end": 2.9
+    "start": 2.38,
+    "end": 2.92
    },
    {
     "text": "audited",
-    "start": 3.5,
-    "end": 3.74
+    "start": 3.48,
+    "end": 3.78
    },
    {
     "text": "the",
-    "start": 3.74,
-    "end": 3.96
+    "start": 3.78,
+    "end": 3.98
    },
    {
     "text": "current",
-    "start": 3.96,
-    "end": 4.26
+    "start": 3.98,
+    "end": 4.28
    },
    {
     "text": "workflow,",
-    "start": 4.26,
-    "end": 4.8
+    "start": 4.28,
+    "end": 4.82
    },
    {
     "text": "generated",
-    "start": 5.28,
+    "start": 5.32,
     "end": 5.8
    },
    {
@@ -7168,57 +7060,92 @@
    {
     "text": "new",
     "start": 6.12,
-    "end": 6.28
+    "end": 6.3
    },
    {
     "text": "model,",
-    "start": 6.28,
-    "end": 6.58
-   },
-   {
-    "text": "and",
-    "start": 6.94,
-    "end": 7.16
+    "start": 6.3,
+    "end": 6.6
    },
    {
     "text": "analysed",
-    "start": 7.16,
-    "end": 7.6
+    "start": 7.5,
+    "end": 7.5
    },
    {
     "text": "the",
-    "start": 7.6,
-    "end": 7.94
+    "start": 7.5,
+    "end": 7.86
    },
    {
     "text": "gaps",
-    "start": 7.94,
-    "end": 8.16
+    "start": 7.86,
+    "end": 8.08
    },
    {
     "text": "in",
-    "start": 8.16,
-    "end": 8.48
+    "start": 8.08,
+    "end": 8.4
    },
    {
     "text": "data,",
-    "start": 8.48,
-    "end": 8.78
+    "start": 8.4,
+    "end": 8.72
    },
    {
     "text": "people,",
     "start": 9.14,
-    "end": 9.4
+    "end": 9.38
    },
    {
     "text": "and",
-    "start": 9.68,
-    "end": 9.78
+    "start": 9.38,
+    "end": 9.74
    },
    {
-    "text": "skills.",
-    "start": 9.78,
-    "end": 10.16
+    "text": "skills,",
+    "start": 9.74,
+    "end": 10.14
+   },
+   {
+    "text": "and",
+    "start": 10.72,
+    "end": 10.9
+   },
+   {
+    "text": "evaluated",
+    "start": 10.9,
+    "end": 11.36
+   },
+   {
+    "text": "the",
+    "start": 11.36,
+    "end": 11.64
+   },
+   {
+    "text": "options",
+    "start": 11.64,
+    "end": 11.96
+   },
+   {
+    "text": "to",
+    "start": 11.96,
+    "end": 12.3
+   },
+   {
+    "text": "choose",
+    "start": 12.3,
+    "end": 12.54
+   },
+   {
+    "text": "a",
+    "start": 12.54,
+    "end": 12.74
+   },
+   {
+    "text": "pilot.",
+    "start": 12.74,
+    "end": 13.04
    }
   ]
  },
@@ -7425,214 +7352,6 @@
     "text": "watching.",
     "start": 5.14,
     "end": 5.44
-   }
-  ]
- },
- "bc3b": {
-  "scene": "s8",
-  "presenter": "P4",
-  "text": "For each challenge, we propose a response: a phased budget tied to the pilot, offline-first forms for weak coverage, role-based access and encryption for sensitive data, a structured training plan, and an integration roadmap agreed with the GIS core team.",
-  "duration": 17.985,
-  "words": [
-   {
-    "text": "For",
-    "start": 0.0,
-    "end": 0.14
-   },
-   {
-    "text": "each",
-    "start": 0.14,
-    "end": 0.36
-   },
-   {
-    "text": "challenge,",
-    "start": 0.36,
-    "end": 0.82
-   },
-   {
-    "text": "we",
-    "start": 1.12,
-    "end": 1.32
-   },
-   {
-    "text": "propose",
-    "start": 1.32,
-    "end": 1.66
-   },
-   {
-    "text": "a",
-    "start": 1.66,
-    "end": 1.92
-   },
-   {
-    "text": "response:",
-    "start": 1.92,
-    "end": 2.34
-   },
-   {
-    "text": "a",
-    "start": 3.16,
-    "end": 3.24
-   },
-   {
-    "text": "phased",
-    "start": 3.24,
-    "end": 3.62
-   },
-   {
-    "text": "budget",
-    "start": 3.62,
-    "end": 4.04
-   },
-   {
-    "text": "tied",
-    "start": 4.04,
-    "end": 4.4
-   },
-   {
-    "text": "to",
-    "start": 4.4,
-    "end": 4.64
-   },
-   {
-    "text": "the",
-    "start": 4.64,
-    "end": 4.78
-   },
-   {
-    "text": "pilot,",
-    "start": 4.78,
-    "end": 5.16
-   },
-   {
-    "text": "offline-first",
-    "start": 5.16,
-    "end": 6.3
-   },
-   {
-    "text": "forms",
-    "start": 6.3,
-    "end": 6.72
-   },
-   {
-    "text": "for",
-    "start": 6.72,
-    "end": 7.02
-   },
-   {
-    "text": "weak",
-    "start": 7.02,
-    "end": 7.22
-   },
-   {
-    "text": "coverage,",
-    "start": 7.22,
-    "end": 7.66
-   },
-   {
-    "text": "role-based",
-    "start": 7.66,
-    "end": 8.78
-   },
-   {
-    "text": "access",
-    "start": 8.78,
-    "end": 9.28
-   },
-   {
-    "text": "and",
-    "start": 9.28,
-    "end": 9.6
-   },
-   {
-    "text": "encryption",
-    "start": 9.6,
-    "end": 10.0
-   },
-   {
-    "text": "for",
-    "start": 10.0,
-    "end": 10.38
-   },
-   {
-    "text": "sensitive",
-    "start": 10.38,
-    "end": 10.82
-   },
-   {
-    "text": "data,",
-    "start": 10.82,
-    "end": 11.34
-   },
-   {
-    "text": "a",
-    "start": 11.98,
-    "end": 12.08
-   },
-   {
-    "text": "structured",
-    "start": 12.08,
-    "end": 12.44
-   },
-   {
-    "text": "training",
-    "start": 12.44,
-    "end": 12.9
-   },
-   {
-    "text": "plan,",
-    "start": 12.9,
-    "end": 13.34
-   },
-   {
-    "text": "and",
-    "start": 13.76,
-    "end": 13.96
-   },
-   {
-    "text": "an",
-    "start": 13.96,
-    "end": 14.06
-   },
-   {
-    "text": "integration",
-    "start": 14.06,
-    "end": 14.54
-   },
-   {
-    "text": "roadmap",
-    "start": 14.54,
-    "end": 15.2
-   },
-   {
-    "text": "agreed",
-    "start": 15.2,
-    "end": 15.94
-   },
-   {
-    "text": "with",
-    "start": 15.94,
-    "end": 16.36
-   },
-   {
-    "text": "the",
-    "start": 16.36,
-    "end": 16.52
-   },
-   {
-    "text": "GIS",
-    "start": 16.52,
-    "end": 17.14
-   },
-   {
-    "text": "core",
-    "start": 17.14,
-    "end": 17.44
-   },
-   {
-    "text": "team.",
-    "start": 17.44,
-    "end": 17.76
    }
   ]
  },
@@ -9936,525 +9655,6 @@
    }
   ]
  },
- "w10": {
-  "scene": "s6",
-  "presenter": "P2",
-  "text": "The expected benefits, which have not been tested, are: better use of field crew time, more consistent route planning, fewer incomplete records reaching QAQC, and a faster response to exceptional cases.",
-  "duration": 13.662,
-  "words": [
-   {
-    "text": "The",
-    "start": 0.0,
-    "end": 0.14
-   },
-   {
-    "text": "expected",
-    "start": 0.14,
-    "end": 0.6
-   },
-   {
-    "text": "benefits,",
-    "start": 0.6,
-    "end": 1.14
-   },
-   {
-    "text": "which",
-    "start": 1.52,
-    "end": 1.7
-   },
-   {
-    "text": "have",
-    "start": 1.7,
-    "end": 1.84
-   },
-   {
-    "text": "not",
-    "start": 1.84,
-    "end": 2.02
-   },
-   {
-    "text": "been",
-    "start": 2.02,
-    "end": 2.24
-   },
-   {
-    "text": "tested,",
-    "start": 2.24,
-    "end": 2.74
-   },
-   {
-    "text": "are:",
-    "start": 3.2,
-    "end": 3.66
-   },
-   {
-    "text": "better",
-    "start": 3.66,
-    "end": 4.02
-   },
-   {
-    "text": "use",
-    "start": 4.02,
-    "end": 4.26
-   },
-   {
-    "text": "of",
-    "start": 4.26,
-    "end": 4.48
-   },
-   {
-    "text": "field",
-    "start": 4.48,
-    "end": 4.78
-   },
-   {
-    "text": "crew",
-    "start": 4.78,
-    "end": 5.06
-   },
-   {
-    "text": "time,",
-    "start": 5.06,
-    "end": 5.46
-   },
-   {
-    "text": "more",
-    "start": 5.98,
-    "end": 6.08
-   },
-   {
-    "text": "consistent",
-    "start": 6.08,
-    "end": 6.64
-   },
-   {
-    "text": "route",
-    "start": 6.64,
-    "end": 6.96
-   },
-   {
-    "text": "planning,",
-    "start": 6.96,
-    "end": 7.44
-   },
-   {
-    "text": "fewer",
-    "start": 7.9,
-    "end": 8.14
-   },
-   {
-    "text": "incomplete",
-    "start": 8.14,
-    "end": 8.68
-   },
-   {
-    "text": "records",
-    "start": 8.68,
-    "end": 9.26
-   },
-   {
-    "text": "reaching",
-    "start": 9.26,
-    "end": 9.8
-   },
-   {
-    "text": "QAQC,",
-    "start": 9.8,
-    "end": 10.6
-   },
-   {
-    "text": "and",
-    "start": 10.6,
-    "end": 10.84
-   },
-   {
-    "text": "a",
-    "start": 10.84,
-    "end": 10.98
-   },
-   {
-    "text": "faster",
-    "start": 10.98,
-    "end": 11.32
-   },
-   {
-    "text": "response",
-    "start": 11.32,
-    "end": 11.86
-   },
-   {
-    "text": "to",
-    "start": 11.86,
-    "end": 12.28
-   },
-   {
-    "text": "exceptional",
-    "start": 12.28,
-    "end": 12.8
-   },
-   {
-    "text": "cases.",
-    "start": 12.8,
-    "end": 13.24
-   }
-  ]
- },
- "w11": {
-  "scene": "s6",
-  "presenter": "P2",
-  "text": "Implementation would require reliable historical data, agreed risk indicators, validation rules defined together with QAQC reviewers, and support from the system's technical partners.",
-  "duration": 13.014,
-  "words": [
-   {
-    "text": "Implementation",
-    "start": 0.0,
-    "end": 0.62
-   },
-   {
-    "text": "would",
-    "start": 0.62,
-    "end": 1.38
-   },
-   {
-    "text": "require",
-    "start": 1.38,
-    "end": 1.86
-   },
-   {
-    "text": "reliable",
-    "start": 1.86,
-    "end": 2.48
-   },
-   {
-    "text": "historical",
-    "start": 2.48,
-    "end": 2.96
-   },
-   {
-    "text": "data,",
-    "start": 2.96,
-    "end": 3.62
-   },
-   {
-    "text": "agreed",
-    "start": 4.1,
-    "end": 4.5
-   },
-   {
-    "text": "risk",
-    "start": 4.5,
-    "end": 4.9
-   },
-   {
-    "text": "indicators,",
-    "start": 4.9,
-    "end": 5.54
-   },
-   {
-    "text": "validation",
-    "start": 6.18,
-    "end": 6.46
-   },
-   {
-    "text": "rules",
-    "start": 6.46,
-    "end": 7.14
-   },
-   {
-    "text": "defined",
-    "start": 7.14,
-    "end": 7.66
-   },
-   {
-    "text": "together",
-    "start": 7.66,
-    "end": 8.1
-   },
-   {
-    "text": "with",
-    "start": 8.1,
-    "end": 8.72
-   },
-   {
-    "text": "QAQC",
-    "start": 8.72,
-    "end": 8.98
-   },
-   {
-    "text": "reviewers,",
-    "start": 8.98,
-    "end": 9.5
-   },
-   {
-    "text": "and",
-    "start": 9.86,
-    "end": 10.22
-   },
-   {
-    "text": "support",
-    "start": 10.22,
-    "end": 10.6
-   },
-   {
-    "text": "from",
-    "start": 10.6,
-    "end": 10.92
-   },
-   {
-    "text": "the",
-    "start": 10.92,
-    "end": 11.08
-   },
-   {
-    "text": "system's",
-    "start": 11.08,
-    "end": 11.72
-   },
-   {
-    "text": "technical",
-    "start": 11.72,
-    "end": 12.1
-   },
-   {
-    "text": "partners.",
-    "start": 12.1,
-    "end": 12.7
-   }
-  ]
- },
- "w12": {
-  "scene": "s6",
-  "presenter": "P2",
-  "text": "There are limitations too. A risk score is only as good as its data. Optimised routes depend on accurate site and road information. And alerts must be tuned, so that staff are not overwhelmed by false alarms. A pilot in one region is recommended first.",
-  "duration": 17.65,
-  "words": [
-   {
-    "text": "There",
-    "start": 0.0,
-    "end": 0.16
-   },
-   {
-    "text": "are",
-    "start": 0.16,
-    "end": 0.32
-   },
-   {
-    "text": "limitations",
-    "start": 0.32,
-    "end": 0.76
-   },
-   {
-    "text": "too.",
-    "start": 0.76,
-    "end": 1.42
-   },
-   {
-    "text": "A",
-    "start": 1.9,
-    "end": 2.0
-   },
-   {
-    "text": "risk",
-    "start": 2.0,
-    "end": 2.18
-   },
-   {
-    "text": "score",
-    "start": 2.18,
-    "end": 2.54
-   },
-   {
-    "text": "is",
-    "start": 2.54,
-    "end": 2.74
-   },
-   {
-    "text": "only",
-    "start": 2.74,
-    "end": 3.04
-   },
-   {
-    "text": "as",
-    "start": 3.04,
-    "end": 3.26
-   },
-   {
-    "text": "good",
-    "start": 3.26,
-    "end": 3.44
-   },
-   {
-    "text": "as",
-    "start": 3.44,
-    "end": 3.6
-   },
-   {
-    "text": "its",
-    "start": 3.6,
-    "end": 3.76
-   },
-   {
-    "text": "data.",
-    "start": 3.76,
-    "end": 4.18
-   },
-   {
-    "text": "Optimised",
-    "start": 4.82,
-    "end": 5.34
-   },
-   {
-    "text": "routes",
-    "start": 5.34,
-    "end": 5.76
-   },
-   {
-    "text": "depend",
-    "start": 5.76,
-    "end": 6.2
-   },
-   {
-    "text": "on",
-    "start": 6.2,
-    "end": 6.4
-   },
-   {
-    "text": "accurate",
-    "start": 6.4,
-    "end": 6.74
-   },
-   {
-    "text": "site",
-    "start": 6.74,
-    "end": 7.16
-   },
-   {
-    "text": "and",
-    "start": 7.16,
-    "end": 7.54
-   },
-   {
-    "text": "road",
-    "start": 7.54,
-    "end": 7.82
-   },
-   {
-    "text": "information.",
-    "start": 7.82,
-    "end": 8.46
-   },
-   {
-    "text": "And",
-    "start": 9.16,
-    "end": 9.2
-   },
-   {
-    "text": "alerts",
-    "start": 9.2,
-    "end": 9.52
-   },
-   {
-    "text": "must",
-    "start": 9.52,
-    "end": 9.8
-   },
-   {
-    "text": "be",
-    "start": 9.8,
-    "end": 10.06
-   },
-   {
-    "text": "tuned,",
-    "start": 10.06,
-    "end": 10.48
-   },
-   {
-    "text": "so",
-    "start": 10.48,
-    "end": 11.08
-   },
-   {
-    "text": "that",
-    "start": 11.08,
-    "end": 11.26
-   },
-   {
-    "text": "staff",
-    "start": 11.26,
-    "end": 11.62
-   },
-   {
-    "text": "are",
-    "start": 11.62,
-    "end": 11.88
-   },
-   {
-    "text": "not",
-    "start": 11.88,
-    "end": 12.04
-   },
-   {
-    "text": "overwhelmed",
-    "start": 12.04,
-    "end": 12.6
-   },
-   {
-    "text": "by",
-    "start": 12.6,
-    "end": 13.02
-   },
-   {
-    "text": "false",
-    "start": 13.02,
-    "end": 13.32
-   },
-   {
-    "text": "alarms.",
-    "start": 13.32,
-    "end": 13.88
-   },
-   {
-    "text": "A",
-    "start": 14.58,
-    "end": 14.7
-   },
-   {
-    "text": "pilot",
-    "start": 14.7,
-    "end": 14.98
-   },
-   {
-    "text": "in",
-    "start": 14.98,
-    "end": 15.26
-   },
-   {
-    "text": "one",
-    "start": 15.26,
-    "end": 15.48
-   },
-   {
-    "text": "region",
-    "start": 15.48,
-    "end": 15.86
-   },
-   {
-    "text": "is",
-    "start": 15.86,
-    "end": 16.34
-   },
-   {
-    "text": "recommended",
-    "start": 16.34,
-    "end": 16.82
-   },
-   {
-    "text": "first.",
-    "start": 16.82,
-    "end": 17.34
-   }
-  ]
- },
  "g1": {
   "scene": "s7",
   "presenter": "P2",
@@ -11620,6 +10820,1177 @@
     "text": "transition.",
     "start": 15.7,
     "end": 16.14
+   }
+  ]
+ },
+ "e1": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "Next, E: Evaluation of Options. Before any investment, our three LMU-MoWA 2.0 proposals should be compared, so that the right one is piloted first.",
+  "duration": 12.162,
+  "words": [
+   {
+    "text": "Next,",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "text": "E:",
+    "start": 0.36,
+    "end": 0.78
+   },
+   {
+    "text": "Evaluation",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "of",
+    "start": 1.52,
+    "end": 1.98
+   },
+   {
+    "text": "Options.",
+    "start": 1.98,
+    "end": 2.42
+   },
+   {
+    "text": "Before",
+    "start": 3.12,
+    "end": 3.34
+   },
+   {
+    "text": "any",
+    "start": 3.34,
+    "end": 3.66
+   },
+   {
+    "text": "investment,",
+    "start": 3.66,
+    "end": 4.28
+   },
+   {
+    "text": "our",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "three",
+    "start": 4.88,
+    "end": 5.28
+   },
+   {
+    "text": "LMU-MoWA",
+    "start": 5.28,
+    "end": 6.46
+   },
+   {
+    "text": "2.0",
+    "start": 6.46,
+    "end": 7.64
+   },
+   {
+    "text": "proposals",
+    "start": 7.64,
+    "end": 8.14
+   },
+   {
+    "text": "should",
+    "start": 8.14,
+    "end": 8.62
+   },
+   {
+    "text": "be",
+    "start": 8.62,
+    "end": 8.8
+   },
+   {
+    "text": "compared,",
+    "start": 8.8,
+    "end": 9.34
+   },
+   {
+    "text": "so",
+    "start": 9.34,
+    "end": 9.98
+   },
+   {
+    "text": "that",
+    "start": 9.98,
+    "end": 10.14
+   },
+   {
+    "text": "the",
+    "start": 10.14,
+    "end": 10.28
+   },
+   {
+    "text": "right",
+    "start": 10.28,
+    "end": 10.48
+   },
+   {
+    "text": "one",
+    "start": 10.48,
+    "end": 10.76
+   },
+   {
+    "text": "is",
+    "start": 10.76,
+    "end": 10.96
+   },
+   {
+    "text": "piloted",
+    "start": 10.96,
+    "end": 11.42
+   },
+   {
+    "text": "first.",
+    "start": 11.42,
+    "end": 11.82
+   }
+  ]
+ },
+ "e2": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "We compare them on six criteria: expected benefits, feasibility, cost, implementation risk, data requirements, and staff skills. These ratings are our group's qualitative judgement, not actual TNB costs or tested results.",
+  "duration": 16.439,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "compare",
+    "start": 0.12,
+    "end": 0.44
+   },
+   {
+    "text": "them",
+    "start": 0.44,
+    "end": 0.68
+   },
+   {
+    "text": "on",
+    "start": 0.68,
+    "end": 0.92
+   },
+   {
+    "text": "six",
+    "start": 0.92,
+    "end": 1.22
+   },
+   {
+    "text": "criteria:",
+    "start": 1.22,
+    "end": 1.96
+   },
+   {
+    "text": "expected",
+    "start": 2.72,
+    "end": 2.9
+   },
+   {
+    "text": "benefits,",
+    "start": 2.9,
+    "end": 3.6
+   },
+   {
+    "text": "feasibility,",
+    "start": 3.94,
+    "end": 4.38
+   },
+   {
+    "text": "cost,",
+    "start": 4.94,
+    "end": 5.2
+   },
+   {
+    "text": "implementation",
+    "start": 5.7,
+    "end": 6.18
+   },
+   {
+    "text": "risk,",
+    "start": 6.18,
+    "end": 6.72
+   },
+   {
+    "text": "data",
+    "start": 7.1,
+    "end": 7.3
+   },
+   {
+    "text": "requirements,",
+    "start": 7.3,
+    "end": 7.92
+   },
+   {
+    "text": "and",
+    "start": 8.34,
+    "end": 8.46
+   },
+   {
+    "text": "staff",
+    "start": 8.46,
+    "end": 8.82
+   },
+   {
+    "text": "skills.",
+    "start": 8.82,
+    "end": 9.42
+   },
+   {
+    "text": "These",
+    "start": 10.1,
+    "end": 10.34
+   },
+   {
+    "text": "ratings",
+    "start": 10.34,
+    "end": 10.74
+   },
+   {
+    "text": "are",
+    "start": 10.74,
+    "end": 11.06
+   },
+   {
+    "text": "our",
+    "start": 11.06,
+    "end": 11.22
+   },
+   {
+    "text": "group's",
+    "start": 11.22,
+    "end": 11.56
+   },
+   {
+    "text": "qualitative",
+    "start": 11.56,
+    "end": 12.0
+   },
+   {
+    "text": "judgement,",
+    "start": 12.0,
+    "end": 13.08
+   },
+   {
+    "text": "not",
+    "start": 13.08,
+    "end": 13.32
+   },
+   {
+    "text": "actual",
+    "start": 13.32,
+    "end": 13.84
+   },
+   {
+    "text": "TNB",
+    "start": 13.84,
+    "end": 14.36
+   },
+   {
+    "text": "costs",
+    "start": 14.36,
+    "end": 14.8
+   },
+   {
+    "text": "or",
+    "start": 14.8,
+    "end": 15.26
+   },
+   {
+    "text": "tested",
+    "start": 15.26,
+    "end": 15.64
+   },
+   {
+    "text": "results.",
+    "start": 15.64,
+    "end": 16.08
+   }
+  ]
+ },
+ "e3": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "Risk-based prioritisation could bring a high benefit, but it depends on clean historical data and agreed risk indicators. Its data requirement and implementation risk are high.",
+  "duration": 12.964,
+  "words": [
+   {
+    "text": "Risk-based",
+    "start": 0.05,
+    "end": 0.6
+   },
+   {
+    "text": "prioritisation",
+    "start": 0.6,
+    "end": 1.7
+   },
+   {
+    "text": "could",
+    "start": 1.7,
+    "end": 2.16
+   },
+   {
+    "text": "bring",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "a",
+    "start": 2.44,
+    "end": 2.6
+   },
+   {
+    "text": "high",
+    "start": 2.6,
+    "end": 2.92
+   },
+   {
+    "text": "benefit,",
+    "start": 2.92,
+    "end": 3.46
+   },
+   {
+    "text": "but",
+    "start": 3.78,
+    "end": 4.08
+   },
+   {
+    "text": "it",
+    "start": 4.08,
+    "end": 4.18
+   },
+   {
+    "text": "depends",
+    "start": 4.18,
+    "end": 4.5
+   },
+   {
+    "text": "on",
+    "start": 4.5,
+    "end": 4.78
+   },
+   {
+    "text": "clean",
+    "start": 4.78,
+    "end": 5.16
+   },
+   {
+    "text": "historical",
+    "start": 5.16,
+    "end": 5.62
+   },
+   {
+    "text": "data",
+    "start": 5.62,
+    "end": 6.18
+   },
+   {
+    "text": "and",
+    "start": 6.18,
+    "end": 6.76
+   },
+   {
+    "text": "agreed",
+    "start": 6.76,
+    "end": 7.16
+   },
+   {
+    "text": "risk",
+    "start": 7.16,
+    "end": 7.58
+   },
+   {
+    "text": "indicators.",
+    "start": 7.58,
+    "end": 8.26
+   },
+   {
+    "text": "Its",
+    "start": 9.08,
+    "end": 9.22
+   },
+   {
+    "text": "data",
+    "start": 9.22,
+    "end": 9.52
+   },
+   {
+    "text": "requirement",
+    "start": 9.52,
+    "end": 10.08
+   },
+   {
+    "text": "and",
+    "start": 10.08,
+    "end": 10.68
+   },
+   {
+    "text": "implementation",
+    "start": 10.68,
+    "end": 11.32
+   },
+   {
+    "text": "risk",
+    "start": 11.32,
+    "end": 11.88
+   },
+   {
+    "text": "are",
+    "start": 11.88,
+    "end": 12.38
+   },
+   {
+    "text": "high.",
+    "start": 12.38,
+    "end": 12.72
+   }
+  ]
+ },
+ "e4": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "Route optimisation could reduce travel, but it needs accurate road and crew data, may need a specialised tool, and works best once risk scores exist. Its cost and complexity are likely the highest.",
+  "duration": 13.819,
+  "words": [
+   {
+    "text": "Route",
+    "start": 0.05,
+    "end": 0.465
+   },
+   {
+    "text": "optimisation",
+    "start": 0.465,
+    "end": 0.88
+   },
+   {
+    "text": "could",
+    "start": 0.88,
+    "end": 1.34
+   },
+   {
+    "text": "reduce",
+    "start": 1.34,
+    "end": 1.74
+   },
+   {
+    "text": "travel,",
+    "start": 1.74,
+    "end": 2.18
+   },
+   {
+    "text": "but",
+    "start": 2.56,
+    "end": 2.78
+   },
+   {
+    "text": "it",
+    "start": 2.78,
+    "end": 2.88
+   },
+   {
+    "text": "needs",
+    "start": 2.88,
+    "end": 3.1
+   },
+   {
+    "text": "accurate",
+    "start": 3.1,
+    "end": 3.58
+   },
+   {
+    "text": "road",
+    "start": 3.58,
+    "end": 4.06
+   },
+   {
+    "text": "and",
+    "start": 4.06,
+    "end": 4.24
+   },
+   {
+    "text": "crew",
+    "start": 4.24,
+    "end": 4.48
+   },
+   {
+    "text": "data,",
+    "start": 4.48,
+    "end": 4.88
+   },
+   {
+    "text": "may",
+    "start": 5.26,
+    "end": 5.44
+   },
+   {
+    "text": "need",
+    "start": 5.44,
+    "end": 5.66
+   },
+   {
+    "text": "a",
+    "start": 5.66,
+    "end": 5.8
+   },
+   {
+    "text": "specialised",
+    "start": 5.8,
+    "end": 6.34
+   },
+   {
+    "text": "tool,",
+    "start": 6.34,
+    "end": 6.88
+   },
+   {
+    "text": "and",
+    "start": 7.26,
+    "end": 7.46
+   },
+   {
+    "text": "works",
+    "start": 7.46,
+    "end": 7.7
+   },
+   {
+    "text": "best",
+    "start": 7.7,
+    "end": 8.1
+   },
+   {
+    "text": "once",
+    "start": 8.1,
+    "end": 8.4
+   },
+   {
+    "text": "risk",
+    "start": 8.4,
+    "end": 8.8
+   },
+   {
+    "text": "scores",
+    "start": 8.8,
+    "end": 9.26
+   },
+   {
+    "text": "exist.",
+    "start": 9.26,
+    "end": 9.74
+   },
+   {
+    "text": "Its",
+    "start": 10.54,
+    "end": 10.7
+   },
+   {
+    "text": "cost",
+    "start": 10.7,
+    "end": 10.98
+   },
+   {
+    "text": "and",
+    "start": 10.98,
+    "end": 11.46
+   },
+   {
+    "text": "complexity",
+    "start": 11.46,
+    "end": 12.12
+   },
+   {
+    "text": "are",
+    "start": 12.12,
+    "end": 12.58
+   },
+   {
+    "text": "likely",
+    "start": 12.58,
+    "end": 12.86
+   },
+   {
+    "text": "the",
+    "start": 12.86,
+    "end": 13.1
+   },
+   {
+    "text": "highest.",
+    "start": 13.1,
+    "end": 13.5
+   }
+  ]
+ },
+ "e5": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "Automated validation builds directly on the existing digital checklist and QAQC rules. It needs little new data or skill, so its expected cost and risk are the lowest.",
+  "duration": 12.333,
+  "words": [
+   {
+    "text": "Automated",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "validation",
+    "start": 0.6,
+    "end": 1.06
+   },
+   {
+    "text": "builds",
+    "start": 1.06,
+    "end": 1.96
+   },
+   {
+    "text": "directly",
+    "start": 1.96,
+    "end": 2.44
+   },
+   {
+    "text": "on",
+    "start": 2.44,
+    "end": 2.9
+   },
+   {
+    "text": "the",
+    "start": 2.9,
+    "end": 3.04
+   },
+   {
+    "text": "existing",
+    "start": 3.04,
+    "end": 3.52
+   },
+   {
+    "text": "digital",
+    "start": 3.52,
+    "end": 3.98
+   },
+   {
+    "text": "checklist",
+    "start": 3.98,
+    "end": 4.52
+   },
+   {
+    "text": "and",
+    "start": 4.52,
+    "end": 5.08
+   },
+   {
+    "text": "QAQC",
+    "start": 5.08,
+    "end": 5.34
+   },
+   {
+    "text": "rules.",
+    "start": 5.34,
+    "end": 5.86
+   },
+   {
+    "text": "It",
+    "start": 6.54,
+    "end": 6.66
+   },
+   {
+    "text": "needs",
+    "start": 6.66,
+    "end": 6.94
+   },
+   {
+    "text": "little",
+    "start": 6.94,
+    "end": 7.14
+   },
+   {
+    "text": "new",
+    "start": 7.14,
+    "end": 7.5
+   },
+   {
+    "text": "data",
+    "start": 7.5,
+    "end": 7.84
+   },
+   {
+    "text": "or",
+    "start": 7.84,
+    "end": 8.18
+   },
+   {
+    "text": "skill,",
+    "start": 8.18,
+    "end": 8.6
+   },
+   {
+    "text": "so",
+    "start": 8.6,
+    "end": 9.22
+   },
+   {
+    "text": "its",
+    "start": 9.22,
+    "end": 9.36
+   },
+   {
+    "text": "expected",
+    "start": 9.36,
+    "end": 9.84
+   },
+   {
+    "text": "cost",
+    "start": 9.84,
+    "end": 10.22
+   },
+   {
+    "text": "and",
+    "start": 10.22,
+    "end": 10.74
+   },
+   {
+    "text": "risk",
+    "start": 10.74,
+    "end": 11.04
+   },
+   {
+    "text": "are",
+    "start": 11.04,
+    "end": 11.48
+   },
+   {
+    "text": "the",
+    "start": 11.48,
+    "end": 11.6
+   },
+   {
+    "text": "lowest.",
+    "start": 11.6,
+    "end": 11.94
+   }
+  ]
+ },
+ "e6": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "We therefore recommend piloting automated data validation and alerts first. It is the most feasible option, and it improves the data quality that the other two options depend on. Risk-based prioritisation could follow, and route optimisation last.",
+  "duration": 17.254,
+  "words": [
+   {
+    "text": "We",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "therefore",
+    "start": 0.14,
+    "end": 0.48
+   },
+   {
+    "text": "recommend",
+    "start": 0.48,
+    "end": 1.02
+   },
+   {
+    "text": "piloting",
+    "start": 1.02,
+    "end": 2.34
+   },
+   {
+    "text": "automated",
+    "start": 2.34,
+    "end": 2.34
+   },
+   {
+    "text": "data",
+    "start": 2.34,
+    "end": 2.66
+   },
+   {
+    "text": "validation",
+    "start": 2.66,
+    "end": 3.32
+   },
+   {
+    "text": "and",
+    "start": 3.32,
+    "end": 3.9
+   },
+   {
+    "text": "alerts",
+    "start": 3.9,
+    "end": 4.2
+   },
+   {
+    "text": "first.",
+    "start": 4.2,
+    "end": 4.7
+   },
+   {
+    "text": "It",
+    "start": 5.38,
+    "end": 5.48
+   },
+   {
+    "text": "is",
+    "start": 5.48,
+    "end": 5.62
+   },
+   {
+    "text": "the",
+    "start": 5.62,
+    "end": 5.76
+   },
+   {
+    "text": "most",
+    "start": 5.76,
+    "end": 6.0
+   },
+   {
+    "text": "feasible",
+    "start": 6.0,
+    "end": 6.44
+   },
+   {
+    "text": "option,",
+    "start": 6.44,
+    "end": 6.98
+   },
+   {
+    "text": "and",
+    "start": 6.98,
+    "end": 7.56
+   },
+   {
+    "text": "it",
+    "start": 7.56,
+    "end": 7.66
+   },
+   {
+    "text": "improves",
+    "start": 7.66,
+    "end": 8.18
+   },
+   {
+    "text": "the",
+    "start": 8.18,
+    "end": 8.4
+   },
+   {
+    "text": "data",
+    "start": 8.4,
+    "end": 8.66
+   },
+   {
+    "text": "quality",
+    "start": 8.66,
+    "end": 9.16
+   },
+   {
+    "text": "that",
+    "start": 9.16,
+    "end": 9.74
+   },
+   {
+    "text": "the",
+    "start": 9.74,
+    "end": 9.88
+   },
+   {
+    "text": "other",
+    "start": 9.88,
+    "end": 10.1
+   },
+   {
+    "text": "two",
+    "start": 10.1,
+    "end": 10.34
+   },
+   {
+    "text": "options",
+    "start": 10.34,
+    "end": 10.84
+   },
+   {
+    "text": "depend",
+    "start": 10.84,
+    "end": 11.22
+   },
+   {
+    "text": "on.",
+    "start": 11.22,
+    "end": 11.7
+   },
+   {
+    "text": "Risk-based",
+    "start": 11.7,
+    "end": 12.81
+   },
+   {
+    "text": "prioritisation",
+    "start": 12.81,
+    "end": 13.92
+   },
+   {
+    "text": "could",
+    "start": 13.92,
+    "end": 14.26
+   },
+   {
+    "text": "follow,",
+    "start": 14.26,
+    "end": 14.68
+   },
+   {
+    "text": "and",
+    "start": 14.68,
+    "end": 15.28
+   },
+   {
+    "text": "route",
+    "start": 15.28,
+    "end": 15.56
+   },
+   {
+    "text": "optimisation",
+    "start": 15.56,
+    "end": 16.36
+   },
+   {
+    "text": "last.",
+    "start": 16.36,
+    "end": 16.92
+   }
+  ]
+ },
+ "e7": {
+  "scene": "se",
+  "presenter": "P2",
+  "text": "The pilot could be judged with four indicators: the share of records passing validation at first submission, the number of records returned by QAQC, the time from site visit to approved report, and user satisfaction. Targets would be set after a baseline is measured.",
+  "duration": 18.064,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "pilot",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "text": "could",
+    "start": 0.36,
+    "end": 0.6
+   },
+   {
+    "text": "be",
+    "start": 0.6,
+    "end": 0.76
+   },
+   {
+    "text": "judged",
+    "start": 0.76,
+    "end": 1.1
+   },
+   {
+    "text": "with",
+    "start": 1.1,
+    "end": 1.5
+   },
+   {
+    "text": "four",
+    "start": 1.5,
+    "end": 1.84
+   },
+   {
+    "text": "indicators:",
+    "start": 1.84,
+    "end": 2.44
+   },
+   {
+    "text": "the",
+    "start": 3.18,
+    "end": 3.28
+   },
+   {
+    "text": "share",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "of",
+    "start": 3.52,
+    "end": 3.76
+   },
+   {
+    "text": "records",
+    "start": 3.76,
+    "end": 4.16
+   },
+   {
+    "text": "passing",
+    "start": 4.16,
+    "end": 4.74
+   },
+   {
+    "text": "validation",
+    "start": 4.74,
+    "end": 5.32
+   },
+   {
+    "text": "at",
+    "start": 5.32,
+    "end": 5.62
+   },
+   {
+    "text": "first",
+    "start": 5.62,
+    "end": 5.96
+   },
+   {
+    "text": "submission,",
+    "start": 5.96,
+    "end": 6.54
+   },
+   {
+    "text": "the",
+    "start": 7.1,
+    "end": 7.18
+   },
+   {
+    "text": "number",
+    "start": 7.18,
+    "end": 7.4
+   },
+   {
+    "text": "of",
+    "start": 7.4,
+    "end": 7.6
+   },
+   {
+    "text": "records",
+    "start": 7.6,
+    "end": 8.04
+   },
+   {
+    "text": "returned",
+    "start": 8.04,
+    "end": 8.54
+   },
+   {
+    "text": "by",
+    "start": 8.54,
+    "end": 8.88
+   },
+   {
+    "text": "QAQC,",
+    "start": 8.88,
+    "end": 9.66
+   },
+   {
+    "text": "the",
+    "start": 9.66,
+    "end": 9.86
+   },
+   {
+    "text": "time",
+    "start": 9.86,
+    "end": 10.12
+   },
+   {
+    "text": "from",
+    "start": 10.12,
+    "end": 10.38
+   },
+   {
+    "text": "site",
+    "start": 10.38,
+    "end": 10.66
+   },
+   {
+    "text": "visit",
+    "start": 10.66,
+    "end": 11.02
+   },
+   {
+    "text": "to",
+    "start": 11.02,
+    "end": 11.46
+   },
+   {
+    "text": "approved",
+    "start": 11.46,
+    "end": 11.86
+   },
+   {
+    "text": "report,",
+    "start": 11.86,
+    "end": 12.42
+   },
+   {
+    "text": "and",
+    "start": 12.92,
+    "end": 13.02
+   },
+   {
+    "text": "user",
+    "start": 13.02,
+    "end": 13.3
+   },
+   {
+    "text": "satisfaction.",
+    "start": 13.3,
+    "end": 14.12
+   },
+   {
+    "text": "Targets",
+    "start": 15.06,
+    "end": 15.32
+   },
+   {
+    "text": "would",
+    "start": 15.32,
+    "end": 15.48
+   },
+   {
+    "text": "be",
+    "start": 15.48,
+    "end": 15.64
+   },
+   {
+    "text": "set",
+    "start": 15.64,
+    "end": 16.02
+   },
+   {
+    "text": "after",
+    "start": 16.02,
+    "end": 16.58
+   },
+   {
+    "text": "a",
+    "start": 16.58,
+    "end": 16.72
+   },
+   {
+    "text": "baseline",
+    "start": 16.72,
+    "end": 17.08
+   },
+   {
+    "text": "is",
+    "start": 17.08,
+    "end": 17.44
+   },
+   {
+    "text": "measured.",
+    "start": 17.44,
+    "end": 17.82
    }
   ]
  }

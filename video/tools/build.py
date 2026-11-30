@@ -15,30 +15,30 @@ TARGET = 1200.0  # 20:00
 
 PRESENTERS = {  # edit names here, then re-run build.py
     "P1": ("ARIF FIRDAUS BIN MOSLIM", "Horizon Scanning · Internal Audit"),
-    "P2": ("HAZRIN ASHWAD BIN HAWARI", "New Model Generation · Gap Analysis"),
+    "P2": ("HAZRIN ASHWAD BIN HAWARI", "New Model · Gap Analysis · Evaluation"),
 }
 STUDENT_ID = {"P1": "2025537477", "P2": "2025521867"}
 INTRO = 7.4  # UiTM mockup intro (assets/intro/uitm_intro.mp4) plays before scene 1
-STAGE = {"s1": None, "s2": "H", "s3": "I", "s4": "I", "s5": "N", "s6": "N", "s7": "G", "s8": "G", "s9": None}
-STAGE_NAME = {"H": "Horizon Scanning", "I": "Internal Audit", "N": "New Model Generation", "G": "Gap Analysis"}
+STAGE = {"s1": None, "s2": "H", "s3": "I", "s4": "I", "s5": "N", "s6": "N", "s7": "G", "se": "E", "s8": "E", "s9": None}
+STAGE_NAME = {"H": "Horizon Scanning", "I": "Internal Audit", "N": "New Model Generation", "G": "Gap Analysis", "E": "Evaluation of Options"}
 SECTION = {
     "s1": "Introduction", "s2": "Horizon Scanning", "s3": "Internal Audit · Current Workflow",
     "s4": "Internal Audit · Existing Digital Systems", "s5": "New Model Generation · LMU-MoWA 2.0",
     "s6": "New Model · LMU-MoWA 2.0 Workflow", "s7": "Gap Analysis", "s8": "Benefits & Challenges",
-    "s9": "Conclusion",
+    "se": "Evaluation of Options", "s9": "Conclusion",
 }
 SRC_DECK = "Source: LMU-PSD, LMU-MoWA project briefing (TNB, 2025) · as reported"
 SRC_VID = "Footage: LMU-MoWA official videos (TNB LMU-PSD)"
 
 # ------------------------------------------------------------------ timing
-LEAD = {"s1": 0.5, "s2": 3.4, "s3": 3.4, "s4": 2.2, "s5": 3.4, "s6": 2.0, "s7": 3.4, "s8": 1.6, "s9": 1.6}
-HOLD_AFTER = {"h3": 8.0, "q1a": 7.0, "q2a": 7.0, "q3a": 7.0, "q1b": 1.6, "q2b": 1.6, "q3b": 1.6,
-              "cc4": 6.0, "es10": 0.6, "hs7": 0.6, "ia9": 0.4}
-TAIL = {"s9": 21.0}  # references card at the end
+LEAD = {"s1": 0.5, "s2": 2.6, "s3": 2.6, "s4": 1.6, "s5": 2.6, "s6": 1.4, "s7": 2.6, "se": 2.6, "s8": 1.2, "s9": 1.2}
+HOLD_AFTER = {"h3": 6.5, "q1a": 5.0, "q2a": 5.0, "q3a": 5.0, "q1b": 1.2, "q2b": 1.2, "q3b": 1.2,
+              "cc4": 5.0, "es10": 0.6, "hs7": 0.6, "ia9": 0.4}
+TAIL = {"s9": 17.0}  # references card at the end
 # beats that open a new visual panel get extra breathing room (a cut needs time to land)
-TRANS = set("i1 i2 i3 i4 i5 i6 hs8 hs10 hs11 q1a ia2 ia3 ia4 ia5 ia6 ia7 ia8 ia9 ia10 ia11 es2 es3 es6 es8 es9 es10 es11 es12 q2a "
-            "n2 n3 n4 n6 n8 n10 w10 w11 w12 g2 g3 g4 g5 g6 ga11 q3a bc3 bc3b bc4 cc2 cc3 cc3b cc4".split())
-TRANS_BONUS = 0.8
+TRANS = set("e2 e3 e6 e7 i1 i2 i3 i4 i5 i6 hs8 hs10 q1a ia2 ia3 ia4 ia5 ia6 ia7 ia8 ia9 ia10 ia11 es2 es3 es6 es8 es9 es10 es11 es12 q2a "
+            "n2 n3 n4 n6 n8 n10 w10 w11 w12 g2 g3 g4 g5 g6 ga11 q3a bc3 bc4 cc2 cc3 cc3b cc4".split())
+TRANS_BONUS = 0.4
 
 
 def layout(gap):
@@ -304,7 +304,7 @@ class Scene:
 
     def header(self):
         st = STAGE[self.id]
-        order = ["H", "I", "N", "G"]
+        order = ["H", "I", "N", "G", "E"]
         spans = ""
         for L in order:
             cls = "on" if L == st else ("done" if st and order.index(L) < order.index(st) else "")
@@ -348,7 +348,7 @@ class Scene:
         inner += (f'<svg class="abs" style="left:1680px;top:150px" width="140" height="140" viewBox="0 0 140 140">'
                   f'<circle cx="70" cy="70" r="58" stroke="#1D3A63" stroke-width="10" fill="none"/>'
                   f'<circle id="{p}ring" class="stroke" pathLength="1" cx="70" cy="70" r="58" stroke="#2BD46A" stroke-width="10" transform="rotate(-90 70 70)"/></svg>'
-                  f'<div class="abs ctr" id="{p}n" style="left:1680px;top:150px;width:140px;height:140px;font:800 54px Montserrat">7</div>')
+                  f'<div class="abs ctr" id="{p}n" style="left:1680px;top:150px;width:140px;height:140px;font:800 54px Montserrat">5</div>')
         self.panel("quiz", t0, t1, inner)
         self.F(f"#{p}k", t0 + 0.3)
         self.F(f"#{p}t", t0 + 0.5)
@@ -358,9 +358,9 @@ class Scene:
             self.sfx(tq + 0.9 + i * 0.35, "click-soft.mp3", 0.18)
         # countdown 6s
         self.FT(f"#{p}ring", cd0 - 0.2, {"strokeDashoffset": 1}, {"strokeDashoffset": 0}, 0.3)
-        self.FT(f"#{p}ring", cd0 + 0.2, {"strokeDashoffset": 0}, {"strokeDashoffset": 1}, 6.5, "none")
-        self.js.append(f'CD("#{p}n",{cd0 + 0.2:.3f},6.5);')
-        for k in range(6):
+        self.FT(f"#{p}ring", cd0 + 0.2, {"strokeDashoffset": 0}, {"strokeDashoffset": 1}, 4.5, "none")
+        self.js.append(f'CD("#{p}n",{cd0 + 0.2:.3f},4.5);')
+        for k in range(4):
             self.sfx(cd0 + 0.2 + k * 1.0 + 1.0, "key-press.mp3", 0.25)
         ans = bt(qb) + 0.15
         for i in range(4):
@@ -377,7 +377,7 @@ class Scene:
         return f"""<template>
   <style>{CSS}</style>
   <div id="root" data-composition-id="{self.id}" data-width="1920" data-height="1080" data-layout-allow-overflow>
-    {bg_svg(self.id, int(self.id[1]))}
+    {bg_svg(self.id, sum(map(ord, self.id)) % 9)}
     {''.join(self.html)}
     {''.join(self.top)}
   </div>
@@ -556,12 +556,12 @@ def s1(S):
     # ---- i6 HINGE
     a, b = bt("i6") - 0.1, S.dur
     items = [("H", "Horizon Scanning", "horizon", "P1"), ("I", "Internal Audit", "internal", "P1"),
-             ("N", "New Model Generation", "new", "P2"), ("G", "Gap Analysis", "gap", "P2")]
+             ("N", "New Model Generation", "new", "P2"), ("G", "Gap Analysis", "gap", "P2"), ("E", "Evaluation of Options", "evaluation", "P2")]
     inner = '<div class="abs ctr col" style="left:0;top:180px;width:1920px"><div class="kick" id="s1-gk">Framework</div><div class="h1" id="s1-gt" style="margin-top:16px">The HINGE approach</div></div>'
     for k, (L, nm, kw, p) in enumerate(items):
-        x = 150 + k * 410
-        inner += (f'<div class="card" id="s1-g{k}" style="left:{x}px;top:420px;width:380px;height:360px;padding:34px">'
-                  f'<div style="font:900 130px/1 Montserrat;color:#2BD46A">{L}</div><div class="h3" style="margin-top:20px">{nm}</div>'
+        x = 110 + k * 345
+        inner += (f'<div class="card" id="s1-g{k}" style="left:{x}px;top:400px;width:320px;height:380px;padding:30px">'
+                  f'<div style="font:900 120px/1 Montserrat;color:#2BD46A">{L}</div><div class="h3" style="margin-top:20px;font-size:32px">{nm}</div>'
                   f'<div class="sm" style="margin-top:16px;font-size:21px">Presenter {p[1]}<br>{PRESENTERS[p][0]}</div></div>')
     S.panel("hinge", a, b, inner)
     S.F("#s1-gk", a + 0.1); S.F("#s1-gt", wt("i6", "hinge"))
@@ -635,7 +635,7 @@ def s2(S):
         S.sfx(wt(bid, kw), "click-soft.mp3", 0.3)
 
     # ---- five implications
-    a, b = bt("hs10") - 0.1, bt("hs11") - 0.1
+    a, b = bt("hs10") - 0.1, bt("q1a") - 0.3
     imps = [("clock", "Time-consuming process", "time"), ("down", "Low productivity", "low"),
             ("printer", "Waste: paper, printing, man-hours", "waste"), ("eye", "Weak data integrity & monitoring", "weak"),
             ("frown", "Lower job satisfaction", "lower")]
@@ -651,16 +651,6 @@ def s2(S):
     for k, (_, _, kw) in enumerate(imps):
         S.P(f"#s2-i{k}", wt("hs10", kw), 0.7); S.sfx(wt("hs10", kw), "pop.mp3", 0.22)
 
-    # ---- strong candidate
-    a, b = bt("hs11") - 0.1, bt("q1a") - 0.3
-    inner = ('<div class="abs ctr" style="left:0;top:300px;width:1920px;gap:40px">'
-             f'<div class="card cardg ctr col" id="s2-c1" style="position:relative;width:520px;height:300px">{icon("check", 90, "#2BD46A", 2)}<div class="h3" style="margin-top:20px">Mature technology</div></div>'
-             '<div class="h0" id="s2-c2">+</div>'
-             f'<div class="card cardr ctr col" id="s2-c3" style="position:relative;width:520px;height:300px">{icon("alert", 90, "#FF5C61", 1.6)}<div class="h3" style="margin-top:20px">Real pain points</div></div></div>'
-             '<div class="abs ctr" style="left:0;top:700px;width:1920px"><div class="h2 g" id="s2-c4">= a strong candidate for digital transformation</div></div>')
-    S.panel("cand", a, b, inner)
-    S.P("#s2-c1", wt("hs11", "technology"), 0.7); S.F("#s2-c2", wt("hs11", "and", 0), 0.3, 0); S.P("#s2-c3", wt("hs11", "pain"), 0.7)
-    S.F("#s2-c4", wt("hs11", "strong"))
     S.quiz(1, "q1a", "q1b", "What is the biggest challenge in traditional land data collection?",
            ["Too many GIS layers to manage", "Slow, manual, paper-based work that weakens data integrity",
             "Not enough land parcels to inspect", "Too much automation in the field"], 1)
@@ -1140,7 +1130,7 @@ TAGCOL = {"NEW": ("chipa", "#FFB547"), "EXISTING": ("chipg", "#2BD46A"), "ENHANC
 def s6(S):
     S.html.append('<div class="prop" id="s6-prop" style="width:760px;margin-left:-380px">LMU-MoWA 2.0 · PROPOSED WORKFLOW</div>')
     S.FT("#s6-prop", 0.3, {"opacity": 0}, {"opacity": 1}, 0.5)
-    a, b = 0.2, bt("w10") - 0.1
+    a, b = 0.2, S.dur
     pos = []
     for k in range(8):
         r = k // 4
@@ -1187,45 +1177,6 @@ def s6(S):
     S.D("#s6-rej", wt("w6", "problems"), 0.8); S.F("#s6-rejl", wt("w6", "return")); S.sfx(wt("w6", "problems"), "error.mp3", 0.14)
     S.D("#s6-fb", wt("w9", "feed"), 1.4); S.F("#s6-fbl", wt("w9", "feed") + 0.6); S.sfx(wt("w9", "feed"), "whoosh.mp3", 0.2)
     S.SET("#s6-n7", b - 0.6, {"className": "node"})
-
-    # ---- expected benefits (w10)
-    a, b = bt("w10") - 0.1, bt("w11") - 0.1
-    bens = [("users", "Better use of field crew time", "better"), ("route", "More consistent route planning", "consistent"),
-            ("check", "Fewer incomplete records reaching QAQC", "fewer"), ("bolt", "Faster response to exceptional cases", "faster")]
-    inner = ('<div class="abs ctr col" style="left:0;top:190px;width:1920px"><div class="kick a" id="s6-bk" style="color:#FFB547">Expected benefits · may / could · not yet tested</div>'
-             '<div class="h1" id="s6-bt" style="margin-top:14px">What LMU-MoWA 2.0 could bring</div></div>')
-    for k, (ic, t, kw) in enumerate(bens):
-        x = 130 + k * 425
-        inner += (f'<div class="card carda ctr col" id="s6-b{k}" style="left:{x}px;top:430px;width:395px;height:330px;padding:26px;border-style:dashed">'
-                  f'{icon(ic, 96, "#FFB547", 1.4)}<div style="font:700 29px/1.25 Inter;margin-top:24px">{t}</div></div>')
-    S.panel("ben", a, b, inner)
-    S.F("#s6-bk", a + 0.1); S.F("#s6-bt", a + 0.3)
-    for k, (*_r, kw) in enumerate(bens):
-        S.P(f"#s6-b{k}", wt("w10", kw), 0.7); S.sfx(wt("w10", kw), "pop.mp3", 0.22)
-
-    # ---- implementation requirements + limitations (w11, w12)
-    a, b = bt("w11") - 0.1, S.dur
-    reqs = [("db", "Reliable historical inspection data", "reliable"), ("target", "Agreed risk indicators", "agreed"),
-            ("check", "Validation rules defined with QAQC reviewers", "validation"), ("gear", "Support from the system's technical partners", "support")]
-    lims = [("alert", "A risk score is only as good as its data", "risk"), ("map", "Routes depend on accurate site &amp; road data", "optimised"),
-            ("bolt", "Alerts need tuning to avoid false alarms", "alerts")]
-    inner = ('<div class="abs" style="left:96px;top:180px"><div class="kick" id="s6-rk">Implementation requirements</div></div>'
-             '<div class="abs" style="left:1000px;top:180px"><div class="kick r" id="s6-lk" style="color:#FF8A8E">Potential limitations</div></div>')
-    for k, (ic, t, kw) in enumerate(reqs):
-        inner += (f'<div class="row" id="s6-q{k}" style="position:absolute;left:96px;top:{250 + k * 130}px;gap:22px">'
-                  f'<div class="ib" style="width:90px;height:90px;flex:none">{icon(ic, 50, "#2BD46A", 1.6)}</div><div class="h3" style="width:700px;font-size:31px">{t}</div></div>')
-    for k, (ic, t, kw) in enumerate(lims):
-        inner += (f'<div class="row" id="s6-m{k}" style="position:absolute;left:1000px;top:{250 + k * 130}px;gap:22px">'
-                  f'<div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,92,97,.1);border-color:#FF5C61;color:#FF5C61">{icon(ic, 50, "#FF5C61", 1.6)}</div><div class="h3" style="width:720px;font-size:31px">{t}</div></div>')
-    inner += f'<div class="abs" style="left:1000px;top:660px"><span class="chip chipg" id="s6-pil" style="font-size:28px;padding:16px 28px">{icon("pin", 30, "#04210F", 2)}Recommended: pilot in one region first</span></div>'
-    S.panel("impl", a, b, inner)
-    S.F("#s6-rk", a + 0.1)
-    for k, (*_r, kw) in enumerate(reqs):
-        S.F(f"#s6-q{k}", wt("w11", kw), 0.45, 0, -30); S.sfx(wt("w11", kw), "click-soft.mp3", 0.22)
-    S.F("#s6-lk", wt("w12", "limitations"))
-    for k, (*_r, kw) in enumerate(lims):
-        S.F(f"#s6-m{k}", wt("w12", kw), 0.45, 0, 30); S.sfx(wt("w12", kw), "click-soft.mp3", 0.22)
-    S.P("#s6-pil", wt("w12", "pilot"), 0.7); S.sfx(wt("w12", "pilot"), "pop.mp3", 0.3)
 
 
 GAPS = [("g3", "Digital work assignment", "Risk-based inspection prioritisation",
@@ -1346,6 +1297,97 @@ def s7(S):
            ["Data, People and Skills", "Cost, Time and Scope", "Hardware, Software and Network", "Plan, Do and Check"], 0)
 
 
+OPTS = [("1", "Risk-based inspection prioritisation", "target"), ("2", "Automated route optimisation", "route"), ("3", "Automated data validation &amp; alerts", "check")]
+CRIT = [("Expected benefit", "benefits", [("High", "g"), ("Medium", "a"), ("Medium–High", "g")]),
+        ("Feasibility", "feasibility", [("Medium", "a"), ("Lower", "r"), ("Higher", "g")]),
+        ("Relative cost", "cost", [("Medium", "a"), ("Higher", "r"), ("Lower", "g")]),
+        ("Implementation risk", "risk", [("High", "r"), ("Medium–High", "r"), ("Lower", "g")]),
+        ("Data requirement", "data", [("High", "r"), ("High", "r"), ("Low–Medium", "g")]),
+        ("Staff skills", "skills", [("Data literacy", "a"), ("Route-tool skills", "a"), ("Little new skill", "g")])]
+TONE = {"g": ("rgba(43,212,106,.16)", "#2BD46A", "#BDF5D0"), "a": ("rgba(255,181,71,.14)", "#FFB547", "#FFE0AE"), "r": ("rgba(255,92,97,.14)", "#FF5C61", "#FFC2C4")}
+
+
+def se(S):
+    S.chapter("E", "Evaluation of Options", "Comparing the three LMU-MoWA 2.0 proposals · choosing the pilot", bend("e1") + 0.3)
+    # ---- comparison matrix (e2 - e5)
+    a, b = bt("e2") - 0.1, bt("e6") - 0.1
+    inner = '<div class="abs" style="left:96px;top:160px"><div class="kick" id="s10-mk">Evaluation matrix · qualitative</div></div>'
+    for k, (n, t, ic) in enumerate(OPTS):
+        x = 470 + k * 455
+        inner += (f'<div class="card" id="s10-o{k}" style="left:{x}px;top:205px;width:435px;height:110px;padding:16px 22px;display:flex;align-items:center;gap:16px">'
+                  f'<span style="font:900 52px Montserrat;color:#FFB547">{n}</span>{icon(ic, 40, "#FFB547", 1.6)}<span style="font:700 23px/1.2 Inter">{t}</span></div>')
+    for r, (crit, kw, cells) in enumerate(CRIT):
+        y = 335 + r * 82
+        inner += f'<div class="abs row" id="s10-c{r}" style="left:96px;top:{y}px;width:350px;height:70px;font:700 26px Inter">{crit}</div>'
+        for k, (txt, tone) in enumerate(cells):
+            bg, bd, fg = TONE[tone]
+            x = 470 + k * 455
+            inner += (f'<div class="abs ctr" id="s10-v{r}{k}" style="left:{x}px;top:{y}px;width:435px;height:70px;border-radius:14px;background:{bg};border:2px solid {bd};font:700 25px Inter;color:{fg}">{txt}</div>')
+    inner += ('<div class="abs row" id="s10-mn" style="left:96px;top:840px;gap:14px">' + icon("alert", 30, "#FFB547", 1.8) +
+              '<span style="font:600 22px Inter;color:#FFD08A">Group assessment for discussion — not actual TNB costs, tested results or confirmed technical feasibility</span></div>')
+    S.panel("mtx", a, b, inner)
+    S.F("#s10-mk", a + 0.1)
+    for k in range(3):
+        S.F(f"#s10-o{k}", a + 0.25 + k * 0.15, 0.45, -20)
+    for r, (_, kw, _) in enumerate(CRIT):
+        S.F(f"#s10-c{r}", wt("e2", kw), 0.4, 0, -24); S.sfx(wt("e2", kw), "click-soft.mp3", 0.2)
+    S.F("#s10-mn", wt("e2", "qualitative"), 0.5, 10)
+    for k, bid in enumerate(["e3", "e4", "e5"]):
+        t0 = bt(bid) + 0.2
+        S.TO(f"#s10-o{k}", t0, {"borderColor": "#FFB547", "backgroundColor": "rgba(255,181,71,.10)"}, 0.3)
+        if k < 2:
+            S.TO(f"#s10-o{k}", bt(["e4", "e5"][k]) + 0.1, {"borderColor": "rgba(255,255,255,.13)", "backgroundColor": "rgba(255,255,255,.055)"}, 0.3)
+        step = max(0.35, min(1.4, (BT[bid]["dur"] - 1.5) / 6))
+        for r in range(6):
+            S.FT(f"#s10-v{r}{k}", t0 + 0.3 + r * step, {"opacity": 0, "scale": 0.85}, {"opacity": 1, "scale": 1}, 0.35, "back.out(2)")
+            S.sfx(t0 + 0.3 + r * step, "pop.mp3", 0.14)
+    # ---- recommendation (e6)
+    a, b = bt("e6") - 0.1, bt("e7") - 0.1
+    why = [("Most feasible", "feasible"), ("Lowest expected cost &amp; risk", "most"), ("Builds on existing checklist &amp; QAQC", "improves"), ("Improves the data the other options need", "depend")]
+    inner = ('<div class="abs" style="left:96px;top:170px"><div class="kick" id="s10-rk">Recommendation</div></div>'
+             f'<div class="card cardg" id="s10-r0" style="left:96px;top:225px;width:1000px;height:300px;padding:36px 40px">'
+             f'<span class="chip chipg" style="font-size:22px">PILOT FIRST</span>'
+             f'<div class="row" style="gap:22px;margin-top:22px"><span style="font:900 110px/1 Montserrat;color:#2BD46A">3</span>'
+             f'<div class="h2" style="font-size:50px">Automated data validation &amp; alerts</div></div></div>')
+    for k, (t, kw) in enumerate(why):
+        inner += f'<div class="row" id="s10-w{k}" style="position:absolute;left:1150px;top:{235 + k * 74}px;gap:14px">{icon("check", 34, "#2BD46A", 2.4)}<span style="font:600 26px Inter">{t}</span></div>'
+    steps = [("3", "Validation &amp; alerts", "Pilot first", "g"), ("1", "Risk-based prioritisation", "Could follow", "a"), ("2", "Route optimisation", "Later", "a")]
+    inner += '<div class="abs" style="left:96px;top:590px"><div class="kick" id="s10-sk">Proposed sequence</div></div>'
+    inner += '<svg class="abs" style="left:0;top:0" width="1920" height="1080"><path id="s10-sl" class="stroke" pathLength="1" d="M650 740 H710" stroke="#2BD46A" stroke-width="5"/><path id="s10-sl2" class="stroke" pathLength="1" d="M1210 740 H1270" stroke="#2BD46A" stroke-width="5"/></svg>'
+    for k, (n, t, lab, tone) in enumerate(steps):
+        x = 150 + k * 560
+        bg, bd, fg = TONE[tone]
+        inner += (f'<div class="card" id="s10-q{k}" style="left:{x}px;top:640px;width:500px;height:200px;padding:26px 30px;background:{bg};border-color:{bd}">'
+                  f'<div class="kick" style="color:{bd}">{lab}</div><div class="row" style="gap:16px;margin-top:14px"><span style="font:900 64px/1 Montserrat;color:{bd}">{n}</span>'
+                  f'<span class="h3" style="font-size:31px">{t}</span></div></div>')
+    S.panel("rec", a, b, inner)
+    S.F("#s10-rk", a + 0.1); S.P("#s10-r0", wt("e6", "piloting"), 0.8); S.sfx(wt("e6", "piloting"), "impact-bass-2.mp3", 0.28)
+    for k, (_, kw) in enumerate(why):
+        S.F(f"#s10-w{k}", wt("e6", kw) + (0.6 if kw == "most" else 0), 0.45, 0, 30); S.sfx(wt("e6", kw), "click-soft.mp3", 0.22)
+    S.F("#s10-sk", wt("e6", "risk"))
+    S.F("#s10-q0", wt("e6", "risk"), 0.5, 30); S.D("#s10-sl", wt("e6", "follow") - 0.2, 0.3); S.D("#s10-sl2", wt("e6", "last") - 0.2, 0.3)
+    S.F("#s10-q1", wt("e6", "follow"), 0.5, 30); S.F("#s10-q2", wt("e6", "last"), 0.5, 30)
+    S.sfx(wt("e6", "follow"), "pop.mp3", 0.22); S.sfx(wt("e6", "last"), "pop.mp3", 0.22)
+    # ---- pilot KPIs (e7)
+    a, b = bt("e7") - 0.1, S.dur
+    kpis = [("check", "First-submission validation pass rate", "% of records", "share"), ("sync", "Records returned by QAQC", "count per period", "returned"),
+            ("clock", "Site visit → approved report", "average days", "time"), ("smile", "User satisfaction", "crew &amp; reviewer survey", "satisfaction")]
+    inner = ('<div class="abs ctr col" style="left:0;top:175px;width:1920px"><div class="kick" id="s10-kk">Proposed pilot KPIs</div>'
+             '<div class="h1" id="s10-kt" style="margin-top:14px">How the pilot would be judged</div></div>')
+    for k, (ic, t, u, kw) in enumerate(kpis):
+        x = 110 + k * 430
+        inner += (f'<div class="card" id="s10-k{k}" style="left:{x}px;top:400px;width:400px;height:370px;padding:32px">'
+                  f'{icon(ic, 70, "#2BD46A", 1.5)}<div class="h3" style="margin-top:20px;font-size:31px">{t}</div><div class="bd" style="font-size:26px">{u}</div>'
+                  f'<div class="chip chipa" id="s10-kb{k}" style="position:absolute;left:32px;bottom:28px;font-size:19px">target set after baseline</div></div>')
+    S.panel("kpi", a, b, inner)
+    S.F("#s10-kk", a + 0.1); S.F("#s10-kt", wt("e7", "judged"))
+    for k, (*_r, kw) in enumerate(kpis):
+        S.F(f"#s10-k{k}", wt("e7", kw), 0.5, 40); S.sfx(wt("e7", kw), "pop.mp3", 0.22)
+    for k in range(4):
+        S.FT(f"#s10-kb{k}", wt("e7", "baseline") + k * 0.12, {"scale": 1}, {"scale": 1.1}, 0.25, "back.out(3)")
+        S.TO(f"#s10-kb{k}", wt("e7", "baseline") + 0.3 + k * 0.12, {"scale": 1}, 0.3)
+
+
 def s8(S):
     a, b = 0.2, S.dur
     bens = [("trend", "Operational efficiency", "operational"), ("target", "Better data quality", "quality"),
@@ -1362,7 +1404,7 @@ def s8(S):
         mit = ["phased budget tied to the pilot", "offline-first forms", "role-based access + encryption", "structured training plan", "integration roadmap with GIS core team"][k]
         inner += (f'<div class="row" id="s8-c{k}" style="position:absolute;left:1000px;top:{262 + k * 118}px;gap:24px">'
                   f'<div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,181,71,.1);border-color:#FFB547;color:#FFB547">{icon(ic, 50, "#FFB547", 1.6)}</div><div><div class="h3">{t}</div>'
-                  f'<div class="sm g" id="s8-mt{k}" style="color:#2BD46A;font-weight:700;margin-top:6px">→ {mit}</div></div></div>')
+                  f'</div></div>')
     inner += ('<div class="abs ctr" id="s8-m" style="left:360px;top:400px;width:1200px;height:240px;border-radius:30px;background:#0D2648;border:3px solid #2BD46A">'
               f'<div class="row" style="gap:30px">{icon("shield", 110, "#2BD46A", 1.4)}<div><div class="h2">Manageable</div><div class="bd">— if planned for from the beginning</div></div></div></div>')
     S.panel("bc", a, b, inner)
@@ -1373,8 +1415,6 @@ def s8(S):
     S.TO("#s8-ch", bt("bc3") + 0.35, {"scale": 1}, 0.4)
     for k, (*_r, kw) in enumerate(chs):
         S.F(f"#s8-c{k}", wt("bc3", kw), 0.5, 0, 30); S.sfx(wt("bc3", kw), "click-soft.mp3", 0.25)
-    for k, kw in enumerate(["phased", "offline", "role", "structured", "integration"]):
-        S.F(f"#s8-mt{k}", wt("bc3b", kw), 0.45, 0, -20); S.sfx(wt("bc3b", kw), "click-soft.mp3", 0.22)
     t = bt("bc4")
     for k in range(4):
         S.TO(f"#s8-b{k}", t, {"opacity": 0.25}, 0.4)
@@ -1402,12 +1442,13 @@ def s9(S):
     S.F("#s9-m1", wt("cc1", "land")); S.F("#s9-m2", wt("cc1", "data"))
     # ---- cc2 recap
     a, b = bt("cc2") - 0.1, bt("cc3") - 0.1
-    items = [("H", "Scanned the horizon", "scanned"), ("I", "Audited the workflow", "audited"), ("N", "Generated a new model", "generated"), ("G", "Analysed the gaps", "analysed")]
+    items = [("H", "Scanned the horizon", "scanned"), ("I", "Audited the workflow", "audited"), ("N", "Generated a new model", "generated"),
+             ("G", "Analysed the gaps", "analysed"), ("E", "Evaluated the options", "evaluated")]
     inner = '<div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="kick" id="s9-rk">HINGE recap</div></div>'
     for k, (L, t, kw) in enumerate(items):
-        x = 150 + k * 410
-        inner += (f'<div class="card cardg" id="s9-r{k}" style="left:{x}px;top:330px;width:380px;height:380px;padding:34px">'
-                  f'<div class="row" style="justify-content:space-between"><div style="font:900 120px/1 Montserrat;color:#2BD46A">{L}</div>{icon("check", 70, "#2BD46A", 2.4)}</div>'
+        x = 110 + k * 345
+        inner += (f'<div class="card cardg" id="s9-r{k}" style="left:{x}px;top:330px;width:320px;height:380px;padding:30px">'
+                  f'<div class="row" style="justify-content:space-between"><div style="font:900 110px/1 Montserrat;color:#2BD46A">{L}</div>{icon("check", 60, "#2BD46A", 2.4)}</div>'
                   f'<div class="h3" style="margin-top:40px">{t}</div></div>')
     S.panel("recap", a, b, inner)
     S.F("#s9-rk", a + 0.1)
@@ -1471,10 +1512,11 @@ def s9(S):
         "Verhoef, P. C., Broekhuizen, T., Bart, Y., Bhattacharya, A., Dong, J. Q., Fabian, N., &amp; Haenlein, M. (2021). Digital transformation: A multidisciplinary reflection and research agenda. <i>Journal of Business Research, 122</i>, 889–901. https://doi.org/10.1016/j.jbusres.2019.09.022",
         "Vial, G. (2019). Understanding digital transformation: A review and a research agenda. <i>The Journal of Strategic Information Systems, 28</i>(2), 118–144. https://doi.org/10.1016/j.jsis.2019.01.003",
         "Westerman, G., Bonnet, D., &amp; McAfee, A. (2014). <i>Leading digital: Turning technology into business transformation</i>. Harvard Business Review Press.",
+        "BTM532 Management of Digital Transformation. (2026). <i>Part 1(ii): Managing the digital transformation of an organisation</i> [Lecture slides, slide 7]. [Lecturer name to be added].",
     ]
     inner = '<div class="abs" style="left:150px;top:150px;width:1620px"><div class="kick" id="s9-xk">References (APA 7th edition)</div>'
     for k, r in enumerate(refs):
-        inner += f'<div id="s9-x{k}" style="margin-top:{26 if k == 0 else 16}px;padding-left:48px;text-indent:-48px;font:400 23px/1.4 Inter;color:#D7E2F2">{r}</div>'
+        inner += f'<div id="s9-x{k}" style="margin-top:{26 if k == 0 else 16}px;padding-left:48px;text-indent:-48px;font:400 21px/1.38 Inter;color:#D7E2F2">{r}</div>'
     inner += '<div class="sm" id="s9-xn" style="margin-top:28px;color:#7F95B5">TNB figures are as reported by LMU-PSD and pending owner verification. SmartView visuals are conceptual. Footage © TNB. Narration: synthetic guide voices (Kokoro).</div></div>'
     S.panel("refs", a, b, inner)
     S.F("#s9-xk", a + 0.3)
@@ -1483,7 +1525,7 @@ def s9(S):
     S.F("#s9-xn", a + 1.5)
 
 
-BUILDERS = {"s1": s1, "s2": s2, "s3": s3, "s4": s4, "s5": s5, "s6": s6, "s7": s7, "s8": s8, "s9": s9}
+BUILDERS = {"s1": s1, "s2": s2, "s3": s3, "s4": s4, "s5": s5, "s6": s6, "s7": s7, "se": se, "s8": s8, "s9": s9}
 
 # =================================================================== captions
 def caption_groups():
@@ -1557,7 +1599,7 @@ def build_index(all_sfx):
     s1 = SC[0]
     loud.append((s1["start"] + bend("h3") + 0.2, s1["start"] + bt("i1")))
     for q in ("q1a", "q2a", "q3a"):
-        loud.append((BT[q]["abs"] + BT[q]["dur"] + 0.2, BT[q]["abs"] + BT[q]["dur"] + 7.0))
+        loud.append((BT[q]["abs"] + BT[q]["dur"] + 0.2, BT[q]["abs"] + BT[q]["dur"] + 5.0))
     loud.append((TOTAL - TAIL["s9"] - 1.0, TOTAL))
     t = INTRO + 13.0
     segs = []

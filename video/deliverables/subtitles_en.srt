@@ -23,1729 +23,1777 @@ to the field,
 to the final report.
 
 7
-00:00:18,295 --> 00:00:20,655
+00:00:18,303 --> 00:00:20,663
 Today, the same assessment takes less than
 
 8
-00:00:20,675 --> 00:00:21,445
+00:00:20,683 --> 00:00:21,453
 one hour.
 
 9
-00:00:21,638 --> 00:00:22,788
+00:00:21,654 --> 00:00:22,804
 So what changed?
 
 10
-00:00:22,978 --> 00:00:24,408
+00:00:22,994 --> 00:00:24,424
 And what should change next?
 
 11
-00:00:33,499 --> 00:00:38,879
+00:00:31,623 --> 00:00:37,003
 Welcome to our video presentation for BTM532,
 
 12
-00:00:38,899 --> 00:00:41,029
+00:00:37,023 --> 00:00:39,153
 Management of Digital Transformation.
 
 13
-00:00:41,739 --> 00:00:44,639
+00:00:39,863 --> 00:00:42,763
 Our topic is Digital Transformation in Land
 
 14
-00:00:44,659 --> 00:00:47,939
+00:00:42,783 --> 00:00:46,063
 Data Collection, a case study of TNB
 
 15
-00:00:47,959 --> 00:00:51,569
+00:00:46,083 --> 00:00:49,693
 Land Management, under LMU-PSD.
 
 16
-00:00:52,424 --> 00:00:55,904
+00:00:50,156 --> 00:00:53,636
 Tenaga Nasional Berhad manages a very large
 
 17
-00:00:55,924 --> 00:00:59,134
+00:00:53,656 --> 00:00:56,866
 portfolio of land and buildings across Malaysia.
 
 18
-00:00:59,804 --> 00:01:02,214
+00:00:57,536 --> 00:00:59,946
 This land carries power stations,
 
 19
-00:01:02,604 --> 00:01:05,194
+00:01:00,336 --> 00:01:02,926
 substations, and transmission lines,
 
 20
-00:01:05,424 --> 00:01:08,144
+00:01:03,156 --> 00:01:05,876
 the infrastructure that keeps the country's electricity
 
 21
-00:01:08,164 --> 00:01:09,054
+00:01:05,896 --> 00:01:06,786
 flowing.
 
 22
-00:01:10,075 --> 00:01:11,515
+00:01:07,415 --> 00:01:08,855
 To protect these assets,
 
 23
-00:01:11,535 --> 00:01:14,825
+00:01:08,875 --> 00:01:12,165
 TNB carries out a Land Health Assessment,
 
 24
-00:01:15,175 --> 00:01:16,435
+00:01:12,515 --> 00:01:13,775
 or LHA.
 
 25
-00:01:16,455 --> 00:01:18,955
+00:01:13,795 --> 00:01:16,295
 It is an on-ground inspection that confirms
 
 26
-00:01:18,975 --> 00:01:21,825
+00:01:16,315 --> 00:01:19,165
 whether anyone is illegally occupying,
 
 27
-00:01:21,915 --> 00:01:24,975
+00:01:19,255 --> 00:01:22,315
 using, or developing land that belongs to
 
 28
-00:01:24,995 --> 00:01:28,845
+00:01:22,335 --> 00:01:26,185
 TNB, or land reserved for its infrastructure.
 
 29
-00:01:29,973 --> 00:01:32,373
+00:01:26,921 --> 00:01:29,321
 Good decisions about land depend on good
 
 30
-00:01:32,393 --> 00:01:33,363
+00:01:29,341 --> 00:01:30,311
 land data.
 
 31
-00:01:33,813 --> 00:01:35,263
+00:01:30,761 --> 00:01:32,211
 If the data is late,
 
 32
-00:01:35,453 --> 00:01:37,623
+00:01:32,401 --> 00:01:34,571
 incomplete, or inaccurate,
 
 33
-00:01:37,913 --> 00:01:39,723
+00:01:34,861 --> 00:01:36,671
 encroachment can go unnoticed,
 
 34
-00:01:39,913 --> 00:01:41,763
+00:01:36,861 --> 00:01:38,711
 and enforcement becomes harder.
 
 35
-00:01:42,787 --> 00:01:43,747
+00:01:39,343 --> 00:01:40,303
 In this video,
 
 36
-00:01:43,767 --> 00:01:46,887
+00:01:40,323 --> 00:01:43,443
 we study how LMU-PSD moved land data
 
 37
-00:01:46,907 --> 00:01:49,287
+00:01:43,463 --> 00:01:45,843
 collection from paper to a digital,
 
 38
-00:01:49,307 --> 00:01:53,237
+00:01:45,863 --> 00:01:49,793
 GIS-based workflow, using two systems:
 
 39
-00:01:53,807 --> 00:01:56,007
+00:01:50,363 --> 00:01:52,563
 MoWA, the Mobile and Web Application,
 
 40
-00:01:56,027 --> 00:01:57,427
+00:01:52,583 --> 00:01:53,983
 and SmartView.
 
 41
-00:01:58,251 --> 00:01:59,801
+00:01:54,415 --> 00:01:56,025
 We use the HINGE approach:
 
 42
-00:02:00,531 --> 00:02:02,691
+00:01:56,835 --> 00:01:59,075
 Horizon Scanning, Internal Audit,
 
 43
-00:02:02,711 --> 00:02:04,061
+00:01:59,095 --> 00:02:00,485
 New Model Generation,
 
 44
-00:02:04,131 --> 00:02:05,341
-and Gap Analysis.
+00:02:00,715 --> 00:02:03,505
+Gap Analysis, and Evaluation of Options.
 
 45
-00:02:05,731 --> 00:02:07,821
-Two presenters, four stages.
+00:02:03,915 --> 00:02:06,105
+Two presenters, five stages.
 
 46
-00:02:08,291 --> 00:02:09,101
+00:02:06,535 --> 00:02:07,325
 Let's begin.
 
 47
-00:02:13,340 --> 00:02:15,510
+00:02:10,735 --> 00:02:12,905
 Horizon Scanning looks outward.
 
 48
-00:02:15,980 --> 00:02:18,520
+00:02:13,375 --> 00:02:15,915
 It asks which external forces are pushing
 
 49
-00:02:18,540 --> 00:02:20,720
+00:02:15,935 --> 00:02:18,115
 an organisation to change the way it
 
 50
-00:02:20,740 --> 00:02:21,340
+00:02:18,135 --> 00:02:18,735
 works.
 
 51
-00:02:21,538 --> 00:02:23,458
+00:02:18,941 --> 00:02:20,861
 The first force is the demand for
 
 52
-00:02:23,478 --> 00:02:25,288
+00:02:20,881 --> 00:02:22,691
 accurate land information.
 
 53
-00:02:25,938 --> 00:02:28,368
+00:02:23,341 --> 00:02:25,771
 Land disputes, development pressure,
 
 54
-00:02:28,458 --> 00:02:31,718
+00:02:25,861 --> 00:02:29,121
 and regulatory compliance all require evidence that
 
 55
-00:02:31,738 --> 00:02:33,628
+00:02:29,141 --> 00:02:31,031
 is precise, current,
 
 56
-00:02:33,678 --> 00:02:34,948
+00:02:31,081 --> 00:02:32,351
 and easy to verify.
 
 57
-00:02:35,312 --> 00:02:38,242
+00:02:32,723 --> 00:02:35,653
 The second force is geospatial technology.
 
 58
-00:02:38,932 --> 00:02:40,742
+00:02:36,343 --> 00:02:38,153
 Geographic Information Systems,
 
 59
-00:02:40,792 --> 00:02:43,652
+00:02:38,203 --> 00:02:41,063
 or GIS, allow every land parcel to
 
 60
-00:02:43,672 --> 00:02:45,882
+00:02:41,083 --> 00:02:43,293
 be stored as a digital boundary,
 
 61
-00:02:45,952 --> 00:02:48,022
+00:02:43,363 --> 00:02:45,433
 layered with cadastral maps,
 
 62
-00:02:48,692 --> 00:02:50,882
+00:02:46,103 --> 00:02:48,293
 satellite images, and asset records,
 
 63
-00:02:50,932 --> 00:02:52,222
+00:02:48,343 --> 00:02:49,633
 all in one place.
 
 64
-00:02:52,474 --> 00:02:55,064
+00:02:49,893 --> 00:02:52,483
 The third force is mobile technology.
 
 65
-00:02:55,614 --> 00:02:58,214
+00:02:53,033 --> 00:02:55,633
 Today, a field officer can carry the
 
 66
-00:02:58,234 --> 00:02:59,844
+00:02:55,653 --> 00:02:57,263
 map, the checklist,
 
 67
-00:02:59,914 --> 00:03:02,124
+00:02:57,333 --> 00:02:59,543
 and the camera in a single tablet,
 
 68
-00:03:02,354 --> 00:03:05,714
+00:02:59,773 --> 00:03:03,133
 and satellite positioning ties every observation to
 
 69
-00:03:05,734 --> 00:03:07,044
+00:03:03,153 --> 00:03:04,463
 an exact location.
 
 70
-00:03:07,350 --> 00:03:09,900
+00:03:04,777 --> 00:03:07,327
 The fourth force is digital documentation.
 
 71
-00:03:10,570 --> 00:03:12,350
+00:03:07,997 --> 00:03:09,777
 Paper files can be lost,
 
 72
-00:03:12,370 --> 00:03:14,480
+00:03:09,797 --> 00:03:11,907
 damaged, or hard to share.
 
 73
-00:03:15,050 --> 00:03:17,350
+00:03:12,477 --> 00:03:14,777
 Digital records are time-stamped,
 
 74
-00:03:17,370 --> 00:03:19,710
+00:03:14,797 --> 00:03:17,137
 searchable, and can be reviewed by many
 
 75
-00:03:19,730 --> 00:03:20,880
+00:03:17,157 --> 00:03:18,307
 people at once.
 
 76
-00:03:21,109 --> 00:03:23,519
+00:03:18,544 --> 00:03:20,954
 The fifth force is data integration.
 
 77
-00:03:23,969 --> 00:03:26,489
+00:03:21,404 --> 00:03:23,924
 When field data flows directly into a
 
 78
-00:03:26,509 --> 00:03:29,749
+00:03:23,944 --> 00:03:27,184
 central database, the organisation works from a
 
 79
-00:03:29,769 --> 00:03:31,519
+00:03:27,204 --> 00:03:28,954
 single source of truth,
 
 80
-00:03:31,589 --> 00:03:33,819
+00:03:29,024 --> 00:03:31,254
 instead of many separate spreadsheets.
 
 81
-00:03:34,104 --> 00:03:36,614
+00:03:31,547 --> 00:03:34,057
 Together, these forces point to one goal:
 
 82
-00:03:37,244 --> 00:03:38,354
+00:03:34,687 --> 00:03:35,797
 operational efficiency.
 
 83
-00:03:38,844 --> 00:03:40,484
+00:03:36,287 --> 00:03:37,927
 Doing the same work faster,
 
 84
-00:03:40,504 --> 00:03:41,764
+00:03:37,947 --> 00:03:39,207
 with fewer errors,
 
 85
-00:03:41,784 --> 00:03:43,074
+00:03:39,227 --> 00:03:40,517
 and with less waste.
 
 86
-00:03:44,791 --> 00:03:47,411
+00:03:41,842 --> 00:03:44,462
 Now, compare this with how LHA was
 
 87
-00:03:47,431 --> 00:03:48,781
+00:03:44,482 --> 00:03:45,832
 carried out before.
 
 88
-00:03:49,291 --> 00:03:50,761
+00:03:46,342 --> 00:03:47,812
 Under the previous method,
 
 89
-00:03:51,151 --> 00:03:53,181
+00:03:48,202 --> 00:03:50,232
 sites were listed from a master list,
 
 90
-00:03:53,371 --> 00:03:56,441
+00:03:50,422 --> 00:03:53,492
 and work packages were assigned using Excel.
 
 91
-00:03:56,732 --> 00:04:00,002
+00:03:53,791 --> 00:03:57,061
 Officers printed land grants and GIS maps,
 
 92
-00:04:00,232 --> 00:04:03,252
+00:03:57,291 --> 00:04:00,311
 keyed coordinates manually into navigation apps,
 
 93
-00:04:03,272 --> 00:04:05,102
+00:04:00,331 --> 00:04:02,161
 and filled in checklists.
 
 94
-00:04:05,652 --> 00:04:08,082
+00:04:02,711 --> 00:04:05,141
 Later, maps, titles,
 
 95
-00:04:08,152 --> 00:04:10,732
+00:04:05,211 --> 00:04:07,791
 checklists, and photos were compiled by hand
 
 96
-00:04:10,752 --> 00:04:13,282
+00:04:07,811 --> 00:04:10,341
 into a report in Word or PDF.
 
 97
-00:04:14,580 --> 00:04:18,150
+00:04:11,247 --> 00:04:14,817
 According to LMU-PSD's own project briefing,
 
 98
-00:04:18,440 --> 00:04:20,490
+00:04:15,107 --> 00:04:17,157
 this created five implications:
 
 99
-00:04:21,120 --> 00:04:22,910
+00:04:17,787 --> 00:04:19,577
 a time-consuming process,
 
 100
-00:04:23,360 --> 00:04:26,170
+00:04:20,027 --> 00:04:22,837
 low productivity, waste in paper,
 
 101
-00:04:26,420 --> 00:04:28,180
+00:04:23,087 --> 00:04:24,847
 printing, and man-hours,
 
 102
-00:04:28,200 --> 00:04:30,950
+00:04:24,867 --> 00:04:27,617
 weak data integrity and process monitoring,
 
 103
-00:04:31,180 --> 00:04:32,930
+00:04:27,847 --> 00:04:29,597
 and lower job satisfaction.
 
 104
-00:04:34,054 --> 00:04:36,374
-This is why land data collection is
-
-105
-00:04:36,394 --> 00:04:39,344
-a strong candidate for digital transformation.
-
-106
-00:04:40,074 --> 00:04:41,654
-The technology is mature,
-
-107
-00:04:41,674 --> 00:04:43,964
-and the pain points are real.
-
-108
-00:04:44,951 --> 00:04:47,441
+00:04:30,329 --> 00:04:32,819
 Let's pause for a quick knowledge check.
 
-109
-00:04:47,891 --> 00:04:50,031
+105
+00:04:33,269 --> 00:04:35,409
 What is the biggest challenge in traditional
 
-110
-00:04:50,051 --> 00:04:51,481
+106
+00:04:35,429 --> 00:04:36,859
 land data collection?
 
-111
-00:04:51,911 --> 00:04:53,201
+107
+00:04:37,289 --> 00:04:38,579
 Take a moment to think.
 
-112
-00:05:00,410 --> 00:05:01,740
+108
+00:04:43,796 --> 00:04:45,126
 The answer is B.
 
-113
-00:05:02,390 --> 00:05:05,410
+109
+00:04:45,776 --> 00:04:48,796
 Slow, manual, paper-based work that weakens data
 
-114
-00:05:05,430 --> 00:05:06,100
+110
+00:04:48,816 --> 00:04:49,486
 integrity.
 
-115
-00:05:12,047 --> 00:05:14,587
+111
+00:04:54,233 --> 00:04:56,773
 Next, the Internal Audit looks inside the
 
-116
-00:05:14,607 --> 00:05:16,047
+112
+00:04:56,793 --> 00:04:58,233
 organisation.
 
-117
-00:05:16,067 --> 00:05:17,717
+113
+00:04:58,253 --> 00:04:59,903
 What is the workflow today,
 
-118
-00:05:17,907 --> 00:05:18,937
+114
+00:05:00,093 --> 00:05:01,123
 who does what,
 
-119
-00:05:19,127 --> 00:05:20,617
+115
+00:05:01,313 --> 00:05:02,803
 and which tools are used?
 
-120
-00:05:21,645 --> 00:05:24,985
+116
+00:05:03,439 --> 00:05:06,779
 LHA at LMU-PSD can be described in
 
-121
-00:05:25,005 --> 00:05:28,135
+117
+00:05:06,799 --> 00:05:09,929
 six stages: planning and preparation,
 
-122
-00:05:28,605 --> 00:05:30,795
+118
+00:05:10,399 --> 00:05:12,589
 site inspection, data collection,
 
-123
-00:05:30,985 --> 00:05:32,865
+119
+00:05:12,779 --> 00:05:14,659
 data verification, reporting,
 
-124
-00:05:32,885 --> 00:05:34,235
+120
+00:05:14,679 --> 00:05:16,029
 and data management.
 
-125
-00:05:35,211 --> 00:05:38,101
+121
+00:05:16,613 --> 00:05:19,503
 Stage one, planning and preparation.
 
-126
-00:05:38,471 --> 00:05:39,901
+122
+00:05:19,873 --> 00:05:21,303
 In a desktop study,
 
-127
-00:05:40,051 --> 00:05:41,991
+123
+00:05:21,453 --> 00:05:23,393
 the team works from a controlled master
 
-128
-00:05:42,011 --> 00:05:44,281
+124
+00:05:23,413 --> 00:05:25,683
 list for LHA nationwide,
 
-129
-00:05:44,711 --> 00:05:48,721
+125
+00:05:26,113 --> 00:05:30,123
 checks locations and documents against TNB GIS,
 
-130
-00:05:49,191 --> 00:05:52,081
+126
+00:05:30,593 --> 00:05:33,483
 and assigns work packages to field crews.
 
-131
-00:05:53,190 --> 00:05:55,860
+127
+00:05:34,200 --> 00:05:36,870
 The team also checks GIS layers,
 
-132
-00:05:56,370 --> 00:05:59,820
+128
+00:05:37,380 --> 00:05:40,830
 cadastral maps, and satellite or drone imagery,
 
-133
-00:06:00,150 --> 00:06:02,770
+129
+00:05:41,160 --> 00:05:43,780
 then prepares a cost-effective route plan to
 
-134
-00:06:02,790 --> 00:06:03,900
+130
+00:05:43,800 --> 00:05:44,910
 reach each parcel.
 
-135
-00:06:04,972 --> 00:06:07,082
+131
+00:05:45,590 --> 00:05:47,700
 Stage two, site inspection.
 
-136
-00:06:07,732 --> 00:06:10,192
+132
+00:05:48,350 --> 00:05:50,810
 Field crews navigate to TNB land,
 
-137
-00:06:10,212 --> 00:06:13,152
+133
+00:05:50,830 --> 00:05:53,770
 and physically inspect each parcel against a
 
-138
-00:06:13,172 --> 00:06:13,862
+134
+00:05:53,790 --> 00:05:54,480
 checklist.
 
-139
-00:06:14,947 --> 00:06:17,157
+135
+00:05:55,173 --> 00:05:57,383
 Stage three, data collection.
 
-140
-00:06:18,107 --> 00:06:20,937
+136
+00:05:58,333 --> 00:06:01,163
 Officers record locations and capture photos,
 
-141
-00:06:21,287 --> 00:06:24,387
+137
+00:06:01,513 --> 00:06:04,613
 drone images, or videos of any suspected
 
-142
-00:06:24,407 --> 00:06:25,377
+138
+00:06:04,633 --> 00:06:05,603
 encroachment.
 
-143
-00:06:25,787 --> 00:06:28,947
+139
+00:06:06,013 --> 00:06:09,173
 If necessary, they also interview nearby occupants
 
-144
-00:06:28,967 --> 00:06:30,057
+140
+00:06:09,193 --> 00:06:10,283
 or communities.
 
-145
-00:06:31,251 --> 00:06:33,681
+141
+00:06:11,085 --> 00:06:13,515
 Stage four, data verification.
 
-146
-00:06:34,131 --> 00:06:36,811
+142
+00:06:13,965 --> 00:06:16,645
 A quality control process checks that every
 
-147
-00:06:36,831 --> 00:06:40,011
+143
+00:06:16,665 --> 00:06:19,845
 LHA outcome follows TNB's standard,
 
-148
-00:06:40,031 --> 00:06:42,721
+144
+00:06:19,865 --> 00:06:22,555
 and identifies gaps for improvement.
 
-149
-00:06:43,741 --> 00:06:45,631
+145
+00:06:23,183 --> 00:06:25,073
 Stage five, reporting.
 
-150
-00:06:46,341 --> 00:06:47,911
+146
+00:06:25,783 --> 00:06:27,353
 Findings, including maps,
 
-151
-00:06:48,061 --> 00:06:49,421
+147
+00:06:27,503 --> 00:06:28,863
 photos, and checklists,
 
-152
-00:06:49,441 --> 00:06:52,221
+148
+00:06:28,883 --> 00:06:31,663
 are finalised into a report based on
 
-153
-00:06:52,241 --> 00:06:53,711
+149
+00:06:31,683 --> 00:06:33,153
 a pre-defined template.
 
-154
-00:06:54,747 --> 00:06:56,327
+150
+00:06:33,797 --> 00:06:35,377
 And stage six,
 
-155
-00:06:56,347 --> 00:06:57,397
+151
+00:06:35,397 --> 00:06:36,447
 data management.
 
-156
-00:06:57,967 --> 00:07:00,327
+152
+00:06:37,017 --> 00:06:39,377
 Results are visualised in a dashboard for
 
-157
-00:07:00,347 --> 00:07:02,867
+153
+00:06:39,397 --> 00:06:41,917
 summary reporting, live updates,
 
-158
-00:07:02,887 --> 00:07:03,517
+154
+00:06:41,937 --> 00:06:42,567
 and monitoring.
 
-159
-00:07:04,969 --> 00:07:06,219
+155
+00:06:43,627 --> 00:06:44,877
 In terms of roles,
 
-160
-00:07:06,589 --> 00:07:09,389
+156
+00:06:45,247 --> 00:06:48,047
 the workflow involves office users who assign
 
-161
-00:07:09,409 --> 00:07:10,699
+157
+00:06:48,067 --> 00:06:49,357
 and review work,
 
-162
-00:07:11,109 --> 00:07:13,579
+158
+00:06:49,767 --> 00:06:52,237
 field crews who collect data on site,
 
-163
-00:07:13,769 --> 00:07:16,559
+159
+00:06:52,427 --> 00:06:55,217
 and reviewers who carry out quality assurance.
 
-164
-00:07:17,736 --> 00:07:19,906
+160
+00:06:56,002 --> 00:06:58,172
 The audit shows a clear strength.
 
-165
-00:07:20,376 --> 00:07:22,606
+161
+00:06:58,642 --> 00:07:00,872
 Since MoWA was introduced,
 
-166
-00:07:22,896 --> 00:07:25,446
+162
+00:07:01,162 --> 00:07:03,712
 most of these stages are already digital.
 
-167
-00:07:25,836 --> 00:07:27,436
+163
+00:07:04,102 --> 00:07:05,702
 But it also tells us where to
 
-168
-00:07:27,456 --> 00:07:30,406
+164
+00:07:05,722 --> 00:07:08,672
 look next: how well the systems connect,
 
-169
-00:07:30,576 --> 00:07:32,126
+165
+00:07:08,842 --> 00:07:10,392
 how data is checked,
 
-170
-00:07:32,296 --> 00:07:33,976
+166
+00:07:10,562 --> 00:07:12,242
 and how ready people are to use
 
-171
-00:07:33,996 --> 00:07:34,596
+167
+00:07:12,262 --> 00:07:12,862
 them.
 
-172
-00:07:37,437 --> 00:07:39,537
+168
+00:07:15,103 --> 00:07:17,203
 Let's look at the two digital systems
 
-173
-00:07:39,557 --> 00:07:41,567
+169
+00:07:17,223 --> 00:07:19,233
 selected for this case study.
 
-174
-00:07:42,541 --> 00:07:45,521
+170
+00:07:19,815 --> 00:07:22,795
 The first is LMU-MoWA,
 
-175
-00:07:45,541 --> 00:07:47,431
+171
+00:07:22,815 --> 00:07:24,705
 the Mobile and Web Application.
 
-176
-00:07:48,141 --> 00:07:50,291
+172
+00:07:25,415 --> 00:07:27,565
 It was developed with Esri technology,
 
-177
-00:07:50,551 --> 00:07:53,411
+173
+00:07:27,825 --> 00:07:30,685
 and runs on ArcGIS Server,
 
-178
-00:07:53,621 --> 00:07:57,131
+174
+00:07:30,895 --> 00:07:34,405
 connected to TNB's existing spatial database.
 
-179
-00:07:58,250 --> 00:08:00,370
+175
+00:07:35,132 --> 00:07:37,252
 The web application is used in the
 
-180
-00:08:00,390 --> 00:08:01,080
+176
+00:07:37,272 --> 00:07:37,962
 office.
 
-181
-00:08:01,570 --> 00:08:04,030
+177
+00:07:38,452 --> 00:07:40,912
 Its dashboard gives a visual summary of
 
-182
-00:08:04,050 --> 00:08:06,300
+178
+00:07:40,932 --> 00:07:43,182
 LHA progress and performance.
 
-183
-00:08:06,677 --> 00:08:08,147
+179
+00:07:43,567 --> 00:07:45,037
 Users can select,
 
-184
-00:08:08,317 --> 00:08:11,307
+180
+00:07:45,207 --> 00:07:48,197
 query, assign, and review work packages,
 
-185
-00:08:11,517 --> 00:08:14,287
+181
+00:07:48,407 --> 00:07:51,177
 and allocate new packages to field crews.
 
-186
-00:08:14,616 --> 00:08:17,706
+182
+00:07:51,514 --> 00:07:54,604
 It also manages user accounts and access,
 
-187
-00:08:18,116 --> 00:08:20,306
+183
+00:07:55,014 --> 00:07:57,204
 and generates reports automatically,
 
-188
-00:08:20,696 --> 00:08:22,226
+184
+00:07:57,594 --> 00:07:59,124
 using standard templates.
 
-189
-00:08:23,365 --> 00:08:25,345
+185
+00:07:59,871 --> 00:08:01,851
 The mobile application is used in the
 
-190
-00:08:25,365 --> 00:08:26,015
+186
+00:08:01,871 --> 00:08:02,521
 field.
 
-191
-00:08:26,465 --> 00:08:29,165
+187
+00:08:02,971 --> 00:08:05,671
 It shows TNB land as a GIS
 
-192
-00:08:29,185 --> 00:08:32,975
+188
+00:08:05,691 --> 00:08:09,481
 map, with each assigned parcel clearly outlined.
 
-193
-00:08:33,258 --> 00:08:35,838
+189
+00:08:09,772 --> 00:08:12,352
 A navigation feature helps the field crew
 
-194
-00:08:35,858 --> 00:08:37,048
+190
+00:08:12,372 --> 00:08:13,562
 reach the site,
 
-195
-00:08:37,178 --> 00:08:39,878
+191
+00:08:13,692 --> 00:08:16,392
 and a digital checklist replaces the paper
 
-196
-00:08:39,898 --> 00:08:41,648
+192
+00:08:16,412 --> 00:08:18,162
 form during the assessment.
 
-197
-00:08:42,158 --> 00:08:44,958
+193
+00:08:18,672 --> 00:08:21,472
 An audit trail also records each user's
 
-198
-00:08:44,978 --> 00:08:46,028
+194
+00:08:21,492 --> 00:08:22,542
 log-in history.
 
-199
-00:08:47,138 --> 00:08:48,948
+195
+00:08:23,260 --> 00:08:25,070
 According to the project briefing,
 
-200
-00:08:49,378 --> 00:08:51,718
+196
+00:08:25,500 --> 00:08:27,840
 the mobile forms can also work offline,
 
-201
-00:08:51,738 --> 00:08:54,948
+197
+00:08:27,860 --> 00:08:31,070
 and synchronise when the connection returns.
 
-202
-00:08:55,458 --> 00:08:58,378
+198
+00:08:31,580 --> 00:08:34,500
 That matters for rural substations and transmission
 
-203
-00:08:58,398 --> 00:08:59,248
+199
+00:08:34,520 --> 00:08:35,370
 corridors.
 
-204
-00:09:00,391 --> 00:09:02,891
+200
+00:08:36,121 --> 00:08:38,621
 The second system is SmartView.
 
-205
-00:09:02,911 --> 00:09:05,051
+201
+00:08:38,641 --> 00:08:40,781
 In the LMU-MoWA architecture,
 
-206
-00:09:05,071 --> 00:09:08,481
+202
+00:08:40,801 --> 00:08:44,211
 SmartView, also called Lite Editor,
 
-207
-00:09:08,611 --> 00:09:11,451
+203
+00:08:44,341 --> 00:08:47,181
 sits on the Smallworld side of TNB's
 
-208
-00:09:11,471 --> 00:09:12,761
+204
+00:08:47,201 --> 00:08:48,491
 GIS core.
 
-209
-00:09:13,531 --> 00:09:16,911
+205
+00:08:49,261 --> 00:08:52,641
 LHA report details from MoWA are passed
 
-210
-00:09:16,931 --> 00:09:20,141
+206
+00:08:52,661 --> 00:08:55,871
 downstream and updated in the GIS core,
 
-211
-00:09:20,271 --> 00:09:22,051
+207
+00:08:56,001 --> 00:08:57,781
 where they can be viewed and referenced
 
-212
-00:09:22,071 --> 00:09:23,141
+208
+00:08:57,801 --> 00:08:58,871
 from the office.
 
-213
-00:09:24,189 --> 00:09:26,709
+209
+00:08:59,527 --> 00:09:02,047
 We do not have verified screenshots of
 
-214
-00:09:26,729 --> 00:09:29,329
+210
+00:09:02,067 --> 00:09:04,667
 SmartView, so it is shown here only
 
-215
-00:09:29,349 --> 00:09:31,959
+211
+00:09:04,687 --> 00:09:07,297
 as a labelled conceptual illustration,
 
-216
-00:09:32,429 --> 00:09:34,389
+212
+00:09:07,767 --> 00:09:09,727
 and we make no claims beyond its
 
-217
-00:09:34,409 --> 00:09:35,879
+213
+00:09:09,747 --> 00:09:11,217
 role in this architecture.
 
-218
-00:09:37,587 --> 00:09:39,607
+214
+00:09:12,533 --> 00:09:14,553
 So what has MoWA achieved?
 
-219
-00:09:39,627 --> 00:09:44,807
+215
+00:09:14,573 --> 00:09:19,753
 LMU-PSD's briefing reports an overall eighty-three percent
 
-220
-00:09:44,827 --> 00:09:47,677
+216
+00:09:19,773 --> 00:09:22,623
 reduction in end-to-end process time,
 
-221
-00:09:47,867 --> 00:09:50,447
+217
+00:09:22,813 --> 00:09:25,393
 from about four point nine hours to
 
-222
-00:09:50,467 --> 00:09:53,297
+218
+00:09:25,413 --> 00:09:28,243
 zero point eight four hours per assessment.
 
-223
-00:09:54,329 --> 00:09:56,949
+219
+00:09:28,883 --> 00:09:31,503
 It also reports a zero printing policy
 
-224
-00:09:56,969 --> 00:09:59,401
+220
+00:09:31,523 --> 00:09:33,955
 that saved more than two hundred and
 
-225
-00:09:59,421 --> 00:10:02,679
+221
+00:09:33,975 --> 00:09:37,233
 twelve thousand pages across 2024
 
-226
-00:10:02,749 --> 00:10:06,349
+222
+00:09:37,303 --> 00:09:40,903
 and 2025, and an increase from around
 
-227
-00:10:06,369 --> 00:10:09,229
+223
+00:09:40,923 --> 00:09:43,783
 two thousand five hundred to seven thousand
 
-228
-00:10:09,249 --> 00:10:11,099
+224
+00:09:43,803 --> 00:09:45,653
 parcels assessed per year.
 
-229
-00:10:11,609 --> 00:10:14,299
+225
+00:09:46,163 --> 00:09:48,853
 These are the organisation's own figures,
 
-230
-00:10:14,409 --> 00:10:15,899
+226
+00:09:48,963 --> 00:09:50,453
 presented as reported.
 
-231
-00:10:16,864 --> 00:10:19,564
+227
+00:09:51,026 --> 00:09:53,726
 Time for knowledge check number two.
 
-232
-00:10:19,584 --> 00:10:21,804
+228
+00:09:53,746 --> 00:09:55,966
 Which digital systems are selected in this
 
-233
-00:10:21,824 --> 00:10:23,394
+229
+00:09:55,986 --> 00:09:57,556
 TNB case study?
 
-234
-00:10:30,500 --> 00:10:31,770
+230
+00:10:02,670 --> 00:10:03,940
 The answer is C.
 
-235
-00:10:32,320 --> 00:10:34,260
+231
+00:10:04,490 --> 00:10:06,430
 MoWA, the Mobile and Web Application,
 
-236
-00:10:34,280 --> 00:10:35,683
+232
+00:10:06,450 --> 00:10:07,853
 and SmartView.
 
-237
-00:10:41,383 --> 00:10:42,683
+233
+00:10:12,353 --> 00:10:13,653
 Thank you, Arif.
 
-238
-00:10:42,703 --> 00:10:43,363
+234
+00:10:13,673 --> 00:10:14,333
 I am Hazrin,
 
-239
-00:10:43,383 --> 00:10:46,113
+235
+00:10:14,353 --> 00:10:17,083
 and I will present New Model Generation:
 
-240
-00:10:46,563 --> 00:10:49,053
+236
+00:10:17,533 --> 00:10:20,023
 what LMU-MoWA could do next.
 
-241
-00:10:49,323 --> 00:10:54,060
+237
+00:10:20,293 --> 00:10:25,030
 We call this proposed model LMU-MoWA 2.0.
 
-242
-00:10:54,884 --> 00:10:56,614
+238
+00:10:25,462 --> 00:10:27,192
 First, what already exists.
 
-243
-00:10:57,164 --> 00:10:58,884
+239
+00:10:27,742 --> 00:10:29,462
 According to LMU-PSD's briefing,
 
-244
-00:10:58,904 --> 00:11:03,254
+240
+00:10:29,482 --> 00:10:33,832
 LMU-MoWA already supports digital forms and checklists,
 
-245
-00:11:03,604 --> 00:11:05,694
+241
+00:10:34,182 --> 00:10:36,272
 GPS and geo-tagged data,
 
-246
-00:11:05,924 --> 00:11:08,794
+242
+00:10:36,502 --> 00:10:39,372
 integration with TNB's GIS database,
 
-247
-00:11:09,144 --> 00:11:10,594
+243
+00:10:39,722 --> 00:10:41,172
 offline data collection,
 
-248
-00:11:10,844 --> 00:11:14,524
+244
+00:10:41,422 --> 00:10:45,102
 automatic reports, work package assignment with QAQC,
 
-249
-00:11:14,544 --> 00:11:17,154
+245
+00:10:45,122 --> 00:10:47,732
 dashboards, and route planning with navigation.
 
-250
-00:11:18,368 --> 00:11:20,218
+246
+00:10:48,554 --> 00:10:50,404
 These are existing capabilities,
 
-251
-00:11:20,468 --> 00:11:21,778
+247
+00:10:50,654 --> 00:10:51,964
 not new ideas.
 
-252
-00:11:22,188 --> 00:11:24,068
+248
+00:10:52,374 --> 00:10:54,254
 So each of our three proposals builds
 
-253
-00:11:24,088 --> 00:11:25,838
+249
+00:10:54,274 --> 00:10:56,024
 on one existing function,
 
-254
-00:11:25,918 --> 00:11:28,238
+250
+00:10:56,104 --> 00:10:58,424
 and asks how it could become smarter.
 
-255
-00:11:29,388 --> 00:11:33,948
+251
+00:10:59,182 --> 00:11:03,742
 Enhancement one: risk-based inspection prioritisation.
 
-256
-00:11:33,968 --> 00:11:36,858
+252
+00:11:03,762 --> 00:11:06,652
 Today, work packages are assigned digitally.
 
-257
-00:11:37,348 --> 00:11:39,588
+253
+00:11:07,142 --> 00:11:09,382
 It is proposed that each parcel also
 
-258
-00:11:39,608 --> 00:11:41,008
+254
+00:11:09,402 --> 00:11:10,802
 receives a risk score,
 
-259
-00:11:41,028 --> 00:11:43,898
+255
+00:11:10,822 --> 00:11:13,692
 based on historical inspection records,
 
-260
-00:11:44,108 --> 00:11:47,338
+256
+00:11:13,902 --> 00:11:17,132
 its location, and other available risk indicators.
 
-261
-00:11:47,825 --> 00:11:50,765
+257
+00:11:17,627 --> 00:11:20,567
 Higher-risk parcels would be inspected first.
 
-262
-00:11:51,195 --> 00:11:53,995
+258
+00:11:20,997 --> 00:11:23,797
 This could help supervisors place limited field
 
-263
-00:11:54,015 --> 00:11:56,605
+259
+00:11:23,817 --> 00:11:26,407
 crews where problems are most likely.
 
-264
-00:11:57,712 --> 00:12:02,352
+260
+00:11:27,122 --> 00:11:31,762
 Enhancement two: automated multi-site route optimisation.
 
-265
-00:12:02,372 --> 00:12:04,672
+261
+00:11:31,782 --> 00:11:34,082
 The current system already helps field crews
 
-266
-00:12:04,692 --> 00:12:06,132
+262
+00:11:34,102 --> 00:11:35,542
 decide the order of sites,
 
-267
-00:12:06,152 --> 00:12:08,702
+263
+00:11:35,562 --> 00:11:38,112
 based on distance and time.
 
-268
-00:12:08,952 --> 00:12:10,862
+264
+00:11:38,362 --> 00:11:40,272
 That is basic route planning.
 
-269
-00:12:11,076 --> 00:12:13,536
+265
+00:11:40,494 --> 00:11:42,954
 The proposed optimiser would plan across many
 
-270
-00:12:13,556 --> 00:12:15,896
+266
+00:11:42,974 --> 00:11:45,314
 sites and several crews at once,
 
-271
-00:12:15,916 --> 00:12:17,726
+267
+00:11:45,334 --> 00:11:47,144
 considering travel distance,
 
-272
-00:12:17,976 --> 00:12:21,526
+268
+00:11:47,394 --> 00:11:50,944
 inspection priority, and available field resources.
 
-273
-00:12:22,016 --> 00:12:23,626
+269
+00:11:51,434 --> 00:11:53,044
 It answers a bigger question:
 
-274
-00:12:23,916 --> 00:12:25,296
+270
+00:11:53,334 --> 00:11:54,714
 which crew visits which site,
 
-275
-00:12:25,316 --> 00:12:26,346
+271
+00:11:54,734 --> 00:11:55,764
 and when.
 
-276
-00:12:27,371 --> 00:12:31,171
+272
+00:11:56,397 --> 00:12:00,197
 Enhancement three: automated data validation and alerts.
 
-277
-00:12:31,191 --> 00:12:35,411
+273
+00:12:00,217 --> 00:12:04,437
 LMU-MoWA already has digital checklists and a
 
-278
-00:12:35,431 --> 00:12:36,281
+274
+00:12:04,457 --> 00:12:05,307
 QAQC review.
 
-279
-00:12:36,571 --> 00:12:38,791
+275
+00:12:05,597 --> 00:12:07,817
 It is proposed that records are checked
 
-280
-00:12:38,811 --> 00:12:41,001
+276
+00:12:07,837 --> 00:12:10,027
 automatically before submission.
 
-281
-00:12:41,380 --> 00:12:43,670
+277
+00:12:10,414 --> 00:12:12,704
 The app could flag missing information,
 
-282
-00:12:44,000 --> 00:12:46,550
+278
+00:12:13,034 --> 00:12:15,584
 a location outside the parcel boundary,
 
-283
-00:12:46,900 --> 00:12:48,550
+279
+00:12:15,934 --> 00:12:17,584
 incomplete photo evidence,
 
-284
-00:12:48,880 --> 00:12:52,130
+280
+00:12:17,914 --> 00:12:21,164
 and exceptional cases that need further review.
 
-285
-00:12:53,118 --> 00:12:55,788
+281
+00:12:21,760 --> 00:12:24,430
 This would support the existing QAQC process,
 
-286
-00:12:55,918 --> 00:12:57,228
+282
+00:12:24,560 --> 00:12:25,870
 not replace it.
 
-287
-00:12:57,618 --> 00:13:00,258
+283
+00:12:26,260 --> 00:12:28,900
 Reviewers would still verify every finding and
 
-288
-00:13:00,278 --> 00:13:01,888
+284
+00:12:28,920 --> 00:12:30,530
 make the final decision.
 
-289
-00:13:02,498 --> 00:13:05,418
+285
+00:12:31,140 --> 00:12:34,060
 Automation simply helps them focus on the
 
-290
-00:13:05,438 --> 00:13:06,748
+286
+00:12:34,080 --> 00:12:35,390
 cases that matter.
 
-291
-00:13:09,721 --> 00:13:13,591
+287
+00:12:37,763 --> 00:12:41,633
 Here is how LMU-MoWA 2.0 could work,
 
-292
-00:13:13,741 --> 00:13:14,931
+288
+00:12:41,783 --> 00:12:42,973
 step by step.
 
-293
-00:13:15,075 --> 00:13:18,855
+289
+00:12:43,125 --> 00:12:46,905
 One: historical records and risk indicators produce
 
-294
-00:13:18,875 --> 00:13:20,805
+290
+00:12:46,925 --> 00:12:48,855
 a risk score for each parcel.
 
-295
-00:13:21,110 --> 00:13:23,490
+291
+00:12:49,168 --> 00:12:51,548
 Two: the supervisor reviews the priorities,
 
-296
-00:13:23,510 --> 00:13:25,610
+292
+00:12:51,568 --> 00:12:53,668
 and assigns work packages,
 
-297
-00:13:25,630 --> 00:13:26,780
+293
+00:12:53,688 --> 00:12:54,838
 as today.
 
-298
-00:13:27,097 --> 00:13:29,867
+294
+00:12:55,163 --> 00:12:57,933
 Three: the optimiser plans routes across crews,
 
-299
-00:13:29,887 --> 00:13:32,157
+295
+00:12:57,953 --> 00:13:00,223
 with high-risk parcels first.
 
-300
-00:13:32,480 --> 00:13:34,670
+296
+00:13:00,554 --> 00:13:02,744
 Four: crews collect data with the existing
 
-301
-00:13:34,690 --> 00:13:37,600
+297
+00:13:02,764 --> 00:13:05,674
 checklist, GPS, and photos,
 
-302
-00:13:37,890 --> 00:13:39,340
+298
+00:13:05,964 --> 00:13:07,414
 online or offline.
 
-303
-00:13:39,606 --> 00:13:42,876
+299
+00:13:07,688 --> 00:13:10,958
 Five: automated validation checks each record.
 
-304
-00:13:43,586 --> 00:13:44,846
+300
+00:13:11,668 --> 00:13:12,928
 Problems return to the officer,
 
-305
-00:13:44,866 --> 00:13:47,376
+301
+00:13:12,948 --> 00:13:15,458
 and exceptions raise an alert.
 
-306
-00:13:47,609 --> 00:13:50,229
+302
+00:13:15,699 --> 00:13:18,319
 Six: QAQC reviewers verify the results,
 
-307
-00:13:50,249 --> 00:13:51,839
+303
+00:13:18,339 --> 00:13:19,929
 as they do today.
 
-308
-00:13:52,094 --> 00:13:54,714
+304
+00:13:20,192 --> 00:13:22,812
 Seven: reports are generated automatically,
 
-309
-00:13:54,734 --> 00:13:58,044
+305
+00:13:22,832 --> 00:13:26,142
 and the dashboard shows progress and alerts.
 
-310
-00:13:58,354 --> 00:14:00,474
+306
+00:13:26,460 --> 00:13:28,580
 And eight: new results feed back into
 
-311
-00:14:00,494 --> 00:14:01,474
+307
+00:13:28,600 --> 00:13:29,580
 the risk model,
 
-312
-00:14:01,494 --> 00:14:04,284
+308
+00:13:29,600 --> 00:13:32,390
 so priorities could improve over time.
 
-313
-00:14:05,334 --> 00:14:06,724
-The expected benefits,
-
-314
-00:14:06,854 --> 00:14:08,324
-which have not been tested,
-
-315
-00:14:08,534 --> 00:14:11,044
-are: better use of field crew time,
-
-316
-00:14:11,314 --> 00:14:13,024
-more consistent route planning,
-
-317
-00:14:13,234 --> 00:14:15,914
-fewer incomplete records reaching QAQC,
-
-318
-00:14:15,934 --> 00:14:18,824
-and a faster response to exceptional cases.
-
-319
-00:14:20,020 --> 00:14:23,890
-Implementation would require reliable historical data,
-
-320
-00:14:24,120 --> 00:14:25,810
-agreed risk indicators,
-
-321
-00:14:26,200 --> 00:14:29,770
-validation rules defined together with QAQC reviewers,
-
-322
-00:14:29,880 --> 00:14:32,970
-and support from the system's technical partners.
-
-323
-00:14:34,058 --> 00:14:35,728
-There are limitations too.
-
-324
-00:14:35,958 --> 00:14:37,478
-A risk score is only as good
-
-325
-00:14:37,498 --> 00:14:38,488
-as its data.
-
-326
-00:14:38,878 --> 00:14:41,578
-Optimised routes depend on accurate site and
-
-327
-00:14:41,598 --> 00:14:42,768
-road information.
-
-328
-00:14:43,218 --> 00:14:44,518
-And alerts must be tuned,
-
-329
-00:14:44,538 --> 00:14:47,058
-so that staff are not overwhelmed by
-
-330
-00:14:47,078 --> 00:14:48,188
-false alarms.
-
-331
-00:14:48,638 --> 00:14:50,858
-A pilot in one region is recommended
-
-332
-00:14:50,878 --> 00:14:51,648
-first.
-
-333
-00:14:56,008 --> 00:14:57,658
+309
+00:13:35,916 --> 00:13:37,566
 Next, the Gap Analysis.
 
-334
-00:14:58,088 --> 00:15:01,228
+310
+00:13:37,996 --> 00:13:41,136
 It compares the current LMU-MoWA with the
 
-335
-00:15:01,248 --> 00:15:04,128
+311
+00:13:41,156 --> 00:13:44,036
 proposed LMU-MoWA 2.0,
 
-336
-00:15:04,148 --> 00:15:07,018
+312
+00:13:44,056 --> 00:13:46,926
 using the three dimensions in the guideline,
 
-337
-00:15:07,348 --> 00:15:09,338
+313
+00:13:47,256 --> 00:13:49,246
 data, people, and skills,
 
-338
-00:15:09,468 --> 00:15:11,178
+314
+00:13:49,376 --> 00:13:51,086
 plus the effect on workflow.
 
-339
-00:15:12,326 --> 00:15:13,516
+315
+00:13:51,842 --> 00:13:53,032
 One note first.
 
-340
-00:15:13,826 --> 00:15:16,346
+316
+00:13:53,342 --> 00:13:55,862
 Our sources do not confirm specific weaknesses
 
-341
-00:15:16,366 --> 00:15:18,056
+317
+00:13:55,882 --> 00:13:57,572
 in the current system.
 
-342
-00:15:18,086 --> 00:15:20,606
+318
+00:13:57,602 --> 00:14:00,122
 So these gaps are improvement opportunities,
 
-343
-00:15:20,626 --> 00:15:25,076
+319
+00:14:00,142 --> 00:14:04,592
 which would need further assessment with LMU-PSD.
 
-344
-00:15:26,021 --> 00:15:28,521
+320
+00:14:05,145 --> 00:14:07,645
 Gap one: from digital work assignment to
 
-345
-00:15:28,541 --> 00:15:30,491
+321
+00:14:07,665 --> 00:14:09,615
 risk-based prioritisation.
 
-346
-00:15:30,861 --> 00:15:33,841
+322
+00:14:09,985 --> 00:14:12,965
 It needs consistent historical records and governed
 
-347
-00:15:33,861 --> 00:15:35,211
+323
+00:14:12,985 --> 00:14:14,335
 risk indicators.
 
-348
-00:15:35,841 --> 00:15:37,911
+324
+00:14:14,965 --> 00:14:17,035
 Supervisors must review the scores,
 
-349
-00:15:37,961 --> 00:15:39,121
+325
+00:14:17,085 --> 00:14:18,245
 not follow them blindly,
 
-350
-00:15:39,141 --> 00:15:41,631
+326
+00:14:18,265 --> 00:14:20,755
 and need basic data literacy.
 
-351
-00:15:42,441 --> 00:15:44,641
+327
+00:14:21,565 --> 00:14:23,765
 Assignment would become priority-based,
 
-352
-00:15:44,661 --> 00:15:47,111
+328
+00:14:23,785 --> 00:14:26,235
 benefiting supervisors and management.
 
-353
-00:15:48,224 --> 00:15:50,984
+329
+00:14:26,956 --> 00:14:29,716
 Gap two: from route planning to multi-site
 
-354
-00:15:51,004 --> 00:15:52,024
+330
+00:14:29,736 --> 00:14:30,756
 optimisation.
 
-355
-00:15:52,044 --> 00:15:54,154
+331
+00:14:30,776 --> 00:14:32,886
 It needs accurate parcel locations,
 
-356
-00:15:54,424 --> 00:15:57,374
+332
+00:14:33,156 --> 00:14:36,106
 road access, and crew availability data.
 
-357
-00:15:58,024 --> 00:16:00,624
+333
+00:14:36,756 --> 00:14:39,356
 Coordinators and crews must agree how routes
 
-358
-00:16:00,644 --> 00:16:02,024
+334
+00:14:39,376 --> 00:14:40,756
 are adjusted on the ground,
 
-359
-00:16:02,044 --> 00:16:05,294
+335
+00:14:40,776 --> 00:14:44,026
 and learn to read and override suggestions.
 
-360
-00:16:05,984 --> 00:16:08,894
+336
+00:14:44,716 --> 00:14:47,626
 Field crews and coordinators would benefit.
 
-361
-00:16:10,018 --> 00:16:12,438
+337
+00:14:48,358 --> 00:14:50,778
 Gap three: from digital checklists and QAQC
 
-362
-00:16:12,458 --> 00:16:15,168
+338
+00:14:50,798 --> 00:14:53,508
 to automated validation and alerts.
 
-363
-00:16:15,678 --> 00:16:17,858
+339
+00:14:54,018 --> 00:14:56,198
 Validation rules must be integrated with the
 
-364
-00:16:17,878 --> 00:16:19,978
+340
+00:14:56,218 --> 00:14:58,318
 checklist and GIS boundaries.
 
-365
-00:16:19,998 --> 00:16:23,138
+341
+00:14:58,338 --> 00:15:01,478
 QAQC reviewers remain the final decision-makers,
 
-366
-00:16:23,158 --> 00:16:25,798
+342
+00:15:01,498 --> 00:15:04,138
 and crews need training to respond to
 
-367
-00:16:25,818 --> 00:16:27,328
+343
+00:15:04,158 --> 00:15:05,668
 validation messages.
 
-368
-00:16:28,018 --> 00:16:29,448
+344
+00:15:06,358 --> 00:15:07,788
 Errors could be fixed on site,
 
-369
-00:16:29,678 --> 00:16:31,338
+345
+00:15:08,018 --> 00:15:09,678
 benefiting crews, reviewers,
 
-370
-00:16:31,358 --> 00:16:32,748
+346
+00:15:09,698 --> 00:15:11,088
 and supervisors.
 
-371
-00:16:33,972 --> 00:16:36,942
+347
+00:15:11,920 --> 00:15:14,890
 Closing these gaps may require development effort,
 
-372
-00:16:37,152 --> 00:16:40,162
+348
+00:15:15,100 --> 00:15:18,110
 data clean-up, updated operating procedures,
 
-373
-00:16:40,432 --> 00:16:41,682
+349
+00:15:18,380 --> 00:15:19,630
 and training time.
 
-374
-00:16:42,232 --> 00:16:44,722
+350
+00:15:20,180 --> 00:15:22,670
 Key risks include poor data quality,
 
-375
-00:16:44,952 --> 00:16:46,322
+351
+00:15:22,900 --> 00:15:24,270
 low user acceptance,
 
-376
-00:16:46,652 --> 00:16:47,882
+352
+00:15:24,600 --> 00:15:25,830
 too many false alerts,
 
-377
-00:16:48,132 --> 00:16:50,362
+353
+00:15:26,080 --> 00:15:28,310
 and extra workload during the transition.
 
-378
-00:16:51,557 --> 00:16:55,007
+354
+00:15:29,113 --> 00:15:32,563
 So, does LMU-MoWA facilitate work effectiveness?
 
-379
-00:16:55,337 --> 00:16:58,447
+355
+00:15:32,893 --> 00:15:36,003
 Based on the organisation's reported results,
 
-380
-00:16:58,657 --> 00:16:59,257
+356
+00:15:36,213 --> 00:15:36,813
 yes.
 
-381
-00:16:59,637 --> 00:17:02,307
+357
+00:15:37,193 --> 00:15:39,863
 And those who benefit include field crews,
 
-382
-00:17:02,617 --> 00:17:04,577
+358
+00:15:40,173 --> 00:15:42,133
 supervisors, quality reviewers,
 
-383
-00:17:04,597 --> 00:17:05,807
+359
+00:15:42,153 --> 00:15:43,363
 and management.
 
-384
-00:17:06,928 --> 00:17:09,178
+360
+00:15:44,092 --> 00:15:46,342
 Here is our final knowledge check.
 
-385
-00:17:09,528 --> 00:17:11,508
+361
+00:15:46,692 --> 00:15:48,672
 What are the three key dimensions of
 
-386
-00:17:11,528 --> 00:17:13,958
+362
+00:15:48,692 --> 00:15:51,122
 the gap analysis in this presentation?
 
-387
-00:17:21,462 --> 00:17:22,792
+363
+00:15:56,634 --> 00:15:57,964
 The answer is A.
 
-388
-00:17:23,202 --> 00:17:24,552
+364
+00:15:58,374 --> 00:15:59,724
 Data, people, and skills.
 
+365
+00:16:04,559 --> 00:16:07,229
+Next, E: Evaluation of Options.
+
+366
+00:16:07,679 --> 00:16:09,089
+Before any investment,
+
+367
+00:16:09,359 --> 00:16:13,339
+our three LMU-MoWA 2.0 proposals should be
+
+368
+00:16:13,359 --> 00:16:15,499
+compared, so that the right one is
+
+369
+00:16:15,519 --> 00:16:16,629
+piloted first.
+
+370
+00:16:17,353 --> 00:16:19,563
+We compare them on six criteria:
+
+371
+00:16:20,073 --> 00:16:21,983
+expected benefits, feasibility,
+
+372
+00:16:22,293 --> 00:16:24,323
+cost, implementation risk,
+
+373
+00:16:24,453 --> 00:16:27,023
+data requirements, and staff skills.
+
+374
+00:16:27,453 --> 00:16:30,413
+These ratings are our group's qualitative judgement,
+
+375
+00:16:30,433 --> 00:16:33,683
+not actual TNB costs or tested results.
+
+376
+00:16:34,474 --> 00:16:38,134
+Risk-based prioritisation could bring a high benefit,
+
+377
+00:16:38,204 --> 00:16:40,584
+but it depends on clean historical data
+
+378
+00:16:40,604 --> 00:16:42,934
+and agreed risk indicators.
+
+379
+00:16:43,504 --> 00:16:46,784
+Its data requirement and implementation risk are
+
+380
+00:16:46,804 --> 00:16:47,404
+high.
+
+381
+00:16:47,670 --> 00:16:50,050
+Route optimisation could reduce travel,
+
+382
+00:16:50,180 --> 00:16:52,080
+but it needs accurate road and crew
+
+383
+00:16:52,100 --> 00:16:54,750
+data, may need a specialised tool,
+
+384
+00:16:54,880 --> 00:16:57,610
+and works best once risk scores exist.
+
+385
+00:16:58,160 --> 00:17:00,700
+Its cost and complexity are likely the
+
+386
+00:17:00,720 --> 00:17:01,370
+highest.
+
+387
+00:17:01,671 --> 00:17:05,171
+Automated validation builds directly on the existing
+
+388
+00:17:05,191 --> 00:17:07,781
+digital checklist and QAQC rules.
+
 389
-00:17:28,787 --> 00:17:31,857
-Let's bring the benefits and challenges together.
+00:17:08,211 --> 00:17:10,251
+It needs little new data or skill,
 
 390
-00:17:32,169 --> 00:17:34,759
-The benefits are operational efficiency,
+00:17:10,271 --> 00:17:13,131
+so its expected cost and risk are
 
 391
-00:17:35,169 --> 00:17:36,439
-better data quality,
+00:17:13,151 --> 00:17:13,861
+the lowest.
 
 392
-00:17:36,669 --> 00:17:40,254
-improved productivity, and better decision-making.
+00:17:14,636 --> 00:17:17,936
+We therefore recommend piloting automated data validation
 
 393
-00:17:41,078 --> 00:17:44,168
-But digital transformation also brings challenges.
+00:17:17,956 --> 00:17:19,586
+and alerts first.
 
 394
-00:17:44,718 --> 00:17:47,108
-Implementation costs must be justified.
+00:17:20,016 --> 00:17:21,596
+It is the most feasible option,
 
 395
-00:17:47,578 --> 00:17:50,258
-Internet connectivity is limited at some remote
+00:17:21,616 --> 00:17:24,356
+and it improves the data quality that
 
 396
-00:17:50,278 --> 00:17:51,128
-sites.
+00:17:24,376 --> 00:17:26,316
+the other two options depend on.
 
 397
-00:17:51,618 --> 00:17:52,958
-Cybersecurity is critical,
+00:17:26,336 --> 00:17:29,296
+Risk-based prioritisation could follow,
 
 398
-00:17:52,978 --> 00:17:56,358
-because land and asset locations are sensitive
+00:17:29,316 --> 00:17:31,806
+and route optimisation last.
 
 399
-00:17:56,378 --> 00:17:57,408
-information.
+00:17:32,522 --> 00:17:34,342
+The pilot could be judged with four
 
 400
-00:17:58,078 --> 00:18:00,028
-Employees need ongoing training.
+00:17:34,362 --> 00:17:37,822
+indicators: the share of records passing validation
 
 401
-00:18:00,178 --> 00:18:03,398
-And system integration between platforms must be
+00:17:37,842 --> 00:17:39,312
+at first submission,
 
 402
-00:18:03,418 --> 00:18:04,568
-carefully managed.
+00:17:39,622 --> 00:17:42,162
+the number of records returned by QAQC,
 
 403
-00:18:05,625 --> 00:18:06,695
-For each challenge,
+00:17:42,182 --> 00:17:44,362
+the time from site visit to approved
 
 404
-00:18:06,745 --> 00:18:08,215
-we propose a response:
+00:17:44,382 --> 00:17:46,892
+report, and user satisfaction.
 
 405
-00:18:08,785 --> 00:18:10,765
-a phased budget tied to the pilot,
+00:17:47,582 --> 00:17:49,582
+Targets would be set after a baseline
 
 406
-00:18:10,785 --> 00:18:13,265
-offline-first forms for weak coverage,
+00:17:49,602 --> 00:17:50,592
+is measured.
 
 407
-00:18:13,285 --> 00:18:17,215
-role-based access and encryption for sensitive data,
+00:17:52,686 --> 00:17:55,756
+Let's bring the benefits and challenges together.
 
 408
-00:18:17,605 --> 00:18:19,215
-a structured training plan,
+00:17:56,076 --> 00:17:58,666
+The benefits are operational efficiency,
 
 409
-00:18:19,385 --> 00:18:22,125
-and an integration roadmap agreed with the
+00:17:59,076 --> 00:18:00,346
+better data quality,
 
 410
-00:18:22,145 --> 00:18:23,635
-GIS core team.
+00:18:00,576 --> 00:18:04,161
+improved productivity, and better decision-making.
 
 411
-00:18:24,634 --> 00:18:26,594
-These challenges are manageable,
+00:18:04,593 --> 00:18:07,683
+But digital transformation also brings challenges.
 
 412
-00:18:26,614 --> 00:18:28,834
-but only if they are planned for
+00:18:08,233 --> 00:18:10,623
+Implementation costs must be justified.
 
 413
-00:18:28,854 --> 00:18:29,804
-from the beginning.
+00:18:11,093 --> 00:18:13,773
+Internet connectivity is limited at some remote
 
 414
-00:18:32,369 --> 00:18:33,319
-To conclude.
+00:18:13,793 --> 00:18:14,643
+sites.
 
 415
-00:18:33,889 --> 00:18:36,089
-Land is one of TNB's most valuable
+00:18:15,133 --> 00:18:16,473
+Cybersecurity is critical,
 
 416
-00:18:36,109 --> 00:18:38,849
-assets, and land data is what protects
+00:18:16,493 --> 00:18:19,873
+because land and asset locations are sensitive
 
 417
-00:18:38,869 --> 00:18:39,469
-it.
+00:18:19,893 --> 00:18:20,923
+information.
 
 418
-00:18:40,358 --> 00:18:41,748
-Using the HINGE approach,
+00:18:21,593 --> 00:18:23,543
+Employees need ongoing training.
 
 419
-00:18:42,038 --> 00:18:43,508
-we scanned the horizon,
+00:18:23,693 --> 00:18:26,913
+And system integration between platforms must be
 
 420
-00:18:43,858 --> 00:18:45,408
-audited the current workflow,
+00:18:26,933 --> 00:18:28,083
+carefully managed.
 
 421
-00:18:45,638 --> 00:18:47,188
-generated a new model,
+00:18:28,748 --> 00:18:30,708
+These challenges are manageable,
 
 422
-00:18:47,298 --> 00:18:49,388
-and analysed the gaps in data,
+00:18:30,728 --> 00:18:32,948
+but only if they are planned for
 
 423
-00:18:49,498 --> 00:18:50,768
-people, and skills.
+00:18:32,968 --> 00:18:33,918
+from the beginning.
 
 424
-00:18:51,972 --> 00:18:56,142
-LMU-MoWA shows that digital transformation is already
+00:18:36,083 --> 00:18:37,033
+To conclude.
 
 425
-00:18:56,162 --> 00:18:57,612
-delivering results.
+00:18:37,603 --> 00:18:39,803
+Land is one of TNB's most valuable
 
 426
-00:18:58,122 --> 00:18:59,802
-The next step is to make that
+00:18:39,823 --> 00:18:42,563
+assets, and land data is what protects
 
 427
-00:18:59,822 --> 00:19:01,232
-data more connected,
+00:18:42,583 --> 00:18:43,183
+it.
 
 428
-00:19:01,462 --> 00:19:04,452
-more validated, and more useful for decisions.
+00:18:43,680 --> 00:18:45,070
+Using the HINGE approach,
 
 429
-00:19:05,661 --> 00:19:10,321
-Our proposed LMU-MoWA 2.0 adds three enhancements:
+00:18:45,360 --> 00:18:46,850
+we scanned the horizon,
 
 430
-00:19:10,341 --> 00:19:14,061
-risk-based inspection prioritisation,
+00:18:47,160 --> 00:18:48,750
+audited the current workflow,
 
 431
-00:19:14,081 --> 00:19:17,021
-automated multi-site route optimisation,
+00:18:49,000 --> 00:18:50,530
+generated a new model,
 
 432
-00:19:17,041 --> 00:19:20,571
-and automated data validation with exception alerts,
+00:18:51,180 --> 00:18:52,650
+analysed the gaps in data,
 
 433
-00:19:20,841 --> 00:19:24,161
-supported by continuous investment in people and
+00:18:52,820 --> 00:18:54,070
+people, and skills,
 
 434
-00:19:24,181 --> 00:19:25,211
-digital skills.
+00:18:54,400 --> 00:18:56,400
+and evaluated the options to choose a
 
 435
-00:19:26,353 --> 00:19:27,283
-Better data.
+00:18:56,420 --> 00:18:57,020
+pilot.
 
 436
-00:19:27,713 --> 00:19:28,763
-Smarter decisions.
+00:18:57,724 --> 00:19:01,894
+LMU-MoWA shows that digital transformation is already
 
 437
-00:19:28,993 --> 00:19:30,783
-More efficient land management.
+00:19:01,914 --> 00:19:03,364
+delivering results.
 
 438
-00:19:31,053 --> 00:19:32,193
+00:19:03,874 --> 00:19:05,554
+The next step is to make that
+
+439
+00:19:05,574 --> 00:19:06,984
+data more connected,
+
+440
+00:19:07,214 --> 00:19:10,204
+more validated, and more useful for decisions.
+
+441
+00:19:11,021 --> 00:19:15,681
+Our proposed LMU-MoWA 2.0 adds three enhancements:
+
+442
+00:19:15,701 --> 00:19:19,421
+risk-based inspection prioritisation,
+
+443
+00:19:19,441 --> 00:19:22,381
+automated multi-site route optimisation,
+
+444
+00:19:22,401 --> 00:19:25,931
+and automated data validation with exception alerts,
+
+445
+00:19:26,201 --> 00:19:29,521
+supported by continuous investment in people and
+
+446
+00:19:29,541 --> 00:19:30,571
+digital skills.
+
+447
+00:19:31,321 --> 00:19:32,251
+Better data.
+
+448
+00:19:32,681 --> 00:19:33,731
+Smarter decisions.
+
+449
+00:19:33,961 --> 00:19:35,751
+More efficient land management.
+
+450
+00:19:36,021 --> 00:19:37,161
 Thank you for watching.

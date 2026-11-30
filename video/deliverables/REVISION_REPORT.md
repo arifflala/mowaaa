@@ -1,9 +1,86 @@
-# Revision Report — BTM532 Assignment 2 (Revision 2)
+# Revision Report — BTM532 Assignment 2 (Revisions 2 & 3)
 
 **Case study:** Digital Transformation of Land Health Assessment (LHA) Through TNB's LMU-MoWA System
 **Presenters:** ARIF FIRDAUS BIN MOSLIM (2025537477) · HAZRIN ASHWAD BIN HAWARI (2025521867)
 **Length:** 20:00 (unchanged) · 1920×1080 · English narration and subtitles
-**Status:** Revision applied directly to the HyperFrames project. A new draft preview has been rendered; the final render waits for your approval.
+**Status:** Both revisions are applied directly to the HyperFrames project. A draft preview is rendered for each; the final render waits for your approval.
+
+---
+
+# Revision 3 — adding E: Evaluation of Options
+
+Reference: lecture notes, Part 1(ii), *Managing the Digital Transformation of an Organisation*, slide 7 (HINGE = Horizon scanning, Internal audit, New model generation, Gap analysis, **Evaluation of options**). The assignment guideline only described H, I, N and G, so the video now shows all five components.
+
+## R3.1 What changed
+
+| Where (new timing) | Change |
+| --- | --- |
+| 01:54 HINGE introduction | Five cards (H, I = Presenter 1; N, G, E = Presenter 2). Narration: "…Gap Analysis, and Evaluation of Options. Two presenters, five stages." |
+| All headers | The progress strip now reads H · I · N · G · **E** |
+| **16:02–17:51 NEW: E · Evaluation of Options** | Chapter card, evaluation matrix, recommendation and pilot sequence, pilot KPIs (details in R3.2) |
+| 18:44 HINGE recap | Five ticked cards: "…analysed the gaps…, and evaluated the options to choose a pilot." |
+| End of 2.0 workflow (previously 14:05–14:52) | **Removed:** "expected benefits", "implementation requirements", "limitations". E now evaluates benefits, cost, risk, data and skills for each option, so these slides would repeat it. |
+| Benefits & Challenges (~18:05) | **Removed:** the mitigation line for each challenge. Risks are now covered per gap (G) and per option (E). The benefits and challenges themselves are kept. |
+| Horizon Scanning (previously ~04:33) | **Removed:** the one-line summary "…a strong candidate for digital transformation…". The five pain points just before it make the same point. |
+| Timing | Quiz countdown 7 s → 5 s; chapter lead-ins, title hold and references hold shortened; transition pauses 0.8 s → 0.4 s. Pauses between sentences are unchanged (0.23 s). **Total is still exactly 20:00.** |
+| References | Lecture slides added (author/lecturer name to be completed, see R3.4). |
+
+## R3.2 E · Evaluation of Options (16:02–17:51) — Presenter 2
+
+**Evaluation matrix.** These are qualitative group ratings. The on-screen note says: *Group assessment for discussion — not actual TNB costs, tested results or confirmed technical feasibility.*
+
+| Criterion | 1. Risk-based inspection prioritisation | 2. Automated route optimisation | 3. Automated data validation & alerts |
+| --- | --- | --- | --- |
+| Expected benefit | High | Medium | Medium–High |
+| Feasibility | Medium | Lower | **Higher** |
+| Relative cost | Medium | Higher | **Lower** |
+| Implementation risk | High | Medium–High | **Lower** |
+| Data requirement | High | High | **Low–Medium** |
+| Staff skills | Data literacy | Route-tool skills | **Little new skill** |
+
+Cells are colour-coded: green = favourable, amber = moderate, red = unfavourable. Each option's column fills in while its sentence is spoken.
+
+**Recommendation:** pilot **Option 3 — Automated data validation & alerts** first, because it is the most feasible, has the lowest expected cost and risk, builds on the existing checklist and QAQC, and improves the data the other two options depend on. **Proposed sequence:** 3 (pilot first) → 1 (could follow) → 2 (later).
+
+**Proposed pilot KPIs** (each tagged "target set after baseline"; no numbers are invented):
+
+1. First-submission validation pass rate (% of records)
+2. Records returned by QAQC (count per period)
+3. Site visit → approved report (average days)
+4. User satisfaction (field crew and reviewer survey)
+
+**Narration**
+
+| Time | Narration |
+| --- | --- |
+| 16:05 | Next, E: Evaluation of Options. Before any investment, our three LMU-MoWA 2.0 proposals should be compared, so that the right one is piloted first. |
+| 16:17 | We compare them on six criteria: expected benefits, feasibility, cost, implementation risk, data requirements, and staff skills. These ratings are our group's qualitative judgement, not actual TNB costs or tested results. |
+| 16:34 | Risk-based prioritisation could bring a high benefit, but it depends on clean historical data and agreed risk indicators. Its data requirement and implementation risk are high. |
+| 16:48 | Route optimisation could reduce travel, but it needs accurate road and crew data, may need a specialised tool, and works best once risk scores exist. Its cost and complexity are likely the highest. |
+| 17:02 | Automated validation builds directly on the existing digital checklist and QAQC rules. It needs little new data or skill, so its expected cost and risk are the lowest. |
+| 17:15 | We therefore recommend piloting automated data validation and alerts first. It is the most feasible option, and it improves the data quality that the other two options depend on. Risk-based prioritisation could follow, and route optimisation last. |
+| 17:33 | The pilot could be judged with four indicators: the share of records passing validation at first submission, the number of records returned by QAQC, the time from site visit to approved report, and user satisfaction. Targets would be set after a baseline is measured. |
+
+## R3.3 Updated timeline and HINGE check
+
+| Component | Time | Presenter |
+| --- | --- | --- |
+| UiTM intro, hook, Introduction | 00:00–02:08 | 1 · Arif |
+| **H** Horizon Scanning + Quiz 1 | 02:08–04:52 | 1 · Arif |
+| **I** Internal Audit (workflow + existing systems) + Quiz 2 | 04:52–10:10 | 1 · Arif |
+| **N** New Model Generation (LMU-MoWA 2.0 + workflow) | 10:10–13:33 | 2 · Hazrin |
+| **G** Gap Analysis + Quiz 3 | 13:33–16:02 | 2 · Hazrin |
+| **E** Evaluation of Options | 16:02–17:51 | 2 · Hazrin |
+| Benefits & Challenges | 17:51–18:35 | 2 · Hazrin |
+| Conclusion (5-step recap, recommendations, final line, references) | 18:35–20:00 | 2 · Hazrin |
+
+✓ All five HINGE components are present and named in both the introduction and the recap. ✓ N → G → E use the same three options with the same names. ✓ No TNB costs, results or confirmed feasibility were invented. ✓ The duration is exactly 20:00.
+
+## R3.4 Reference to complete
+
+- ⚠ Lecture slides: shown on screen as "BTM532 Management of Digital Transformation. (2026). *Part 1(ii): Managing the digital transformation of an organisation* [Lecture slides, slide 7]. [Lecturer name to be added]." For APA 7, replace the author with your lecturer's name (Surname, Initials) and add the university or course page if your lecturer requires it. Tell me the name and I'll update the card.
+
+> The Revision 2 sections below are unchanged as a record. Their timestamps refer to the Revision 2 cut; use R3.3 for current times. The 2.0 workflow's benefits, requirements and limitations slides in section 3 have been replaced by E.
 
 Sources reviewed: the previous 20-minute preview (referred to below as the *previous cut*), the LMU-MoWA PowerPoint, the two LMU-MoWA videos, the BTM532 team research brief (guideline summary), and the new UiTM mockup intro (IMG_1461.mov, 7.4 s, music only, no speech).
 
