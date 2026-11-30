@@ -27,7 +27,7 @@ SECTION = {
     "s6": "New Model · LMU-MoWA 2.0 Workflow", "s7": "Gap Analysis", "s8": "Benefits & Challenges",
     "se": "Evaluation of Options", "s9": "Conclusion",
 }
-SRC_DECK = "Source: LMU-PSD, LMU-MoWA project briefing (TNB, 2025) · as reported"
+SRC_DECK = "Source: LMU-PSD (n.d.-b), LMU-MoWA project briefing · as reported, not independently verified"
 SRC_VID = "Footage: LMU-MoWA official videos (TNB LMU-PSD)"
 
 # ------------------------------------------------------------------ timing
@@ -1504,20 +1504,20 @@ def s9(S):
     S.F("#s9-ty", wt("cc4", "thank"))
     # ---- references
     a, b = S.dur - TAIL["s9"], S.dur
-    refs = [
-        "LMU-PSD, Tenaga Nasional Berhad. (2025). <i>LMU-MoWA project briefing: Land Health Assessment (LHA)</i> [Unpublished internal presentation].",
-        "LMU-PSD, Tenaga Nasional Berhad. (n.d.). <i>LMU-MoWA launching</i> and <i>LMU digital workflow</i> [Videos]. Supplied to the project team.",
+    refs = [  # APA 7, alphabetical; titles such as Prof. Madya / Dr are omitted in APA references
+        "LMU-PSD, Tenaga Nasional Berhad. (n.d.-a). <i>LMU-MoWA launching</i> and <i>LMU digital workflow</i> [Videos]. Supplied to the project team.",
+        "LMU-PSD, Tenaga Nasional Berhad. (n.d.-b). <i>LMU-MoWA project briefing: Land Health Assessment (LHA)</i> [Unpublished internal presentation].",
         "Longley, P. A., Goodchild, M. F., Maguire, D. J., &amp; Rhind, D. W. (2015). <i>Geographic information science and systems</i> (4th ed.). Wiley.",
         "Matt, C., Hess, T., &amp; Benlian, A. (2015). Digital transformation strategies. <i>Business &amp; Information Systems Engineering, 57</i>(5), 339–343. https://doi.org/10.1007/s12599-015-0401-5",
+        "Mohd Zulkifli Abdullah. (n.d.). <i>Part 1(ii): Managing the digital transformation of an organisation</i> [Lecture slides]. BTM532 Management of Digital Transformation, Universiti Teknologi MARA.",
         "Verhoef, P. C., Broekhuizen, T., Bart, Y., Bhattacharya, A., Dong, J. Q., Fabian, N., &amp; Haenlein, M. (2021). Digital transformation: A multidisciplinary reflection and research agenda. <i>Journal of Business Research, 122</i>, 889–901. https://doi.org/10.1016/j.jbusres.2019.09.022",
         "Vial, G. (2019). Understanding digital transformation: A review and a research agenda. <i>The Journal of Strategic Information Systems, 28</i>(2), 118–144. https://doi.org/10.1016/j.jsis.2019.01.003",
         "Westerman, G., Bonnet, D., &amp; McAfee, A. (2014). <i>Leading digital: Turning technology into business transformation</i>. Harvard Business Review Press.",
-        "BTM532 Management of Digital Transformation. (2026). <i>Part 1(ii): Managing the digital transformation of an organisation</i> [Lecture slides, slide 7]. [Lecturer name to be added].",
     ]
     inner = '<div class="abs" style="left:150px;top:150px;width:1620px"><div class="kick" id="s9-xk">References (APA 7th edition)</div>'
     for k, r in enumerate(refs):
         inner += f'<div id="s9-x{k}" style="margin-top:{26 if k == 0 else 16}px;padding-left:48px;text-indent:-48px;font:400 21px/1.38 Inter;color:#D7E2F2">{r}</div>'
-    inner += '<div class="sm" id="s9-xn" style="margin-top:28px;color:#7F95B5">TNB figures are as reported by LMU-PSD and pending owner verification. SmartView visuals are conceptual. Footage © TNB. Narration: synthetic guide voices (Kokoro).</div></div>'
+    inner += '<div class="sm" id="s9-xn" style="margin-top:28px;color:#7F95B5">TNB figures are as reported in the LMU-PSD briefing and were not independently verified; the analysis uses available materials only. SmartView visuals are conceptual. Footage © TNB. Narration: synthetic guide voices (Kokoro).</div></div>'
     S.panel("refs", a, b, inner)
     S.F("#s9-xk", a + 0.3)
     for k in range(len(refs)):

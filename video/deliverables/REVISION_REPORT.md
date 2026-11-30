@@ -76,9 +76,15 @@ Cells are colour-coded: green = favourable, amber = moderate, red = unfavourable
 
 ✓ All five HINGE components are present and named in both the introduction and the recap. ✓ N → G → E use the same three options with the same names. ✓ No TNB costs, results or confirmed feasibility were invented. ✓ The duration is exactly 20:00.
 
-## R3.4 Reference to complete
+## R3.4 References and data status (final)
 
-- ⚠ Lecture slides: shown on screen as "BTM532 Management of Digital Transformation. (2026). *Part 1(ii): Managing the digital transformation of an organisation* [Lecture slides, slide 7]. [Lecturer name to be added]." For APA 7, replace the author with your lecturer's name (Surname, Initials) and add the university or course page if your lecturer requires it. Tell me the name and I'll update the card.
+- **Lecture slides** (APA 7 leaves out titles such as Profesor Madya and Dr): *Mohd Zulkifli Abdullah. (n.d.). Part 1(ii): Managing the digital transformation of an organisation [Lecture slides]. BTM532 Management of Digital Transformation, Universiti Teknologi MARA.* The name is listed as given and not inverted, which is the usual practice for Malay names. If your lecturer prefers the inverted form, it would be "Abdullah, M. Z.".
+- **LMU-PSD materials** have no date, so they are cited as (n.d.-a) for the two videos and (n.d.-b) for the briefing deck. On-screen source labels now read "LMU-PSD (n.d.-b) … as reported, not independently verified".
+- **Data verification:** the figures were not verified with LMU-PSD. The analysis uses the available materials only (the PowerPoint, the two videos and the research brief). The end card states this. This affects the following:
+  - TNB figures (83 %, 212,025 pages, 2,500 → 7,000 parcels per year) are shown as *reported* results, not verified ones.
+  - The route-planning description follows the workflow video ("order of sites based on distance and time").
+  - Option 3 is described as building on the existing checklist and QAQC, as shown in the available materials. If LMU-PSD later confirms that the Survey123 forms already do some automatic checking, describe Option 3 as "extended validation".
+- The reference list is in alphabetical order.
 
 > The Revision 2 sections below are unchanged as a record. Their timestamps refer to the Revision 2 cut; use R3.3 for current times. The 2.0 workflow's benefits, requirements and limitations slides in section 3 have been replaced by E.
 
@@ -247,7 +253,7 @@ All earlier references are kept: Vial (2019), Verhoef et al. (2021), Matt et al.
 - ⚠ **Assignment guideline:** not cited in the video. Add it to the reference list if your lecturer expects it.
 - Optional: the new proposals (risk-based prioritisation, route optimisation) have no academic source yet. If your lecturer expects one, add a source your team has actually read; no source was added to the video without verification.
 
-### Still to confirm with LMU-PSD before submission
+### Data limitations (not verified with LMU-PSD; available materials only)
 1. The TNB figures (83%, 212,025 pages, 2,500 → 7,000 parcels per year).
 2. How much of today's route planning is automated (the video describes it as "assists… order of sites based on distance and time").
 3. Whether any form of automated pre-submission checking already exists inside the Survey123 forms. If it does, reword Enhancement 3 as "extended" validation.
