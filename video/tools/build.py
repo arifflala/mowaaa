@@ -1365,9 +1365,9 @@ def se(S):
     for k, (_, kw) in enumerate(why):
         S.F(f"#s10-w{k}", wt("e6", kw) + (0.6 if kw == "most" else 0), 0.45, 0, 30); S.sfx(wt("e6", kw), "click-soft.mp3", 0.22)
     S.F("#s10-sk", wt("e6", "risk"))
-    S.F("#s10-q0", wt("e6", "risk"), 0.5, 30); S.D("#s10-sl", wt("e6", "follow") - 0.2, 0.3); S.D("#s10-sl2", wt("e6", "last") - 0.2, 0.3)
-    S.F("#s10-q1", wt("e6", "follow"), 0.5, 30); S.F("#s10-q2", wt("e6", "last"), 0.5, 30)
-    S.sfx(wt("e6", "follow"), "pop.mp3", 0.22); S.sfx(wt("e6", "last"), "pop.mp3", 0.22)
+    S.F("#s10-q0", wt("e6", "risk"), 0.5, 30); S.D("#s10-sl", wt("e6", "follow") - 0.2, 0.3); S.D("#s10-sl2", wt("e6", "route") - 0.2, 0.3)
+    S.F("#s10-q1", wt("e6", "follow"), 0.5, 30); S.F("#s10-q2", wt("e6", "route"), 0.5, 30)
+    S.sfx(wt("e6", "follow"), "pop.mp3", 0.22); S.sfx(wt("e6", "route"), "pop.mp3", 0.22)
     # ---- pilot KPIs (e7)
     a, b = bt("e7") - 0.1, S.dur
     kpis = [("check", "First-submission validation pass rate", "% of records", "share"), ("sync", "Records returned by QAQC", "count per period", "returned"),
