@@ -14,17 +14,17 @@ BEATS = json.load(open(os.path.join(HERE, "out/beats.json")))
 TARGET = 1200.0  # 20:00
 
 PRESENTERS = {  # edit names here, then re-run build.py
-    "P1": ("Presenter 1", "Introduction & Horizon Scanning"),
-    "P2": ("Presenter 2", "Internal Audit"),
-    "P3": ("Presenter 3", "New Model Generation"),
-    "P4": ("Presenter 4", "Gap Analysis & Conclusion"),
+    "P1": ("ARIF FIRDAUS BIN MOSLIM", "Horizon Scanning · Internal Audit"),
+    "P2": ("HAZRIN ASHWAD BIN HAWARI", "New Model Generation · Gap Analysis"),
 }
+STUDENT_ID = {"P1": "2025537477", "P2": "2025521867"}
+INTRO = 7.4  # UiTM mockup intro (assets/intro/uitm_intro.mp4) plays before scene 1
 STAGE = {"s1": None, "s2": "H", "s3": "I", "s4": "I", "s5": "N", "s6": "N", "s7": "G", "s8": "G", "s9": None}
 STAGE_NAME = {"H": "Horizon Scanning", "I": "Internal Audit", "N": "New Model Generation", "G": "Gap Analysis"}
 SECTION = {
     "s1": "Introduction", "s2": "Horizon Scanning", "s3": "Internal Audit · Current Workflow",
-    "s4": "Internal Audit · Existing Digital Systems", "s5": "New Model Generation",
-    "s6": "New Model · Proposed Future Workflow", "s7": "Gap Analysis", "s8": "Benefits & Challenges",
+    "s4": "Internal Audit · Existing Digital Systems", "s5": "New Model Generation · LMU-MoWA 2.0",
+    "s6": "New Model · LMU-MoWA 2.0 Workflow", "s7": "Gap Analysis", "s8": "Benefits & Challenges",
     "s9": "Conclusion",
 }
 SRC_DECK = "Source: LMU-PSD, LMU-MoWA project briefing (TNB, 2025) · as reported"
@@ -37,12 +37,12 @@ HOLD_AFTER = {"h3": 8.0, "q1a": 7.0, "q2a": 7.0, "q3a": 7.0, "q1b": 1.6, "q2b": 
 TAIL = {"s9": 21.0}  # references card at the end
 # beats that open a new visual panel get extra breathing room (a cut needs time to land)
 TRANS = set("i1 i2 i3 i4 i5 i6 hs8 hs10 hs11 q1a ia2 ia3 ia4 ia5 ia6 ia7 ia8 ia9 ia10 ia11 es2 es3 es6 es8 es9 es10 es11 es12 q2a "
-            "nm2 nm3 nm4 nm5 nm6 nm7 nm8 nm9 fw10 fw14 fw16 ga2 ga3 ga4 ga6 ga8 ga10 ga11 q3a bc3 bc3b bc4 cc2 cc3 cc3b cc4".split())
-TRANS_BONUS = 1.0
+            "n2 n3 n4 n6 n8 n10 w10 w11 w12 g2 g3 g4 g5 g6 ga11 q3a bc3 bc3b bc4 cc2 cc3 cc3b cc4".split())
+TRANS_BONUS = 0.8
 
 
 def layout(gap):
-    scenes, t = [], 0.0
+    scenes, t = [], INTRO
     for sid, pres, beats in SCENES:
         local = LEAD[sid]
         bl = []
@@ -315,7 +315,7 @@ class Scene:
         num = self.s["pres"][1]
         self.html.insert(0, f'<div class="hdr" id="{self.id}-hdr"><div class="row"><div class="hing">{spans}</div>'
                             f'<div class="sect">{SECTION[self.id]}</div></div>'
-                            f'<div class="ptag"><b>P{num}</b>{name} · {role}</div></div>')
+                            f'<div class="ptag"><b>P{num}</b>{name}</div></div>')
         self.js.append(f'tl.fromTo("#{self.id}-hdr",{{opacity:0,y:-16}},{{opacity:1,y:0,duration:0.6,ease:"power2.out"}},0.2);')
 
     def chapter(self, letter, title, sub, t1):
@@ -452,7 +452,8 @@ def s1(S):
         '<div class="kick" id="s1-tk">BTM532 · Management of Digital Transformation</div>'
         '<div class="h0" id="s1-t1" style="margin-top:34px">DIGITAL TRANSFORMATION</div>'
         '<div class="h0 g" id="s1-t2">IN LAND DATA COLLECTION</div>'
-        '<div class="h3" id="s1-t3" style="margin-top:34px;color:#C7D5EA;font-weight:600">A Case Study of TNB Land Management / LWM-PSD</div>'
+        '<div class="h3" id="s1-t3" style="margin-top:34px;color:#C7D5EA;font-weight:600;font-size:32px;max-width:1500px">A Case Study of Land Health Assessment (LHA) through TNB&#39;s LMU-MoWA System</div>'
+        '<div class="sm" id="s1-t4" style="margin-top:14px;font-size:24px;letter-spacing:.18em;text-transform:uppercase">TNB Land Management Unit · LMU-PSD</div>'
         '</div>'
     )
     S.panel("title", tt0, tt1, inner, 0.6)
@@ -460,6 +461,7 @@ def s1(S):
     S.FT("#s1-t1", tt0 + 0.5, {"opacity": 0, "y": 40, "scale": 1.08}, {"opacity": 1, "y": 0, "scale": 1}, 1.1, "expo.out")
     S.FT("#s1-t2", tt0 + 0.85, {"opacity": 0, "y": 40, "scale": 1.08}, {"opacity": 1, "y": 0, "scale": 1}, 1.1, "expo.out")
     S.F("#s1-t3", tt0 + 1.6)
+    S.F("#s1-t4", tt0 + 1.9)
     for k in range(4):
         S.D(f"#s1-tp{k}", tt0 + 1.8 + k * 0.4, 1.2)
     S.sfx(tt0 + 0.45, "whoosh.mp3", 0.3)
@@ -553,14 +555,14 @@ def s1(S):
 
     # ---- i6 HINGE
     a, b = bt("i6") - 0.1, S.dur
-    items = [("H", "Horizon Scanning", "horizon", "P1"), ("I", "Internal Audit", "internal", "P2"),
-             ("N", "New Model Generation", "new", "P3"), ("G", "Gap Analysis", "gap", "P4")]
+    items = [("H", "Horizon Scanning", "horizon", "P1"), ("I", "Internal Audit", "internal", "P1"),
+             ("N", "New Model Generation", "new", "P2"), ("G", "Gap Analysis", "gap", "P2")]
     inner = '<div class="abs ctr col" style="left:0;top:180px;width:1920px"><div class="kick" id="s1-gk">Framework</div><div class="h1" id="s1-gt" style="margin-top:16px">The HINGE approach</div></div>'
     for k, (L, nm, kw, p) in enumerate(items):
         x = 150 + k * 410
         inner += (f'<div class="card" id="s1-g{k}" style="left:{x}px;top:420px;width:380px;height:360px;padding:34px">'
                   f'<div style="font:900 130px/1 Montserrat;color:#2BD46A">{L}</div><div class="h3" style="margin-top:20px">{nm}</div>'
-                  f'<div class="sm" style="margin-top:16px">{PRESENTERS[p][0]}</div></div>')
+                  f'<div class="sm" style="margin-top:16px;font-size:21px">Presenter {p[1]}<br>{PRESENTERS[p][0]}</div></div>')
     S.panel("hinge", a, b, inner)
     S.F("#s1-gk", a + 0.1); S.F("#s1-gt", wt("i6", "hinge"))
     for k, (_, _, kw, _) in enumerate(items):
@@ -966,132 +968,186 @@ def s4(S):
            ["SAP and Microsoft Excel", "Google Maps and WhatsApp", "MoWA and SmartView", "AutoCAD and Microsoft Word"], 2)
 
 
-PROPS = [("nm3", "form", "Standardised digital inspection forms", "one controlled form library"),
-         ("nm4", "link", "Improved data integration", "scheduled Esri ⇄ Smallworld sync"),
-         ("nm5", "pin", "GPS coordinate recording", "accuracy stored · weak-signal warning"),
-         ("nm6", "camera", "Digital photo attachment", "linked to parcel + checklist item"),
-         ("nm7", "check", "Automated data validation", "errors caught in the field"),
-         ("nm8", "db", "Centralised data management", "one governed environment")]
+EXISTING = [("form", "Digital forms &amp; checklists", "digital"), ("pin", "GPS &amp; geo-tagged data", "gps"),
+            ("db", "Integration with TNB GIS database", "integration"), ("wifioff", "Offline data collection", "offline"),
+            ("doc", "Automatic reports", "automatic"), ("users", "Work packages + QAQC", "work"),
+            ("dash", "Dashboards", "dashboards"), ("route", "Route planning &amp; navigation", "route")]
+
+
+def enh_frame(S, pref, n, title, existing, bullets):
+    """left column of an enhancement panel: existing today -> proposed"""
+    h = (f'<div class="abs" style="left:96px;top:180px;width:1700px"><div class="kick a" id="{pref}k" style="color:#FFB547">Enhancement {n} of 3 · proposed</div>'
+         f'<div class="h2" id="{pref}t" style="margin-top:12px">{title}</div></div>'
+         f'<div class="card cardg" id="{pref}e" style="left:96px;top:345px;width:560px;height:170px;padding:24px 28px">'
+         f'<div class="row" style="gap:12px"><span class="chip chipg" style="font-size:17px;padding:6px 14px">EXISTING</span><span class="kick" style="font-size:17px">today in LMU-MoWA</span></div>'
+         f'<div style="font:600 25px/1.3 Inter;margin-top:14px">{existing}</div></div>'
+         f'<div class="abs ctr" id="{pref}ar" style="left:316px;top:520px;width:120px;height:40px;font:800 34px Montserrat;color:#FFB547">↓</div>'
+         f'<div class="card carda" id="{pref}p" style="left:96px;top:565px;width:560px;height:290px;padding:24px 28px;border-style:dashed">'
+         f'<div class="row" style="gap:12px"><span class="chip chipa" style="font-size:17px;padding:6px 14px">PROPOSED</span><span class="kick a" style="font-size:17px;color:#FFB547">LMU-MoWA 2.0</span></div>')
+    for q, bl in enumerate(bullets):
+        h += f'<div class="row" id="{pref}b{q}" style="gap:14px;margin-top:{16 if q == 0 else 12}px;align-items:flex-start"><span style="color:#FFB547;font:800 24px Inter">›</span><span style="font:500 24px/1.3 Inter">{bl}</span></div>'
+    h += '</div>'
+    return h
 
 
 def s5(S):
-    S.chapter("N", "New Model Generation", "PROPOSED DIGITAL IMPROVEMENTS · a proposal by our group", bend("nm1") + 0.3)
-    S.html.append('<div class="prop" id="s5-prop">PROPOSED DIGITAL IMPROVEMENTS</div>')
-    S.FT("#s5-prop", bend("nm1"), {"opacity": 0}, {"opacity": 1}, 0.5)
-    # ---- nm2
-    a, b = bt("nm2") - 0.1, bt("nm3") - 0.1
-    inner = ('<div class="abs ctr" style="left:0;top:300px;width:1920px;gap:50px">'
-             f'<div class="card cardg ctr col" id="s5-a1" style="position:relative;width:440px;height:300px">{icon("check", 90, "#2BD46A", 2)}<div class="h3" style="margin-top:16px">Workflow digitised</div><div class="sm">today, with MoWA</div></div>'
-             '<div class="h0 g" id="s5-a2">→</div>'
-             '<div class="col" style="gap:20px">'
-             '<span class="chip" id="s5-a3" style="font-size:36px;padding:20px 34px">Smarter data</span>'
-             '<span class="chip" id="s5-a4" style="font-size:36px;padding:20px 34px">More connected</span>'
-             '<span class="chip" id="s5-a5" style="font-size:36px;padding:20px 34px">Easier to trust</span></div></div>')
-    S.panel("next", a, b, inner)
-    S.P("#s5-a1", wt("nm2", "mowa"), 0.7); S.F("#s5-a2", wt("nm2", "next"), 0.4, 0, -30)
-    for k, kw in enumerate(["smarter", "connected", "trust"]):
-        S.F(f"#s5-a{k + 3}", wt("nm2", kw), 0.45, 0, 40); S.sfx(wt("nm2", kw), "pop.mp3", 0.22)
-    # ---- six proposals: grid fills; active one large with illustration
-    a, b = bt("nm3") - 0.1, bt("nm9") - 0.1
-    inner = ""
-    for k, (bid, ic, t, s) in enumerate(PROPS):
-        x, y = 96 + (k % 2) * 380, 210 + (k // 2) * 205
-        inner += (f'<div class="card" id="s5-g{k}" style="left:{x}px;top:{y}px;width:360px;height:185px;padding:22px">'
-                  f'<div class="row" style="gap:14px"><div style="font:800 40px Montserrat;color:#FFB547">{k + 1}</div>{icon(ic, 42, "#2BD46A", 1.6)}</div>'
-                  f'<div style="font:700 23px/1.22 Inter;margin-top:12px">{t}</div></div>')
-    illus = {
-        0: ('<rect x="60" y="30" width="380" height="440" rx="20" fill="#0D2648" stroke="#2BD46A" stroke-width="3"/>'
-            '<text x="90" y="80" fill="#2BD46A" font-family="Inter" font-weight="800" font-size="22">LHA FORM · v1 (standard)</text>'
-            + "".join(f'<text x="90" y="{140 + i * 70}" fill="#A9BCD6" font-family="Inter" font-size="20">{lab}</text><rect x="90" y="{152 + i * 70}" width="320" height="26" rx="6" fill="#14304F"/>'
-                      for i, lab in enumerate(["Parcel ID *", "Land status *", "Encroachment type *", "Remarks", "Inspector *"]))),
-        1: ('<rect x="20" y="170" width="170" height="160" rx="20" fill="#0D2648" stroke="#5CC8F0" stroke-width="3"/><text x="105" y="260" text-anchor="middle" fill="#5CC8F0" font-family="Inter" font-weight="800" font-size="26">Esri</text>'
-            '<rect x="310" y="170" width="170" height="160" rx="20" fill="#0D2648" stroke="#FFB547" stroke-width="3"/><text x="395" y="252" text-anchor="middle" fill="#FFB547" font-family="Inter" font-weight="800" font-size="22">Smallworld</text><text x="395" y="282" text-anchor="middle" fill="#FFB547" font-family="Inter" font-size="18">GIS core</text>'
-            '<path d="M200 225 H300" stroke="#2BD46A" stroke-width="5" marker-end="url(#s5-ar)"/><path d="M300 275 H200" stroke="#2BD46A" stroke-width="5" marker-end="url(#s5-ar)"/>'
-            '<circle cx="250" cy="90" r="50" fill="none" stroke="#fff" stroke-width="4"/><path d="M250 60 V90 L272 104" stroke="#fff" stroke-width="4" fill="none"/><text x="250" y="400" text-anchor="middle" fill="#A9BCD6" font-family="Inter" font-size="22">scheduled · automated</text>'),
-        2: ('<rect x="30" y="40" width="440" height="400" rx="20" fill="#0E2036"/><polygon points="90,110 380,90 420,380 120,400" fill="rgba(43,212,106,.15)" stroke="#2BD46A" stroke-width="3"/>'
-            '<circle cx="250" cy="240" r="70" fill="rgba(92,200,240,.15)" stroke="#5CC8F0" stroke-width="3" stroke-dasharray="8 6"/><path d="M250 250 s-26-24-26-44a26 26 0 0152 0c0 20-26 44-26 44z" fill="#2BD46A"/>'
-            '<text x="330" y="250" fill="#5CC8F0" font-family="Inter" font-weight="700" font-size="24">± 3 m</text><rect x="70" y="455" width="360" height="40" rx="10" fill="rgba(255,181,71,.15)" stroke="#FFB547"/><text x="250" y="482" text-anchor="middle" fill="#FFD08A" font-family="Inter" font-weight="700" font-size="19">warn if accuracy is too weak</text>'),
-        3: ('<rect x="40" y="70" width="230" height="180" rx="14" fill="#14304F" stroke="#fff" stroke-width="3"/><path d="M60 230 L130 150 L180 200 L210 170 L250 230z" fill="#2C4A6E"/><circle cx="215" cy="115" r="18" fill="#FFB547"/>'
-            '<text x="50" y="290" fill="#A9BCD6" font-family="Inter" font-size="19">3.1416 N, 101.6869 E · 10:42</text>'
-            '<path d="M280 160 C330 160,330 110,370 110" stroke="#2BD46A" stroke-width="4" fill="none"/><path d="M280 170 C330 170,330 330,370 330" stroke="#2BD46A" stroke-width="4" fill="none"/>'
-            '<rect x="370" y="70" width="110" height="80" rx="10" fill="#0D2648" stroke="#2BD46A" stroke-width="3"/><text x="425" y="118" text-anchor="middle" fill="#fff" font-family="Inter" font-size="18" font-weight="700">Parcel</text>'
-            '<rect x="370" y="290" width="110" height="80" rx="10" fill="#0D2648" stroke="#2BD46A" stroke-width="3"/><text x="425" y="328" text-anchor="middle" fill="#fff" font-family="Inter" font-size="16" font-weight="700">Checklist</text><text x="425" y="350" text-anchor="middle" fill="#fff" font-family="Inter" font-size="16" font-weight="700">item 4</text>'
-            '<text x="40" y="420" fill="#A9BCD6" font-family="Inter" font-size="18">(coordinates illustrative)</text>'),
-        4: "".join(f'<rect x="60" y="{60 + i * 95}" width="380" height="72" rx="14" fill="#0D2648" stroke="#284A78" stroke-width="2"/><text x="90" y="{104 + i * 95}" fill="#fff" font-family="Inter" font-size="22" font-weight="600">{lab}</text>'
-                   f'<g id="s5-v{i}"><circle cx="400" cy="{96 + i * 95}" r="20" fill="#FF5C61"/><path d="M392 {88 + i * 95} l16 16 M408 {88 + i * 95} l-16 16" stroke="#fff" stroke-width="4"/></g>'
-                   f'<g id="s5-w{i}"><circle cx="400" cy="{96 + i * 95}" r="20" fill="#2BD46A"/><path d="M390 {96 + i * 95} l7 7 13-14" stroke="#04210F" stroke-width="4" fill="none"/></g>'
-                   for i, lab in enumerate(["Required fields filled", "Photos attached", "Inside parcel boundary", "Valid date & inspector"])),
-        5: ('<ellipse cx="250" cy="110" rx="150" ry="44" fill="#0D2648" stroke="#2BD46A" stroke-width="4"/><path d="M100 110 V330 c0 24 67 44 150 44 s150-20 150-44 V110" fill="#0D2648" stroke="#2BD46A" stroke-width="4"/>'
-            '<path d="M100 220 c0 24 67 44 150 44 s150-20 150-44" fill="none" stroke="#2BD46A" stroke-width="4"/>'
-            '<path d="M250 160 l60 22 v40 c0 36-26 62-60 76 -34-14-60-40-60-76 v-40z" fill="rgba(43,212,106,.2)" stroke="#fff" stroke-width="3"/>'
-            '<text x="250" y="440" text-anchor="middle" fill="#A9BCD6" font-family="Inter" font-size="22">single version of every parcel record</text>'),
-    }
-    for k, (bid, ic, t, s) in enumerate(PROPS):
-        inner += (f'<div class="abs" id="s5-big{k}" style="left:900px;top:190px;width:920px;height:680px">'
-                  f'<div class="kick a" style="color:#FFB547">Proposal {k + 1} of 6 · conceptual</div><div class="h2" style="margin-top:12px">{t}</div><div class="bd">{s}</div>'
-                  f'<svg style="margin-top:20px" width="500" height="500" viewBox="0 0 500 500"><defs><marker id="s5-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BD46A"/></marker></defs>{illus[k]}</svg></div>')
-    S.panel("props", a, b, inner)
-    for k, (bid, *_r) in enumerate(PROPS):
-        t0 = bt(bid) - 0.05
-        t1 = bt(PROPS[k + 1][0]) - 0.1 if k < 5 else b
-        S.F(f"#s5-g{k}", t0, 0.5, 20); S.sfx(t0, "pop.mp3", 0.22)
-        S.TO(f"#s5-g{k}", t0, {"borderColor": "#FFB547", "backgroundColor": "rgba(255,181,71,.10)"}, 0.3)
-        if k < 5:
-            S.TO(f"#s5-g{k}", t1, {"borderColor": "rgba(43,212,106,.55)", "backgroundColor": "rgba(43,212,106,.06)"}, 0.3)
-        S.F(f"#s5-big{k}", t0 + 0.1, 0.55, 0, 40)
-        if k < 5:
-            S.X(f"#s5-big{k}", t1 - 0.35, 0.3)
-    # validation ticks flip from X to check on nm7
-    for i in range(4):
-        S.SET(f"#s5-w{i}", bt("nm7"), {"opacity": 0})
-        S.FT(f"#s5-v{i}", wt("nm7", "missing") + i * 0.35, {"opacity": 0, "scale": 0.4, "transformOrigin": "center"}, {"opacity": 1, "scale": 1}, 0.3, "back.out(3)")
-        S.TO(f"#s5-v{i}", wt("nm7", "simple") + i * 0.3, {"opacity": 0}, 0.2)
-        S.TO(f"#s5-w{i}", wt("nm7", "simple") + i * 0.3, {"opacity": 1}, 0.2)
-        S.sfx(wt("nm7", "simple") + i * 0.3, "click-soft.mp3", 0.22)
-    S.sfx(wt("nm7", "missing"), "error.mp3", 0.15)
-    # ---- nm9 why these six: proposals -> audit questions
-    a, b = bt("nm9") - 0.1, S.dur
-    qs = [("How well do the systems connect?", "connect", [1, 5]), ("How is data checked?", "checked", [0, 2, 3, 4]),
-          ("How ready are people to use them?", "ready", [0, 5])]
-    inner = '<div class="abs" style="left:96px;top:190px"><div class="kick" id="s5-yk">Why these six?</div></div><svg class="abs" style="left:0;top:0" width="1920" height="1080">'
-    for qi, (_, _, ps) in enumerate(qs):
-        for pi in ps:
-            inner += f'<path id="s5-yl{qi}{pi}" class="stroke" pathLength="1" d="M700 {290 + pi * 100} C900 {290 + pi * 100},960 {360 + qi * 200},1150 {360 + qi * 200}" stroke="rgba(43,212,106,.6)" stroke-width="3"/>'
-    inner += '</svg>'
-    for k, (bid, ic, t, sub) in enumerate(PROPS):
-        inner += (f'<div class="card" id="s5-yp{k}" style="left:96px;top:{250 + k * 100}px;width:600px;height:80px;padding:0 22px;display:flex;align-items:center;gap:16px">'
-                  f'<span style="font:800 30px Montserrat;color:#FFB547">{k + 1}</span>{icon(ic, 36, "#2BD46A", 1.6)}<span style="font:700 23px Inter">{t}</span></div>')
-    for qi, (t, kw, _) in enumerate(qs):
-        inner += f'<div class="card carda" id="s5-yq{qi}" style="left:1150px;top:{300 + qi * 200}px;width:670px;height:120px;padding:0 30px;display:flex;align-items:center;font:700 30px Inter">{t}</div>'
-    inner += '<div class="abs sm" style="left:1150px;top:250px" id="s5-yqs">Questions from the Internal Audit</div>'
-    S.panel("why", a, b, inner)
-    S.F("#s5-yk", a + 0.1)
-    for k in range(6):
-        S.F(f"#s5-yp{k}", a + 0.2 + k * 0.1, 0.4, 0, -30)
-    S.F("#s5-yqs", wt("nm9", "internal"))
-    for qi, (t, kw, ps) in enumerate(qs):
-        S.F(f"#s5-yq{qi}", wt("nm9", kw), 0.5, 0, 40); S.sfx(wt("nm9", kw), "pop.mp3", 0.22)
-        for pi in ps:
-            S.D(f"#s5-yl{qi}{pi}", wt("nm9", kw) + 0.1, 0.7)
+    S.chapter("N", "New Model Generation", "LMU-MoWA 2.0 · a proposal by our group", bend("n1") + 0.3)
+    # ---- existing capabilities (n2, n3)
+    a, b = bt("n2") - 0.1, bt("n4") - 0.1
+    inner = ('<div class="abs" style="left:96px;top:170px"><div class="kick" id="s5-xk">Already implemented in LMU-MoWA</div>'
+             '<div class="h1" id="s5-xt" style="margin-top:12px">Existing capabilities</div></div>')
+    for k, (ic, t, kw) in enumerate(EXISTING):
+        x, y = 96 + (k % 4) * 440, 380 + (k // 4) * 230
+        inner += (f'<div class="card cardg" id="s5-x{k}" style="left:{x}px;top:{y}px;width:410px;height:200px;padding:24px">'
+                  f'<div class="row" style="justify-content:space-between">{icon(ic, 52, "#2BD46A", 1.5)}<span class="chip chipg" style="font-size:16px;padding:6px 12px">EXISTING</span></div>'
+                  f'<div style="font:700 26px/1.25 Inter;margin-top:18px">{t}</div>'
+                  + (f'<div class="chip chipa" id="s5-xb{k}" style="position:absolute;right:18px;bottom:16px;font-size:18px;padding:6px 14px"></div>' if k in (0, 5, 7) else '') + '</div>')
+    inner += f'<div class="src" style="bottom:150px">{SRC_DECK}</div>'
+    S.panel("exist", a, b, inner)
+    S.F("#s5-xk", a + 0.1); S.F("#s5-xt", a + 0.25)
+    for k, (_, _, kw) in enumerate(EXISTING):
+        S.P(f"#s5-x{k}", wt("n2", kw), 0.8); S.sfx(wt("n2", kw), "click-soft.mp3", 0.22)
+    # n3: dim all but the three that 2.0 builds on
+    tb = wt("n3", "builds")
+    for k, lab in [(5, "→ Enhancement 1"), (7, "→ Enhancement 2"), (0, "→ Enhancement 3")]:
+        S.SET(f"#s5-xb{k}", 0, {"innerHTML": lab})
+    for k in range(8):
+        if k in (0, 5, 7):
+            S.TO(f"#s5-x{k}", tb, {"borderColor": "#FFB547", "backgroundColor": "rgba(255,181,71,.10)"}, 0.4)
+        else:
+            S.TO(f"#s5-x{k}", tb, {"opacity": 0.3}, 0.4)
+    for j, k in enumerate((5, 7, 0)):
+        S.FT(f"#s5-xb{k}", tb + 0.3 + j * 0.25, {"opacity": 0}, {"opacity": 1}, 0.3); S.sfx(tb + 0.3 + j * 0.25, "pop.mp3", 0.2)
+    S.html.append('<div class="prop" id="s5-prop" style="width:760px;margin-left:-380px">LMU-MoWA 2.0 · PROPOSED ENHANCEMENTS</div>')
+    S.FT("#s5-prop", bt("n4") - 0.2, {"opacity": 0}, {"opacity": 1}, 0.5)
+
+    # ---- Enhancement 1: risk-based prioritisation (n4, n5)
+    a, b = bt("n4") - 0.1, bt("n6") - 0.1
+    inner = enh_frame(S, "s5-a", 1, "Risk-based inspection prioritisation",
+                      "Work packages assigned digitally from the master list",
+                      ["A risk score for each land parcel", "Inputs: inspection history · location · other available risk indicators",
+                       "Higher-risk parcels inspected first"])
+    ins = [("doc", "Historical inspection records", "historical"), ("pin", "Parcel location", "location"), ("alert", "Other risk indicators", "indicators")]
+    for k, (ic, t, kw) in enumerate(ins):
+        inner += f'<div class="chip" id="s5-ai{k}" style="position:absolute;left:740px;top:{400 + k * 110}px;font-size:22px">{icon(ic, 30, "#5CC8F0", 1.7)}{t}</div>'
+    inner += ('<svg class="abs" style="left:0;top:0" width="1920" height="1080">'
+              '<path id="s5-al" class="stroke" pathLength="1" d="M1130 510 H1210" stroke="#FFB547" stroke-width="4"/>'
+              '<path id="s5-al2" class="stroke" pathLength="1" d="M1370 510 H1420" stroke="#FFB547" stroke-width="4"/></svg>'
+              '<div class="abs ctr col" id="s5-ag" style="left:1200px;top:420px;width:180px;height:180px;border-radius:50%;border:4px solid #FFB547;background:rgba(255,181,71,.10)">'
+              f'{icon("target", 64, "#FFB547", 1.6)}<div style="font:800 24px Inter;margin-top:6px">Risk score</div></div>')
+    rows = [("A", "HIGH", "#FF5C61"), ("B", "HIGH", "#FF5C61"), ("C", "MEDIUM", "#FFB547"), ("D", "LOW", "#2BD46A"), ("E", "LOW", "#2BD46A")]
+    unsorted = ["C", "D", "A", "E", "B"]
+    inner += '<div class="abs sm" id="s5-ah" style="left:1430px;top:330px">Inspection order (illustrative)</div>'
+    for k, (L, lv, col) in enumerate(rows):
+        inner += (f'<div class="abs row" id="s5-r{L}" style="left:1430px;top:{380 + k * 88}px;width:390px;height:72px;border-radius:14px;background:#0D2648;border:2px solid {col};padding:0 18px;justify-content:space-between">'
+                  f'<span style="font:700 24px Inter">Parcel {L}</span><span style="font:800 18px Inter;color:{col};letter-spacing:.1em">{lv}</span>'
+                  f'<span id="s5-rc{L}" style="position:absolute;right:-60px;top:14px">{icon("user", 40, "#5CC8F0", 1.8) if k < 2 else ""}</span></div>')
+    S.panel("e1", a, b, inner)
+    S.F("#s5-ak", a + 0.1); S.F("#s5-at", wt("n4", "risk"))
+    S.F("#s5-ae", wt("n4", "today")); S.F("#s5-aar", wt("n4", "proposed"), 0.4, -10); S.F("#s5-ap", wt("n4", "proposed"))
+    S.F("#s5-ab0", wt("n4", "score")); S.F("#s5-ab1", wt("n4", "historical")); S.F("#s5-ab2", wt("n5", "higher"))
+    for k, (_, _, kw) in enumerate(ins):
+        S.F(f"#s5-ai{k}", wt("n4", kw), 0.45, 0, -30); S.sfx(wt("n4", kw), "click-soft.mp3", 0.22)
+    S.D("#s5-al", wt("n4", "indicators") + 0.4, 0.4); S.P("#s5-ag", wt("n4", "indicators") + 0.7, 0.6); S.D("#s5-al2", wt("n4", "indicators") + 1.1, 0.4)
+    S.F("#s5-ah", bt("n5") - 0.3)
+    for k, L in enumerate([r[0] for r in rows]):
+        S.SET(f"#s5-r{L}", 0, {"y": (unsorted.index(L) - k) * 88})
+        S.FT(f"#s5-r{L}", bt("n5") - 0.3 + k * 0.08, {"opacity": 0}, {"opacity": 1}, 0.3)
+        S.TO(f"#s5-r{L}", wt("n5", "inspected"), {"y": 0}, 0.8, "power3.inOut")
+    S.sfx(wt("n5", "inspected"), "whoosh-short.mp3", 0.25)
+    for L in ("A", "B"):
+        S.FT(f"#s5-rc{L}", wt("n5", "crews"), {"opacity": 0, "x": 20}, {"opacity": 1, "x": 0}, 0.4)
+    S.sfx(wt("n5", "crews"), "pop.mp3", 0.22)
+
+    # ---- Enhancement 2: multi-site route optimisation (n6, n7)
+    a, b = bt("n6") - 0.1, bt("n8") - 0.1
+    inner = enh_frame(S, "s5-b", 2, "Automated multi-site route optimisation",
+                      "Route planning: order of sites for a crew, based on distance and time",
+                      ["Many sites · several crews · several days", "Considers distance, inspection priority and available resources",
+                       "Which crew visits which site, and when"])
+    # left mini-map: basic (existing)
+    bp = [(60, 400), (150, 300), (250, 340), (330, 230), (420, 290), (470, 170)]
+    svg = '<svg class="abs" style="left:720px;top:330px" width="1110" height="540" viewBox="0 0 1110 540"><rect x="0" y="0" width="520" height="470" rx="18" fill="#0B2142" stroke="#2BD46A" stroke-width="2"/>'
+    svg += '<path id="s5-bpath" class="stroke" pathLength="1" d="M' + " L".join(f"{x} {y}" for x, y in bp) + '" stroke="#9DB1CE" stroke-width="4"/>'
+    for i, (x, y) in enumerate(bp):
+        svg += f'<circle cx="{x}" cy="{y}" r="13" fill="#2BD46A"/><text x="{x}" y="{y + 5}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="14" fill="#04210F">{i + 1}</text>'
+    svg += '<text x="24" y="44" font-family="Inter" font-weight="800" font-size="20" fill="#2BD46A">EXISTING · basic route planning</text><text x="24" y="72" font-family="Inter" font-size="17" fill="#A9BCD6">one crew · order by distance &amp; time</text>'
+    # right map: proposed optimisation
+    svg += '<g id="s5-bm"><rect x="590" y="0" width="520" height="470" rx="18" fill="#0B2142" stroke="#FFB547" stroke-width="2" stroke-dasharray="10 8"/>'
+    svg += '<text x="614" y="44" font-family="Inter" font-weight="800" font-size="20" fill="#FFB547">PROPOSED · multi-site optimisation</text><text x="614" y="72" font-family="Inter" font-size="17" fill="#A9BCD6">3 crews · priority first · capacity-aware</text>'
+    depot = (850, 440)
+    crews = [("#2BD46A", [(700, 330), (660, 220), (720, 130)]), ("#5CC8F0", [(830, 300), (860, 190), (900, 120)]), ("#FFB547", [(980, 350), (1040, 250), (1010, 150)])]
+    for ci, (col, pts) in enumerate(crews):
+        svg += f'<path id="s5-bc{ci}" class="stroke" pathLength="1" d="M{depot[0]} {depot[1]} L' + " L".join(f"{x} {y}" for x, y in pts) + f'" stroke="{col}" stroke-width="4"/>'
+        for j, (x, y) in enumerate(pts):
+            hi = j == 0
+            svg += f'<circle cx="{x}" cy="{y}" r="{15 if hi else 11}" fill="{"#FF5C61" if hi else "#6F86A8"}" stroke="#fff" stroke-width="{3 if hi else 0}"/>'
+    svg += f'<rect x="{depot[0] - 16}" y="{depot[1] - 16}" width="32" height="32" rx="6" fill="#fff"/><text x="{depot[0]}" y="{depot[1] + 46}" text-anchor="middle" font-family="Inter" font-size="16" fill="#A9BCD6">depot</text>'
+    svg += '<circle cx="626" cy="500" r="9" fill="#FF5C61" stroke="#fff" stroke-width="2"/><text x="642" y="506" font-family="Inter" font-size="16" fill="#A9BCD6">high-priority parcel (from risk score) · illustrative</text></g></svg>'
+    inner += svg
+    S.panel("e2", a, b, inner)
+    S.F("#s5-bk", a + 0.1); S.F("#s5-bt", wt("n6", "automated"))
+    S.F("#s5-be", wt("n6", "current")); S.D("#s5-bpath", wt("n6", "order"), 1.6); S.sfx(wt("n6", "order"), "whoosh-short.mp3", 0.2)
+    S.F("#s5-bp", wt("n7", "proposed"))
+    S.F("#s5-bm", wt("n7", "proposed"), 0.6, 0, 30)
+    S.F("#s5-bb0", wt("n7", "many")); S.F("#s5-bb1", wt("n7", "considering")); S.F("#s5-bb2", wt("n7", "which"))
+    for ci in range(3):
+        S.D(f"#s5-bc{ci}", wt("n7", "several") + ci * 0.35, 1.0)
+    S.sfx(wt("n7", "several"), "whoosh.mp3", 0.25)
+
+    # ---- Enhancement 3: automated validation & alerts (n8, n9, n10)
+    a, b = bt("n8") - 0.1, S.dur
+    inner = enh_frame(S, "s5-c", 3, "Automated data validation &amp; alerts",
+                      "Digital checklists + QAQC review by reviewers",
+                      ["Automatic checks before submission", "Flags missing data, wrong location, incomplete evidence, exceptions",
+                       "Supports QAQC — people still decide"])
+    checks = [("Required information complete", "missing", "x"), ("Location inside parcel boundary", "location", "x"),
+              ("Photo evidence complete", "incomplete", "x"), ("Exceptional case (e.g. new encroachment)", "exceptional", "alert")]
+    inner += '<div class="card" id="s5-cr" style="left:740px;top:340px;width:620px;height:430px;padding:26px 28px"><div class="row" style="gap:12px">' + icon("form", 34, "#5CC8F0", 1.6) + '<span style="font:800 24px Inter">LHA record · pre-submission check</span></div>'
+    for k, (t, kw, st) in enumerate(checks):
+        colr = "#FFB547" if st == "alert" else "#FF5C61"
+        inner += (f'<div class="row" id="s5-ck{k}" style="margin-top:20px;height:66px;border-radius:12px;background:#0D2648;border:2px solid {colr};padding:0 18px;justify-content:space-between">'
+                  f'<span style="font:600 22px Inter">{t}</span>{icon(st if st == "alert" else "x", 30, colr, 2.4)}</div>')
+    inner += '</div>'
+    inner += ('<svg class="abs" style="left:0;top:0" width="1920" height="1080">'
+              '<path id="s5-cl1" class="stroke" pathLength="1" d="M1360 460 H1450" stroke="#FF5C61" stroke-width="4"/>'
+              '<path id="s5-cl2" class="stroke" pathLength="1" d="M1360 700 H1450" stroke="#FFB547" stroke-width="4"/></svg>'
+              f'<div class="card cardr" id="s5-co" style="left:1450px;top:400px;width:370px;height:120px;padding:18px 22px"><div class="row" style="gap:12px">{icon("user", 34, "#FF8A8E", 1.7)}<span style="font:700 22px/1.25 Inter">Back to the officer, while still on site</span></div></div>'
+              f'<div class="card carda" id="s5-cs" style="left:1450px;top:640px;width:370px;height:120px;padding:18px 22px"><div class="row" style="gap:12px">{icon("alert", 34, "#FFB547", 1.7)}<span style="font:700 22px/1.25 Inter">Alert to supervisor for further review</span></div></div>'
+              '<div class="abs ctr" id="s5-cq" style="left:700px;top:330px;width:1150px;height:470px;border-radius:24px;background:rgba(6,22,46,.93);border:3px solid #2BD46A">'
+              f'<div class="col" style="align-items:center;gap:16px">{icon("shield", 90, "#2BD46A", 1.4)}'
+              '<div class="h2">QAQC reviewers make the final decision</div>'
+              '<div class="bd" style="text-align:center">Automated checks <span class="g">support</span> the existing QAQC process — they do <span class="r">not replace</span> human verification.</div></div></div>')
+    S.panel("e3", a, b, inner)
+    S.F("#s5-ck", a + 0.1); S.F("#s5-ct", wt("n8", "automated"))
+    S.F("#s5-ce", wt("n8", "already")); S.F("#s5-car", wt("n8", "proposed"), 0.4, -10); S.F("#s5-cp", wt("n8", "proposed"))
+    S.F("#s5-cb0", wt("n8", "checked")); S.F("#s5-cb1", wt("n9", "flag")); S.F("#s5-cb2", wt("n10", "support"))
+    S.F("#s5-cr", bt("n9") - 0.2, 0.5, 0, 30)
+    for k, (_, kw, _) in enumerate(checks):
+        S.F(f"#s5-ck{k}", wt("n9", kw), 0.4, 0, -20); S.sfx(wt("n9", kw), "error.mp3" if k == 0 else "click-soft.mp3", 0.14 if k == 0 else 0.25)
+    S.D("#s5-cl1", wt("n9", "exceptional") + 0.6, 0.4); S.F("#s5-co", wt("n9", "exceptional") + 0.8, 0.4, 0, -20)
+    S.D("#s5-cl2", wt("n9", "review") , 0.4); S.F("#s5-cs", wt("n9", "review") + 0.2, 0.4, 0, -20); S.sfx(wt("n9", "review") + 0.2, "notification.mp3", 0.18)
+    S.P("#s5-cq", wt("n10", "support"), 0.85); S.sfx(wt("n10", "support"), "impact-bass-2.mp3", 0.25)
 
 
-FLOW = [("fw2", "user", "Field officer"), ("fw3", "tablet", "Mobile data collection"), ("fw4", "pin", "GPS &amp; GIS information"),
-        ("fw5", "db", "Centralised data environment"), ("fw6", "check", "Data validation"), ("fw7", "eye", "Verification"),
-        ("fw8", "doc", "Automated reporting"), ("fw9", "dash", "Management dashboard")]
+FLOW2 = [("w2", "target", "Risk scoring", "NEW"), ("w3", "users", "Prioritised work assignment", "ENHANCED"),
+         ("w4", "route", "Multi-site route optimisation", "NEW"), ("w5", "tablet", "Field data collection", "EXISTING"),
+         ("w6", "check", "Automated validation &amp; alerts", "NEW"), ("w7", "eye", "QAQC verification", "EXISTING"),
+         ("w8", "dash", "Auto reports &amp; dashboard", "EXISTING"), ("w9", "sync", "Feedback to risk model", "NEW")]
+TAGCOL = {"NEW": ("chipa", "#FFB547"), "EXISTING": ("chipg", "#2BD46A"), "ENHANCED": ("", "#5CC8F0")}
 
 
 def s6(S):
-    S.html.append('<div class="prop" id="s6-prop">PROPOSED FUTURE WORKFLOW</div>')
+    S.html.append('<div class="prop" id="s6-prop" style="width:760px;margin-left:-380px">LMU-MoWA 2.0 · PROPOSED WORKFLOW</div>')
     S.FT("#s6-prop", 0.3, {"opacity": 0}, {"opacity": 1}, 0.5)
-    a, b = 0.2, bt("fw10") - 0.1
-    # snake layout: row1 L->R (4), row2 R->L (4)
+    a, b = 0.2, bt("w10") - 0.1
     pos = []
     for k in range(8):
         r = k // 4
         c = k % 4 if r == 0 else 3 - (k % 4)
-        pos.append((150 + c * 430, 260 + r * 330))
-    inner = '<svg class="abs" style="left:0;top:0" width="1920" height="1080">'
+        pos.append((150 + c * 430, 250 + r * 330))
     W, H = 330, 200
+    inner = '<svg class="abs" style="left:0;top:0" width="1920" height="1080">'
     for k in range(7):
         (x1, y1), (x2, y2) = pos[k], pos[k + 1]
         if y1 == y2:
@@ -1099,23 +1155,26 @@ def s6(S):
         else:
             d = f"M{x1 + W} {y1 + H / 2} C{x1 + W + 120} {y1 + H / 2},{x2 + W + 120} {y2 + H / 2},{x2 + W} {y2 + H / 2}"
         inner += f'<path id="s6-l{k}" class="stroke" pathLength="1" d="{d}" stroke="#2BD46A" stroke-width="4"/>'
-    # reject loop validation -> officer
-    vx, vy = pos[4]
-    ox, oy = pos[0]
-    inner += (f'<path id="s6-rej" class="stroke" pathLength="1" d="M{vx + 60} {vy + H} C{vx + 60} {vy + H + 120},{ox - 90} {vy + H + 120},{ox - 50} {oy + H / 2 + 40} L{ox} {oy + H / 2 + 40}" stroke="#FF5C61" stroke-width="3" stroke-dasharray="1"/>'
-              '</svg>')
-    inner += f'<div class="abs sm r" id="s6-rejl" style="left:{vx - 340}px;top:{vy + H + 80}px;color:#FF8A8E;font-weight:700">↩ flagged records returned with a clear reason</div>'
-    for k, (bid, ic, t) in enumerate(FLOW):
+    vx, vy = pos[4]; fx, fy = pos[3]; ex, ey = pos[7]; sx, sy = pos[0]
+    inner += (f'<path id="s6-rej" class="stroke" pathLength="1" d="M{vx + W / 2} {vy} C{vx + W / 2} {vy - 40},{fx + W / 2} {fy + H + 40},{fx + W / 2} {fy + H}" stroke="#FF5C61" stroke-width="3"/>'
+              f'<path id="s6-fb" class="stroke" pathLength="1" d="M{ex} {ey + H / 2} C{ex - 90} {ey + H / 2},{sx - 90} {sy + H / 2},{sx} {sy + H / 2}" stroke="#FFB547" stroke-width="3" stroke-dasharray="1"/></svg>')
+    inner += f'<div class="abs" id="s6-rejl" style="left:{vx + W / 2 + 20}px;top:{vy - 70}px;font:700 19px Inter;color:#FF8A8E">↩ returned to officer</div>'
+    inner += f'<div class="abs" id="s6-fbl" style="left:40px;top:{sy + H + 20}px;width:120px;font:700 18px/1.2 Inter;color:#FFD08A">feedback loop</div>'
+    for k, (bid, ic, t, tag) in enumerate(FLOW2):
         x, y = pos[k]
+        cls, col = TAGCOL[tag]
         inner += (f'<div class="node" id="s6-n{k}" style="left:{x}px;top:{y}px;width:{W}px;height:{H}px">'
-                  f'<div class="row" style="gap:14px"><span style="font:800 28px Montserrat;color:#2BD46A">{k + 1}</span>{icon(ic, 50, "#2BD46A", 1.6)}</div><div style="margin-top:14px;font-size:25px">{t}</div></div>')
-    inner += '<div class="abs" id="s6-dot" style="left:0;top:0;width:26px;height:26px;border-radius:50%;background:#2BD46A;box-shadow:0 0 24px #2BD46A"></div>'
+                  f'<span class="chip {cls}" style="position:absolute;top:-16px;right:14px;font-size:15px;padding:5px 12px;{"color:#5CC8F0;border-color:#5CC8F0;background:#0D2648" if tag == "ENHANCED" else ""}">{tag}</span>'
+                  f'<div class="row" style="gap:14px"><span style="font:800 28px Montserrat;color:{col}">{k + 1}</span>{icon(ic, 50, col, 1.6)}</div><div style="margin-top:14px;font-size:24px">{t}</div></div>')
+    inner += ('<div class="abs row" id="s6-leg" style="left:96px;top:880px;gap:18px"><span class="chip chipg" style="font-size:17px">EXISTING</span>'
+              '<span class="chip" style="font-size:17px;color:#5CC8F0;border-color:#5CC8F0">ENHANCED (existing + new input)</span><span class="chip chipa" style="font-size:17px">NEW · proposed</span></div>')
+    inner += '<div class="abs" id="s6-dot" style="left:0;top:0;width:26px;height:26px;border-radius:50%;background:#FFB547;box-shadow:0 0 24px #FFB547"></div>'
     S.panel("flow", a, b, inner)
     for k in range(8):
-        S.SET(f"#s6-n{k}", 0, {"opacity": 0.22})
-    S.F("#s6-n0", wt("fw1", "future"), 0.5)
+        S.SET(f"#s6-n{k}", 0, {"opacity": 0.2})
+    S.F("#s6-leg", wt("w1", "step"), 0.5)
     S.SET("#s6-dot", 0, {"opacity": 0})
-    for k, (bid, *_r) in enumerate(FLOW):
+    for k, (bid, *_r) in enumerate(FLOW2):
         t = bt(bid) + 0.1
         S.TO(f"#s6-n{k}", t, {"opacity": 1}, 0.3)
         S.SET(f"#s6-n{k}", t, {"className": "node on"})
@@ -1125,122 +1184,152 @@ def s6(S):
         x, y = pos[k]
         S.FT("#s6-dot", t - 0.5, {"opacity": 1}, {"left": x + W / 2 - 13, "top": y + H / 2 - 13, "opacity": 1}, 0.55, "power2.inOut")
         S.sfx(t, "whoosh-short.mp3" if k % 2 else "pop.mp3", 0.2)
-    S.D("#s6-rej", wt("fw6", "flagged"), 1.2); S.F("#s6-rejl", wt("fw6", "returned")); S.sfx(wt("fw6", "flagged"), "error.mp3", 0.15)
+    S.D("#s6-rej", wt("w6", "problems"), 0.8); S.F("#s6-rejl", wt("w6", "return")); S.sfx(wt("w6", "problems"), "error.mp3", 0.14)
+    S.D("#s6-fb", wt("w9", "feed"), 1.4); S.F("#s6-fbl", wt("w9", "feed") + 0.6); S.sfx(wt("w9", "feed"), "whoosh.mp3", 0.2)
     S.SET("#s6-n7", b - 0.6, {"className": "node"})
 
-    # ---- expected benefits (targets)
-    a, b = bt("fw10") - 0.1, bt("fw14") - 0.1
-    bens = [("trend", "Improved efficiency", ("fw11", "first")), ("target", "Better data accuracy", ("fw11", "second")),
-            ("sync", "Reduced repetitive work", ("fw12", "third")), ("eye", "Improved monitoring", ("fw13", "fourth")),
-            ("star", "Better management decisions", ("fw13", "fifth"))]
-    inner = ('<div class="abs ctr col" style="left:0;top:180px;width:1920px"><div class="kick a" id="s6-bk" style="color:#FFB547">Expected benefits · targets, not results</div>'
-             '<div class="h1" id="s6-bt" style="margin-top:14px">What we expect</div></div>')
-    for k, (ic, t, _) in enumerate(bens):
-        x = 110 + k * 344
-        inner += (f'<div class="card cardg ctr col" id="s6-b{k}" style="left:{x}px;top:430px;width:320px;height:330px;padding:24px">'
-                  f'{icon(ic, 100, "#2BD46A", 1.4)}<div style="font:700 29px/1.2 Inter;margin-top:24px">{t}</div></div>')
+    # ---- expected benefits (w10)
+    a, b = bt("w10") - 0.1, bt("w11") - 0.1
+    bens = [("users", "Better use of field crew time", "better"), ("route", "More consistent route planning", "consistent"),
+            ("check", "Fewer incomplete records reaching QAQC", "fewer"), ("bolt", "Faster response to exceptional cases", "faster")]
+    inner = ('<div class="abs ctr col" style="left:0;top:190px;width:1920px"><div class="kick a" id="s6-bk" style="color:#FFB547">Expected benefits · may / could · not yet tested</div>'
+             '<div class="h1" id="s6-bt" style="margin-top:14px">What LMU-MoWA 2.0 could bring</div></div>')
+    for k, (ic, t, kw) in enumerate(bens):
+        x = 130 + k * 425
+        inner += (f'<div class="card carda ctr col" id="s6-b{k}" style="left:{x}px;top:430px;width:395px;height:330px;padding:26px;border-style:dashed">'
+                  f'{icon(ic, 96, "#FFB547", 1.4)}<div style="font:700 29px/1.25 Inter;margin-top:24px">{t}</div></div>')
     S.panel("ben", a, b, inner)
-    S.F("#s6-bk", wt("fw10", "targets")); S.F("#s6-bt", a + 0.2)
-    for k, (_, _, (bid, kw)) in enumerate(bens):
-        S.P(f"#s6-b{k}", wt(bid, kw), 0.7); S.sfx(wt(bid, kw), "pop.mp3", 0.22)
+    S.F("#s6-bk", a + 0.1); S.F("#s6-bt", a + 0.3)
+    for k, (*_r, kw) in enumerate(bens):
+        S.P(f"#s6-b{k}", wt("w10", kw), 0.7); S.sfx(wt("w10", kw), "pop.mp3", 0.22)
 
-    # ---- KPIs
-    a, b = bt("fw14") - 0.1, bt("fw16") - 0.1
-    kpis = [("First-time validation pass rate", "% of records", "percentage"), ("Site visit → approved report", "average days", "average"),
-            ("Manual corrections", "per 100 records", "number")]
-    inner = '<div class="abs ctr col" style="left:0;top:180px;width:1920px"><div class="kick" id="s6-kk">Proposed KPIs</div><div class="h1" id="s6-kt" style="margin-top:14px">How we would measure success</div></div>'
-    for k, (t, u, kw) in enumerate(kpis):
-        x = 170 + k * 545
-        inner += (f'<div class="card" id="s6-k{k}" style="left:{x}px;top:420px;width:500px;height:340px;padding:38px">'
-                  f'<div style="font:800 64px Montserrat;color:#2BD46A">KPI {k + 1}</div><div class="h3" style="margin-top:14px">{t}</div><div class="bd">{u}</div>'
-                  f'<div class="chip chipa" id="s6-kb{k}" style="margin-top:26px;font-size:20px">target set after baseline</div></div>')
-    S.panel("kpi", a, b, inner)
-    S.F("#s6-kk", a + 0.1); S.F("#s6-kt", wt("fw14", "measure"))
-    for k, (*_r, kw) in enumerate(kpis):
-        S.F(f"#s6-k{k}", wt("fw14", kw), 0.55, 50); S.sfx(wt("fw14", kw), "pop.mp3", 0.22)
-    for k in range(3):
-        S.FT(f"#s6-kb{k}", wt("fw15", "baseline") + k * 0.15, {"scale": 1}, {"scale": 1.12}, 0.25, "back.out(3)")
-        S.TO(f"#s6-kb{k}", wt("fw15", "baseline") + 0.3 + k * 0.15, {"scale": 1}, 0.3)
-    S.sfx(wt("fw15", "baseline"), "click-soft.mp3", 0.3)
-    # ---- phased rollout
-    a, b = bt("fw16") - 0.1, S.dur
-    ph = [("pin", "Pilot", "one region", "pilot"), ("users", "Review", "results with field crews", "review"), ("globe", "Scale", "wider deployment", "wider")]
-    inner = ('<div class="abs ctr col" style="left:0;top:180px;width:1920px"><div class="kick a" id="s6-rk" style="color:#FFB547">Proposed implementation</div><div class="h1" id="s6-rt" style="margin-top:14px">Phased rollout</div></div>'
-             '<svg class="abs" style="left:0;top:0" width="1920" height="1080"><path id="s6-rl" class="stroke" pathLength="1" d="M420 600 H1500" stroke="#2BD46A" stroke-width="4"/></svg>')
-    for k, (ic, t, sub, kw) in enumerate(ph):
-        x = 270 + k * 540
-        inner += (f'<div class="abs ctr col" id="s6-r{k}" style="left:{x}px;top:470px;width:300px">'
-                  f'<div class="ib" style="width:220px;height:220px;border-radius:50%;background:#0D2648">{icon(ic, 100, "#2BD46A", 1.4)}</div>'
-                  f'<div class="h2" style="margin-top:22px">{k + 1}. {t}</div><div class="bd">{sub}</div></div>')
-    S.panel("roll", a, b, inner)
-    S.F("#s6-rk", a + 0.1); S.F("#s6-rt", wt("fw16", "phased")); S.D("#s6-rl", wt("fw16", "pilot"), 3.0)
-    for k, (*_r, kw) in enumerate(ph):
-        S.P(f"#s6-r{k}", wt("fw16", kw), 0.7); S.sfx(wt("fw16", kw), "pop.mp3", 0.22)
+    # ---- implementation requirements + limitations (w11, w12)
+    a, b = bt("w11") - 0.1, S.dur
+    reqs = [("db", "Reliable historical inspection data", "reliable"), ("target", "Agreed risk indicators", "agreed"),
+            ("check", "Validation rules defined with QAQC reviewers", "validation"), ("gear", "Support from the system's technical partners", "support")]
+    lims = [("alert", "A risk score is only as good as its data", "risk"), ("map", "Routes depend on accurate site &amp; road data", "optimised"),
+            ("bolt", "Alerts need tuning to avoid false alarms", "alerts")]
+    inner = ('<div class="abs" style="left:96px;top:180px"><div class="kick" id="s6-rk">Implementation requirements</div></div>'
+             '<div class="abs" style="left:1000px;top:180px"><div class="kick r" id="s6-lk" style="color:#FF8A8E">Potential limitations</div></div>')
+    for k, (ic, t, kw) in enumerate(reqs):
+        inner += (f'<div class="row" id="s6-q{k}" style="position:absolute;left:96px;top:{250 + k * 130}px;gap:22px">'
+                  f'<div class="ib" style="width:90px;height:90px;flex:none">{icon(ic, 50, "#2BD46A", 1.6)}</div><div class="h3" style="width:700px;font-size:31px">{t}</div></div>')
+    for k, (ic, t, kw) in enumerate(lims):
+        inner += (f'<div class="row" id="s6-m{k}" style="position:absolute;left:1000px;top:{250 + k * 130}px;gap:22px">'
+                  f'<div class="ib" style="width:90px;height:90px;flex:none;background:rgba(255,92,97,.1);border-color:#FF5C61;color:#FF5C61">{icon(ic, 50, "#FF5C61", 1.6)}</div><div class="h3" style="width:720px;font-size:31px">{t}</div></div>')
+    inner += f'<div class="abs" style="left:1000px;top:660px"><span class="chip chipg" id="s6-pil" style="font-size:28px;padding:16px 28px">{icon("pin", 30, "#04210F", 2)}Recommended: pilot in one region first</span></div>'
+    S.panel("impl", a, b, inner)
+    S.F("#s6-rk", a + 0.1)
+    for k, (*_r, kw) in enumerate(reqs):
+        S.F(f"#s6-q{k}", wt("w11", kw), 0.45, 0, -30); S.sfx(wt("w11", kw), "click-soft.mp3", 0.22)
+    S.F("#s6-lk", wt("w12", "limitations"))
+    for k, (*_r, kw) in enumerate(lims):
+        S.F(f"#s6-m{k}", wt("w12", kw), 0.45, 0, 30); S.sfx(wt("w12", kw), "click-soft.mp3", 0.22)
+    S.P("#s6-pil", wt("w12", "pilot"), 0.7); S.sfx(wt("w12", "pilot"), "pop.mp3", 0.3)
+
+
+GAPS = [("g3", "Digital work assignment", "Risk-based inspection prioritisation",
+         [("DATA", "db", "Consistent historical LHA records; governed risk indicators", ("consistent", 0)),
+          ("PEOPLE", "users", "Supervisors review scores — not follow them blindly", ("supervisors", 0)),
+          ("SKILLS", "grad", "Basic data literacy to interpret risk scores", ("literacy", 0)),
+          ("WORKFLOW", "sync", "List-based → priority-based assignment", ("assignment", 1))],
+         ["Supervisors", "Management"], ("benefiting", 0)),
+        ("g4", "Route planning &amp; navigation", "Automated multi-site route optimisation",
+         [("DATA", "db", "Accurate parcel locations, road access, crew availability", ("accurate", 0)),
+          ("PEOPLE", "users", "Coordinators &amp; crews agree how routes are adjusted on site", ("coordinators", 0)),
+          ("SKILLS", "grad", "Read, adjust and override suggested routes", ("learn", 0)),
+          ("WORKFLOW", "sync", "Individual planning → coordinated planning across crews", ("field", 0))],
+         ["Field crews", "Coordinators"], ("benefit", 0)),
+        ("g5", "Digital checklist &amp; QAQC", "Automated validation &amp; exception alerts",
+         [("DATA", "db", "Validation rules integrated with checklist &amp; GIS boundaries", ("validation", 1)),
+          ("PEOPLE", "users", "QAQC reviewers remain the final decision-makers", ("qaqc", 1)),
+          ("SKILLS", "grad", "Crews trained to respond to validation messages", ("training", 0)),
+          ("WORKFLOW", "sync", "Errors fixed on site, before review", ("errors", 0))],
+         ["Field crews", "QAQC reviewers", "Supervisors"], ("benefiting", 0))]
 
 
 def s7(S):
-    S.chapter("G", "Gap Analysis", "Current state  →  gap  →  future state", bend("ga1") + 0.2)
-    # ---- pillars
-    a, b = bt("ga2") - 0.1, bt("ga3") - 0.1
-    pills = [("db", "DATA", "data"), ("users", "PEOPLE", "people"), ("grad", "SKILLS", "skills")]
-    inner = '<div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="kick" id="s7-pk">Three dimensions</div></div>'
-    for k, (ic, t, kw) in enumerate(pills):
-        x = 260 + k * 480
-        inner += (f'<div class="card cardg ctr col" id="s7-p{k}" style="left:{x}px;top:300px;width:420px;height:500px">'
-                  f'{icon(ic, 140, "#2BD46A", 1.3)}<div class="h1" style="margin-top:30px">{t}</div></div>')
-    S.panel("pill", a, b, inner)
-    S.F("#s7-pk", a + 0.1)
-    for k, (*_r, kw) in enumerate(pills):
-        S.FT(f"#s7-p{k}", wt("ga2", kw), {"opacity": 0, "y": 120}, {"opacity": 1, "y": 0}, 0.6, "back.out(1.6)")
-        S.sfx(wt("ga2", kw), "impact-bass-1.mp3" if k == 2 else "pop.mp3", 0.2 if k < 2 else 0.25)
+    S.chapter("G", "Gap Analysis", "Current LMU-MoWA  →  proposed LMU-MoWA 2.0", bt("g1") + 2.4)
+    # ---- dimensions
+    a, b = bt("g1") + 2.4, bt("g2") - 0.1
+    dims = [("db", "DATA", "data"), ("users", "PEOPLE", "people"), ("grad", "SKILLS", "skills"), ("sync", "+ WORKFLOW", "workflow")]
+    inner = ('<div class="abs ctr" style="left:0;top:230px;width:1920px;gap:40px">'
+             '<div class="card cardg ctr" id="s7-d1" style="position:relative;width:560px;height:130px"><div class="h3">Current LMU-MoWA</div></div>'
+             '<div class="h1 a" id="s7-d2" style="color:#FFB547">→</div>'
+             '<div class="card carda ctr" id="s7-d3" style="position:relative;width:560px;height:130px;border-style:dashed"><div class="h3">Proposed LMU-MoWA 2.0</div></div></div>')
+    for k, (ic, t, kw) in enumerate(dims):
+        x = 170 + k * 410
+        last = k == 3
+        inner += (f'<div class="card {"" if last else "cardg"} ctr col" id="s7-dm{k}" style="left:{x}px;top:470px;width:370px;height:300px">'
+                  f'{icon(ic, 96, "#5CC8F0" if last else "#2BD46A", 1.4)}<div class="h2" style="margin-top:20px;font-size:44px">{t}</div>'
+                  f'<div class="sm">{"effect on" if last else "guideline dimension"}</div></div>')
+    S.panel("dims", a, b, inner)
+    S.F("#s7-d1", a + 0.1); S.F("#s7-d2", a + 0.3, 0.4, 0, -20); S.F("#s7-d3", a + 0.5)
+    for k, (*_r, kw) in enumerate(dims):
+        S.P(f"#s7-dm{k}", max(a + 0.3, wt("g1", kw)), 0.7); S.sfx(max(a + 0.3, wt("g1", kw)), "pop.mp3", 0.22)
 
-    # ---- current state recognised
-    a, b = bt("ga3") - 0.1, bt("ga4") - 0.1
-    cur = [("Digital workflows: assignment → dashboard", "workflows"), ("GIS-based data management", "gis"), ("Reporting partly automated (templates)", "reporting")]
-    inner = '<div class="abs" style="left:150px;top:200px"><div class="kick" id="s7-ck">Current state · recognised</div><div class="h1" id="s7-ct" style="margin-top:14px">Already in place</div></div>'
-    for k, (t, kw) in enumerate(cur):
-        inner += (f'<div class="row" id="s7-c{k}" style="position:absolute;left:150px;top:{420 + k * 130}px;gap:26px">'
-                  f'<span class="ib" style="width:84px;height:84px;flex:none">{icon("check", 50, "#2BD46A", 2.4)}</span><span class="h3">{t}</span></div>')
-    S.panel("cur", a, b, inner)
-    S.F("#s7-ck", a + 0.1); S.F("#s7-ct", wt("ga3", "current"))
-    for k, (_, kw) in enumerate(cur):
-        S.F(f"#s7-c{k}", wt("ga3", kw), 0.5, 0, -30); S.sfx(wt("ga3", kw), "click-soft.mp3", 0.25)
+    # ---- comparison table + caution note (g2)
+    a, b = bt("g2") - 0.1, bt("g3") - 0.1
+    inner = ('<div class="abs row" style="left:220px;top:190px;width:1480px"><div class="kick" id="s7-th1" style="width:690px">Current state (existing)</div>'
+             '<div class="kick a" id="s7-th2" style="width:690px;margin-left:100px;color:#FFB547">Proposed future state (LMU-MoWA 2.0)</div></div>')
+    for k, (bid, cur, fut, *_r) in enumerate(GAPS):
+        y = 250 + k * 150
+        inner += (f'<div class="abs row" id="s7-tr{k}" style="left:220px;top:{y}px;width:1480px">'
+                  f'<div class="card cardg" style="position:relative;width:690px;height:120px;padding:0 30px;display:flex;align-items:center;font:700 30px Inter">{cur}</div>'
+                  f'<div class="ctr" style="width:100px;font:800 40px Montserrat;color:#FFB547">→</div>'
+                  f'<div class="card carda" style="position:relative;width:690px;height:120px;padding:0 30px;display:flex;align-items:center;font:700 30px Inter;border-style:dashed">{fut}</div></div>')
+    inner += (f'<div class="abs ctr" id="s7-nt" style="left:220px;top:730px;width:1480px;height:110px;border-radius:20px;border:2px dashed #FFB547;background:rgba(255,181,71,.08)">'
+              f'<div class="row" style="gap:18px">{icon("alert", 44, "#FFB547", 1.7)}<span style="font:700 28px Inter;color:#FFD08A">Improvement opportunities — not confirmed weaknesses. Require further assessment with LMU-PSD.</span></div></div>')
+    S.panel("table", a, b, inner)
+    S.F("#s7-th1", a + 0.1); S.F("#s7-th2", a + 0.2)
+    for k in range(3):
+        S.F(f"#s7-tr{k}", a + 0.3 + k * 0.35, 0.5, 0, -30); S.sfx(a + 0.3 + k * 0.35, "click-soft.mp3", 0.2)
+    S.P("#s7-nt", wt("g2", "improvement"), 0.85); S.sfx(wt("g2", "improvement"), "notification.mp3", 0.15)
 
-    # ---- gap matrix builds row by row
-    a, b = bt("ga4") - 0.1, bt("ga11") - 0.1
-    rows = [("DATA", "Quality protected mainly by review after submission; data moves between two GIS environments",
-             "Integrated, standardised data with automated validation at capture",
-             "Trust in data → data standards, validation rules, clear ownership", "ga4", "ga5"),
-            ("PEOPLE", "Field crews, office users and QA reviewers each do their part",
-             "Reviewers focus on judgement; managers act on dashboard exceptions",
-             "Change management → updated SOPs, clear 'why' for every role", "ga6", "ga7"),
-            ("SKILLS", "Staff trained to use MoWA for their own tasks",
-             "Continuous upskilling: GIS literacy, data quality, dashboards, cyber hygiene",
-             "Not a one-time course → learning path, digital champions, refreshers", "ga8", "ga9")]
-    inner = ('<div class="abs row" style="left:96px;top:170px;width:1728px;gap:0">'
-             '<div style="width:200px"></div><div class="kick" id="s7-mh1" style="width:510px;color:#FFB547">Current state</div>'
-             '<div class="kick" id="s7-mh2" style="width:510px">Future state (proposed)</div><div class="kick" id="s7-mh3" style="width:508px;color:#FF8A8E">Gap · how to close it</div></div>')
-    for k, (dim, cur_, fut, gap, b1, b2) in enumerate(rows):
-        y = 230 + k * 205
-        inner += (f'<div class="abs ctr" id="s7-md{k}" style="left:96px;top:{y}px;width:180px;height:185px;border-radius:18px;background:#2BD46A;color:#04210F;font:800 30px Montserrat">{dim}</div>'
-                  f'<div class="card carda" id="s7-mc{k}" style="left:296px;top:{y}px;width:490px;height:185px;padding:22px;font:500 23px/1.35 Inter">{cur_}</div>'
-                  f'<div class="card cardg" id="s7-mf{k}" style="left:806px;top:{y}px;width:490px;height:185px;padding:22px;font:500 23px/1.35 Inter">{fut}</div>'
-                  f'<div class="card cardr" id="s7-mg{k}" style="left:1316px;top:{y}px;width:508px;height:185px;padding:22px;font:700 23px/1.35 Inter">{gap}</div>')
-    S.panel("matrix", a, b, inner)
-    S.F("#s7-mh1", a + 0.2); S.F("#s7-mh2", a + 0.35); S.F("#s7-mh3", a + 0.5)
-    for k, (dim, _c, _f, _g, b1, b2) in enumerate(rows):
-        S.P(f"#s7-md{k}", bt(b1), 0.7); S.sfx(bt(b1), "whoosh-short.mp3", 0.2)
-        kw_cur = {"ga4": "today", "ga6": "today", "ga8": "today"}[b1]
-        kw_fut = {"ga4": "future", "ga6": "future", "ga8": "future"}[b1]
-        S.F(f"#s7-mc{k}", wt(b1, kw_cur), 0.5, 0, -30)
-        S.F(f"#s7-mf{k}", wt(b1, kw_fut), 0.5, 0, -30)
-        S.F(f"#s7-mg{k}", bt(b2), 0.5, 0, -30); S.sfx(bt(b2), "pop.mp3", 0.25)
-    # ga10 summary: pulse gap column
-    S.TO("#s7-mg0", wt("ga10", "connected"), {"boxShadow": "0 0 0 8px rgba(255,92,97,.25)"}, 0.3)
-    S.TO("#s7-mg1", wt("ga10", "prepared"), {"boxShadow": "0 0 0 8px rgba(255,92,97,.25)"}, 0.3)
-    S.TO("#s7-mg2", wt("ga10", "continuously"), {"boxShadow": "0 0 0 8px rgba(255,92,97,.25)"}, 0.3)
+    # ---- one panel per gap (g3, g4, g5)
+    for gi, (bid, cur, fut, cells, who, (bkw, bn)) in enumerate(GAPS):
+        nb = GAPS[gi + 1][0] if gi < 2 else "g6"
+        a, b = bt(bid) - 0.1, bt(nb) - 0.1
+        p = f"s7-g{gi}"
+        inner = (f'<div class="abs row" style="left:96px;top:175px;gap:20px"><div class="kick" id="{p}k">Gap {gi + 1} of 3</div></div>'
+                 f'<div class="abs row" id="{p}h" style="left:96px;top:215px;gap:22px">'
+                 f'<span class="chip chipg" style="font-size:26px;padding:14px 24px">{cur}</span><span style="font:800 40px Montserrat;color:#FFB547">→</span>'
+                 f'<span class="chip chipa" style="font-size:26px;padding:14px 24px">{fut}</span></div>')
+        for ci, (dim, ic, txt, _) in enumerate(cells):
+            x, y = 96 + (ci % 2) * 870, 330 + (ci // 2) * 230
+            wf = dim == "WORKFLOW"
+            inner += (f'<div class="card {"" if wf else "cardg"}" id="{p}c{ci}" style="left:{x}px;top:{y}px;width:840px;height:205px;padding:26px 30px">'
+                      f'<div class="row" style="gap:16px">{icon(ic, 40, "#5CC8F0" if wf else "#2BD46A", 1.6)}<span class="kick" style="{"color:#5CC8F0" if wf else ""}">{dim}</span></div>'
+                      f'<div style="font:600 30px/1.3 Inter;margin-top:16px">{txt}</div></div>')
+        chips = "".join(f'<span class="chip" style="font-size:22px">{icon("user", 26, "#2BD46A", 1.8)}{w}</span>' for w in who)
+        inner += f'<div class="abs row" id="{p}w" style="left:96px;top:806px;gap:14px"><span class="kick" style="margin-right:8px">Who benefits</span>{chips}</div>'
+        S.panel(f"gap{gi}", a, b, inner)
+        S.F(f"#{p}k", a + 0.1); S.F(f"#{p}h", wt(bid, "from"), 0.5, 0, -30); S.sfx(wt(bid, "from"), "whoosh-short.mp3", 0.2)
+        for ci, (_, _, _, (kw, n)) in enumerate(cells):
+            S.F(f"#{p}c{ci}", wt(bid, kw, n), 0.5, 24); S.sfx(wt(bid, kw, n), "pop.mp3", 0.2)
+        S.F(f"#{p}w", wt(bid, bkw, bn), 0.5, 20)
 
-    # ---- effectiveness + beneficiaries
+    # ---- resources & risks (g6)
+    a, b = bt("g6") - 0.1, bt("ga11") - 0.1
+    res = [("gear", "Development effort", "development"), ("db", "Data clean-up", "clean"), ("doc", "Updated operating procedures", "updated"), ("grad", "Training time", "training")]
+    rsk = [("target", "Poor data quality", "poor"), ("frown", "Low user acceptance", "low"), ("alert", "Too many false alerts", "false"), ("clock", "Extra workload during transition", "extra")]
+    inner = ('<div class="abs" style="left:96px;top:180px"><div class="kick" id="s7-rk">Resources that may be required</div></div>'
+             '<div class="abs" style="left:1000px;top:180px"><div class="kick r" id="s7-xk" style="color:#FF8A8E">Implementation risks to consider</div></div>')
+    for k, (ic, t, kw) in enumerate(res):
+        inner += (f'<div class="row" id="s7-r{k}" style="position:absolute;left:96px;top:{250 + k * 140}px;gap:22px">'
+                  f'<div class="ib" style="width:96px;height:96px;flex:none">{icon(ic, 52, "#2BD46A", 1.6)}</div><div class="h3">{t}</div></div>')
+    for k, (ic, t, kw) in enumerate(rsk):
+        inner += (f'<div class="row" id="s7-x{k}" style="position:absolute;left:1000px;top:{250 + k * 140}px;gap:22px">'
+                  f'<div class="ib" style="width:96px;height:96px;flex:none;background:rgba(255,92,97,.1);border-color:#FF5C61;color:#FF5C61">{icon(ic, 52, "#FF5C61", 1.6)}</div><div class="h3">{t}</div></div>')
+    S.panel("rr", a, b, inner)
+    S.F("#s7-rk", a + 0.1)
+    for k, (*_r, kw) in enumerate(res):
+        S.F(f"#s7-r{k}", wt("g6", kw), 0.45, 0, -30); S.sfx(wt("g6", kw), "click-soft.mp3", 0.22)
+    S.F("#s7-xk", wt("g6", "risks"))
+    for k, (*_r, kw) in enumerate(rsk):
+        S.F(f"#s7-x{k}", wt("g6", kw), 0.45, 0, 30); S.sfx(wt("g6", kw), "click-soft.mp3", 0.22)
+
+    # ---- effectiveness + beneficiaries (ga11)
     a, b = bt("ga11") - 0.1, bt("q3a") - 0.3
     who = [("users", "Field crews", "field"), ("user", "Supervisors", "supervisors"), ("shield", "QA reviewers", "quality"), ("dash", "Management", "management")]
     inner = ('<div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="h2" id="s7-et">Does LMU-MoWA facilitate work effectiveness?</div>'
@@ -1339,18 +1428,20 @@ def s9(S):
         S.P(f"#s9-n{k}", wt("cc3", kw), 0.7); S.sfx(wt("cc3", kw), "pop.mp3", 0.22)
     # ---- cc3b three recommendations
     a, b = bt("cc3b") - 0.1, bt("cc4") - 0.1
-    recs = [("check", "Automate validation at the point of capture", "automate"),
-            ("link", "Strengthen Esri ⇄ GIS core integration", "strengthen"),
-            ("grad", "Invest continuously in people &amp; digital skills", "invest")]
-    inner = '<div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="kick" id="s9-ck">Key recommendations</div></div>'
+    recs = [("target", "Risk-based inspection prioritisation", "risk"),
+            ("route", "Automated multi-site route optimisation", "multi"),
+            ("check", "Automated data validation &amp; exception alerts", "validation")]
+    inner = ('<div class="abs ctr col" style="left:0;top:170px;width:1920px"><div class="kick a" id="s9-ck" style="color:#FFB547">Proposed LMU-MoWA 2.0 · three enhancements</div></div>'
+             f'<div class="abs ctr" style="left:0;top:790px;width:1920px"><span class="chip" id="s9-cp">{icon("grad", 28)}supported by people &amp; digital skills</span></div>')
     for k, (ic, t, kw) in enumerate(recs):
         x = 170 + k * 545
-        inner += (f'<div class="card cardg" id="s9-c{k}" style="left:{x}px;top:300px;width:500px;height:450px;padding:40px">'
-                  f'<div style="font:900 100px/1 Montserrat;color:#2BD46A">{k + 1}</div>{icon(ic, 70, "#2BD46A", 1.6)}<div class="h3" style="margin-top:24px">{t}</div></div>')
+        inner += (f'<div class="card carda" id="s9-c{k}" style="left:{x}px;top:280px;width:500px;height:460px;padding:40px">'
+                  f'<div style="font:900 100px/1 Montserrat;color:#FFB547">{k + 1}</div>{icon(ic, 70, "#FFB547", 1.6)}<div class="h3" style="margin-top:24px">{t}</div></div>')
     S.panel("recs", a, b, inner)
     S.F("#s9-ck", a + 0.1)
     for k, (*_r, kw) in enumerate(recs):
         S.F(f"#s9-c{k}", wt("cc3b", kw), 0.55, 50); S.sfx(wt("cc3b", kw), "pop.mp3", 0.25)
+    S.F("#s9-cp", wt("cc3b", "people"))
     # ---- final statement + presenters + thank you
     a = bt("cc4") - 0.1
     b = S.dur - TAIL["s9"] + 0.3
@@ -1358,17 +1449,17 @@ def s9(S):
              '<div class="h0" id="s9-f1" style="font-size:80px">BETTER DATA,</div><div class="h0 g" id="s9-f2" style="font-size:80px">SMARTER DECISIONS,</div>'
              '<div class="h0" id="s9-f3" style="font-size:80px">MORE EFFICIENT LAND MANAGEMENT.</div></div>'
              '<div class="abs ctr" id="s9-pp" style="left:0;top:640px;width:1920px;gap:26px">')
-    for k in range(4):
+    for k in range(2):
         nm, role = PRESENTERS[f"P{k + 1}"]
-        inner += (f'<div class="card ctr col" id="s9-p{k}" style="position:relative;width:390px;height:170px">'
-                  f'<div class="row" style="gap:14px"><span class="ib" style="width:60px;height:60px;border-radius:50%">{icon("user", 34, "#2BD46A", 1.8)}</span><span class="h3" style="font-size:30px">{nm}</span></div>'
-                  f'<div class="sm" style="margin-top:10px">{role}</div></div>')
+        inner += (f'<div class="card ctr col" id="s9-p{k}" style="position:relative;width:700px;height:180px">'
+                  f'<div class="row" style="gap:16px"><span class="ib" style="width:64px;height:64px;border-radius:50%">{icon("user", 36, "#2BD46A", 1.8)}</span><span class="h3" style="font-size:31px">{nm}</span></div>'
+                  f'<div class="sm" style="margin-top:12px;text-align:center">Presenter {k + 1} · {STUDENT_ID[f"P{k + 1}"]}<br>{role}</div></div>')
     inner += '</div><div class="abs ctr" style="left:0;top:880px;width:1920px"><div class="kick" id="s9-ty" style="font-size:34px">Thank you for watching</div></div>'
     S.panel("final", a, b, inner)
     S.F("#s9-f1", wt("cc4", "better")); S.F("#s9-f2", wt("cc4", "smarter")); S.F("#s9-f3", wt("cc4", "more"))
     S.sfx(wt("cc4", "better"), "impact-bass-1.mp3", 0.3)
-    for k in range(4):
-        S.F(f"#s9-p{k}", wt("cc4", "thank") - 0.6 + k * 0.18, 0.5, 40)
+    for k in range(2):
+        S.F(f"#s9-p{k}", wt("cc4", "thank") - 0.6 + k * 0.2, 0.5, 40)
     S.F("#s9-ty", wt("cc4", "thank"))
     # ---- references
     a, b = S.dur - TAIL["s9"], S.dur
@@ -1458,14 +1549,17 @@ def build_index(all_sfx):
     for bid, b in BT.items():
         audio.append(f'<audio id="vo-{bid}" src="assets/voice/{bid}.mp3" data-start="{b["abs"]:.3f}" data-duration="{b["dur"]:.3f}" data-track-index="10" data-volume="1"></audio>')
     # music: intro sting (original MoWA launch audio) under the hook, then a bed ducked under voice
-    audio.append('<audio id="music-intro" src="assets/music/intro_sting.m4a" data-start="0" data-duration="15" data-track-index="11" data-volume="0.55" data-fade-out="2"></audio>')
+    hosts.insert(0, f'<video id="uitm-intro" class="clip" src="assets/intro/uitm_intro.mp4" data-start="0" data-duration="{INTRO:.3f}" '
+                    'data-track-index="0" playsinline data-has-audio="true" data-volume="0.9" data-fade-out="0.4" '
+                    'style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;z-index:3"></video>')
+    audio.append(f'<audio id="music-intro" src="assets/music/intro_sting.m4a" data-start="{INTRO:.3f}" data-duration="15" data-track-index="11" data-volume="0.55" data-fade-in="0.3" data-fade-out="2"></audio>')
     loud = []  # music-only windows: title, quiz countdowns, end
     s1 = SC[0]
     loud.append((s1["start"] + bend("h3") + 0.2, s1["start"] + bt("i1")))
     for q in ("q1a", "q2a", "q3a"):
         loud.append((BT[q]["abs"] + BT[q]["dur"] + 0.2, BT[q]["abs"] + BT[q]["dur"] + 7.0))
     loud.append((TOTAL - TAIL["s9"] - 1.0, TOTAL))
-    t = 13.0
+    t = INTRO + 13.0
     segs = []
     for (l0, l1) in loud:
         if l0 > t:

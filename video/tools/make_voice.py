@@ -62,7 +62,7 @@ for sid, pres, beats in SCENES:
     for bid, text in beats:
         if beats_only and bid not in beats_only:
             continue
-        samples, sr = kok.create(text, voice=VOICES[pres], speed=speed, lang="en-us" if pres in ("P1", "P2") else "en-gb")
+        samples, sr = kok.create(text, voice=VOICES[pres], speed=speed, lang="en-gb" if VOICES[pres].startswith("b") else "en-us")
         # trim leading/trailing silence to 60 ms
         amp = np.abs(samples)
         idx = np.where(amp > 0.01)[0]

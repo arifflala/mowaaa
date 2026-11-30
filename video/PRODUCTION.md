@@ -1,6 +1,8 @@
 # Digital Transformation in Land Data Collection — production notes
 
 BTM532 Assignment 2 · TNB Land Management (LMU-PSD) · MoWA + SmartView · HINGE · 20:00 · 1920×1080 · 30 fps
+
+> **Revision 2 (current):** UiTM mockup intro at 0:00, LWM → LMU, two presenters (Arif Firdaus bin Moslim 2025537477; Hazrin Ashwad bin Hawari 2025521867), New Model Generation rewritten as **LMU-MoWA 2.0** (existing capabilities vs 3 proposed enhancements) and Gap Analysis aligned to it. See `deliverables/REVISION_REPORT.md` for the audit, scripts and quality check. Sections 4–6 below describe the first cut and are kept for history.
 Built with [HyperFrames](https://hyperframes.heygen.com) (HTML + GSAP rendered to MP4).
 
 **Status: PREVIEW. The final render has not been done yet.** Approve the preview first, then render the final file (see the end of this document).

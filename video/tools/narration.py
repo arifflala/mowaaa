@@ -4,14 +4,12 @@ Every scene is a list of beats. One beat = one TTS file = one visual change.
 Beat ids are used by the compositions to time animations (voice is the clock).
 
 Facts marked [DECK] come from the LMU-PSD MoWA briefing deck supplied by the team
-(internal TNB slides). Everything in scenes 5-6 is a PROPOSAL by the group.
+(internal TNB slides). Everything in scenes 5-6 (LMU-MoWA 2.0) is a PROPOSAL by the group.
 """
 
 VOICES = {
-    "P1": "af_heart",    # Presenter 1 - Introduction + Horizon Scanning
-    "P2": "am_michael",  # Presenter 2 - Internal Audit + Existing systems
-    "P3": "bf_emma",     # Presenter 3 - New Model Generation + Future workflow
-    "P4": "bm_george",   # Presenter 4 - Gap Analysis + Benefits + Conclusion
+    "P1": "am_michael",  # Presenter 1 - Arif Firdaus: Introduction, Horizon Scanning, Internal Audit
+    "P2": "bm_george",   # Presenter 2 - Hazrin Ashwad: New Model Generation, Gap Analysis, Conclusion
 }
 
 SCENES = [
@@ -24,7 +22,7 @@ SCENES = [
         ("i3", "To protect these assets, TNB carries out a Land Health Assessment, or LHA. It is an on-ground inspection that confirms whether anyone is illegally occupying, using, or developing land that belongs to TNB, or land reserved for its infrastructure."),
         ("i4", "Good decisions about land depend on good land data. If the data is late, incomplete, or inaccurate, encroachment can go unnoticed, and enforcement becomes harder."),
         ("i5", "In this video, we study how LMU-PSD moved land data collection from paper to a digital, GIS-based workflow, using two systems: MoWA, the Mobile and Web Application, and SmartView."),
-        ("i6", "We use the HINGE approach: Horizon Scanning, Internal Audit, New Model Generation, and Gap Analysis. Four presenters, four stages. Let's begin."),
+        ("i6", "We use the HINGE approach: Horizon Scanning, Internal Audit, New Model Generation, and Gap Analysis. Two presenters, four stages. Let's begin."),
     ]),
     ("s2", "P1", [
         ("hs1", "Horizon Scanning looks outward. It asks which external forces are pushing an organisation to change the way it works."),
@@ -41,8 +39,8 @@ SCENES = [
         ("q1a", "Let's pause for a quick knowledge check. What is the biggest challenge in traditional land data collection? Take a moment to think."),
         ("q1b", "The answer is B. Slow, manual, paper-based work that weakens data integrity."),
     ]),
-    ("s3", "P2", [
-        ("ia1", "Thank you. I will now present the Internal Audit, which looks inside the organisation. What is the workflow today, who does what, and which tools are used?"),
+    ("s3", "P1", [
+        ("ia1", "Next, the Internal Audit looks inside the organisation. What is the workflow today, who does what, and which tools are used?"),
         ("ia2", "LHA at LMU-PSD can be described in six stages: planning and preparation, site inspection, data collection, data verification, reporting, and data management."),
         ("ia3", "Stage one, planning and preparation. In a desktop study, the team works from a controlled master list for LHA nationwide, checks locations and documents against TNB GIS, and assigns work packages to field crews."),
         ("ia4", "The team also checks GIS layers, cadastral maps, and satellite or drone imagery, then prepares a cost-effective route plan to reach each parcel."),
@@ -54,7 +52,7 @@ SCENES = [
         ("ia10", "In terms of roles, the workflow involves office users who assign and review work, field crews who collect data on site, and reviewers who carry out quality assurance."),
         ("ia11", "The audit shows a clear strength. Since MoWA was introduced, most of these stages are already digital. But it also tells us where to look next: how well the systems connect, how data is checked, and how ready people are to use them."),
     ]),
-    ("s4", "P2", [
+    ("s4", "P1", [
         ("es1", "Let's look at the two digital systems selected for this case study."),
         ("es2", "The first is LMU-MoWA, the Mobile and Web Application. It was developed with Esri technology, and runs on ArcGIS Server, connected to TNB's existing spatial database."),
         ("es3", "The web application is used in the office. Its dashboard gives a visual summary of LHA progress and performance."),
@@ -70,62 +68,55 @@ SCENES = [
         ("q2a", "Time for knowledge check number two. Which digital systems are selected in this TNB case study?"),
         ("q2b", "The answer is C. MoWA, the Mobile and Web Application, and SmartView."),
     ]),
-    ("s5", "P3", [
-        ("nm1", "Thank you. I will now present New Model Generation, where we propose how the current model could be improved. Everything in this section is a proposal by our group. It does not describe features that already exist."),
-        ("nm2", "Our starting point is simple. MoWA has already digitised the workflow. The next step is to make the data smarter, more connected, and easier to trust."),
-        ("nm3", "Proposal one: standardised digital inspection forms. One controlled form library, with clear definitions for every field, so that every region records encroachment in the same way."),
-        ("nm4", "Proposal two: improved data integration. In the current architecture, the Esri environment uses existing shapefile data from the Smallworld GIS core, and sends reports back downstream. We propose a more automated, scheduled integration, so both sides stay aligned with less manual handling."),
-        ("nm5", "Proposal three: stronger GPS coordinate recording. Each observation would store its accuracy reading, and the form would warn the officer when the signal is too weak."),
-        ("nm6", "Proposal four: smarter photo attachment. Each photo would be linked to the parcel and the checklist item it proves, with its location and time preserved."),
-        ("nm7", "Proposal five: automated data validation. Before a record is submitted, rules would check for missing fields, missing photos, or a location outside the parcel boundary. Simple errors are caught in the field, not weeks later in review."),
-        ("nm8", "And proposal six: centralised data management, with one governed data environment, clear data ownership, and a single version of every parcel record."),
-        ("nm9", "We chose these six proposals because each one responds to a question raised in the internal audit: how well the systems connect, how data is checked, and how ready people are to use them."),
+    ("s5", "P2", [
+        ("n1", "Thank you, Arif. I am Hazrin, and I will present New Model Generation: what LMU-MoWA could do next. We call this proposed model LMU-MoWA 2.0."),
+        ("n2", "First, what already exists. According to LMU-PSD's briefing, LMU-MoWA already supports digital forms and checklists, GPS and geo-tagged data, integration with TNB's GIS database, offline data collection, automatic reports, work package assignment with QAQC, dashboards, and route planning with navigation."),
+        ("n3", "These are existing capabilities, not new ideas. So each of our three proposals builds on one existing function, and asks how it could become smarter."),
+        ("n4", "Enhancement one: risk-based inspection prioritisation. Today, work packages are assigned digitally. It is proposed that each parcel also receives a risk score, based on historical inspection records, its location, and other available risk indicators."),
+        ("n5", "Higher-risk parcels would be inspected first. This could help supervisors place limited field crews where problems are most likely."),
+        ("n6", "Enhancement two: automated multi-site route optimisation. The current system already helps field crews decide the order of sites, based on distance and time. That is basic route planning."),
+        ("n7", "The proposed optimiser would plan across many sites and several crews at once, considering travel distance, inspection priority, and available field resources. It answers a bigger question: which crew visits which site, and when."),
+        ("n8", "Enhancement three: automated data validation and alerts. LMU-MoWA already has digital checklists and a QAQC review. It is proposed that records are checked automatically before submission."),
+        ("n9", "The app could flag missing information, a location outside the parcel boundary, incomplete photo evidence, and exceptional cases that need further review."),
+        ("n10", "This would support the existing QAQC process, not replace it. Reviewers would still verify every finding and make the final decision. Automation simply helps them focus on the cases that matter."),
     ]),
-    ("s6", "P3", [
-        ("fw1", "Let's see how these proposals fit together in a future workflow."),
-        ("fw2", "It starts with the field officer, who receives a work package that is already linked to the right parcel, map, and form."),
-        ("fw3", "Next comes mobile data collection. The officer completes the standardised form on a tablet, online or offline."),
-        ("fw4", "Then GPS and GIS information is added automatically: coordinates with their accuracy, the parcel boundary, and geo-tagged photos."),
-        ("fw5", "The record is synchronised into a centralised data environment, where field data and GIS data meet in one place."),
-        ("fw6", "Automated data validation runs immediately. Incomplete or inconsistent records are flagged, and returned to the officer with a clear reason."),
-        ("fw7", "Records that pass move to verification, where a reviewer focuses on judgement, such as whether an encroachment is real, rather than on checking empty fields."),
-        ("fw8", "Verified results feed automated reporting, using standard templates, so reports no longer need to be compiled by hand."),
-        ("fw9", "Finally, everything flows into a management dashboard, where managers can see progress, hotspots, and exceptions across the country."),
-        ("fw10", "What benefits do we expect? We present these as targets, not results."),
-        ("fw11", "First, improved efficiency, because fewer records bounce back from review. Second, better data accuracy, because errors are prevented at the point of capture."),
-        ("fw12", "Third, reduced repetitive work, because data is entered once, and reused across forms, reports, and the GIS core."),
-        ("fw13", "Fourth, improved monitoring, because managers can see exceptions as they happen. And fifth, better management decisions, because decisions are based on complete, consistent, and verified data."),
-        ("fw14", "To measure success, we suggest three key performance indicators: the percentage of records that pass validation the first time, the average time from site visit to approved report, and the number of manual corrections per hundred records."),
-        ("fw15", "Each target should be set only after LMU measures a baseline from current MoWA records, so that any improvement is proven, not assumed."),
-        ("fw16", "We also recommend a phased rollout: a pilot in one region, a review of the results together with field crews, and only then a wider deployment."),
+    ("s6", "P2", [
+        ("w1", "Here is how LMU-MoWA 2.0 could work, step by step."),
+        ("w2", "One: historical records and risk indicators produce a risk score for each parcel."),
+        ("w3", "Two: the supervisor reviews the priorities, and assigns work packages, as today."),
+        ("w4", "Three: the optimiser plans routes across crews, with high-risk parcels first."),
+        ("w5", "Four: crews collect data with the existing checklist, GPS, and photos, online or offline."),
+        ("w6", "Five: automated validation checks each record. Problems return to the officer, and exceptions raise an alert."),
+        ("w7", "Six: QAQC reviewers verify the results, as they do today."),
+        ("w8", "Seven: reports are generated automatically, and the dashboard shows progress and alerts."),
+        ("w9", "And eight: new results feed back into the risk model, so priorities could improve over time."),
+        ("w10", "The expected benefits, which have not been tested, are: better use of field crew time, more consistent route planning, fewer incomplete records reaching QAQC, and a faster response to exceptional cases."),
+        ("w11", "Implementation would require reliable historical data, agreed risk indicators, validation rules defined together with QAQC reviewers, and support from the system's technical partners."),
+        ("w12", "There are limitations too. A risk score is only as good as its data. Optimised routes depend on accurate site and road information. And alerts must be tuned, so that staff are not overwhelmed by false alarms. A pilot in one region is recommended first."),
     ]),
-    ("s7", "P4", [
-        ("ga1", "Thank you. I will now present the Gap Analysis. A gap analysis compares where we are today, the current state, with where we want to be, the future state."),
-        ("ga2", "We focus on three dimensions: data, people, and skills."),
-        ("ga3", "First, it is fair to recognise the current state. LMU-PSD already has digital workflows, from work assignment to dashboarding. Data management is GIS-based, and reporting is partly automated with standard templates."),
-        ("ga4", "Let's start with data. Today, quality is protected mainly by review after submission, and data moves between two GIS environments. In the future state, we want better data integration, standardised digital information, and automated validation at the point of capture."),
-        ("ga5", "The gap is about trust in the data. To close it, LMU needs agreed data standards, validation rules, and clear ownership for each parcel record."),
-        ("ga6", "Next, people. Today, field crews, office users, and quality reviewers each play their part in the workflow. In the future, their roles shift. Reviewers spend more time on judgement, and managers act on the exceptions shown in the dashboard."),
-        ("ga7", "The gap here is change management. Standard operating procedures must be updated, and each role must understand why the new model helps them, not only which buttons to press."),
-        ("ga8", "Finally, skills. Today, staff are trained to use MoWA for their own tasks. The future state needs continuous digital upskilling: GIS literacy, data quality awareness, basic dashboard analysis, and cybersecurity hygiene."),
-        ("ga9", "The gap is that digital skills cannot be a one-time course. We recommend a structured learning path, digital champions in each team, and short refresher sessions whenever the system changes."),
-        ("ga10", "To summarise: the technology foundation is strong. The remaining gap is about connected data, prepared people, and continuously growing skills."),
+    ("s7", "P2", [
+        ("g1", "Next, the Gap Analysis. It compares the current LMU-MoWA with the proposed LMU-MoWA 2.0, using the three dimensions in the guideline, data, people, and skills, plus the effect on workflow."),
+        ("g2", "One note first. Our sources do not confirm specific weaknesses in the current system. So these gaps are improvement opportunities, which would need further assessment with LMU-PSD."),
+        ("g3", "Gap one: from digital work assignment to risk-based prioritisation. It needs consistent historical records and governed risk indicators. Supervisors must review the scores, not follow them blindly, and need basic data literacy. Assignment would become priority-based, benefiting supervisors and management."),
+        ("g4", "Gap two: from route planning to multi-site optimisation. It needs accurate parcel locations, road access, and crew availability data. Coordinators and crews must agree how routes are adjusted on the ground, and learn to read and override suggestions. Field crews and coordinators would benefit."),
+        ("g5", "Gap three: from digital checklists and QAQC to automated validation and alerts. Validation rules must be integrated with the checklist and GIS boundaries. QAQC reviewers remain the final decision-makers, and crews need training to respond to validation messages. Errors could be fixed on site, benefiting crews, reviewers, and supervisors."),
+        ("g6", "Closing these gaps may require development effort, data clean-up, updated operating procedures, and training time. Key risks include poor data quality, low user acceptance, too many false alerts, and extra workload during the transition."),
         ("ga11", "So, does LMU-MoWA facilitate work effectiveness? Based on the organisation's reported results, yes. And those who benefit include field crews, supervisors, quality reviewers, and management."),
         ("q3a", "Here is our final knowledge check. What are the three key dimensions of the gap analysis in this presentation?"),
         ("q3b", "The answer is A. Data, people, and skills."),
     ]),
-    ("s8", "P4", [
+    ("s8", "P2", [
         ("bc1", "Let's bring the benefits and challenges together."),
         ("bc2", "The benefits are operational efficiency, better data quality, improved productivity, and better decision-making."),
         ("bc3", "But digital transformation also brings challenges. Implementation costs must be justified. Internet connectivity is limited at some remote sites. Cybersecurity is critical, because land and asset locations are sensitive information. Employees need ongoing training. And system integration between platforms must be carefully managed."),
         ("bc3b", "For each challenge, we propose a response: a phased budget tied to the pilot, offline-first forms for weak coverage, role-based access and encryption for sensitive data, a structured training plan, and an integration roadmap agreed with the GIS core team."),
         ("bc4", "These challenges are manageable, but only if they are planned for from the beginning."),
     ]),
-    ("s9", "P4", [
+    ("s9", "P2", [
         ("cc1", "To conclude. Land is one of TNB's most valuable assets, and land data is what protects it."),
         ("cc2", "Using the HINGE approach, we scanned the horizon, audited the current workflow, generated a new model, and analysed the gaps in data, people, and skills."),
         ("cc3", "LMU-MoWA shows that digital transformation is already delivering results. The next step is to make that data more connected, more validated, and more useful for decisions."),
-        ("cc3b", "Our three key recommendations are: automate validation at the point of capture, strengthen integration between the Esri environment and the GIS core, and invest continuously in people and digital skills."),
+        ("cc3b", "Our proposed LMU-MoWA 2.0 adds three enhancements: risk-based inspection prioritisation, automated multi-site route optimisation, and automated data validation with exception alerts, supported by continuous investment in people and digital skills."),
         ("cc4", "Better data. Smarter decisions. More efficient land management. Thank you for watching."),
     ]),
 ]

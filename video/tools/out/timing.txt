@@ -1,10 +1,10 @@
-GAP=0.282s  TOTAL=1200.0s
-s1  00:00.00  dur 114.9s  Introduction
-s2  01:54.93  dur 166.9s  Horizon Scanning
-s3  04:41.80  dur 151.1s  Internal Audit · Current Workflow
-s4  07:12.85  dur 185.3s  Internal Audit · Existing Digital Systems
-s5  10:18.15  dur 119.2s  New Model Generation
-s6  12:17.36  dur 137.8s  New Model · Proposed Future Workflow
-s7  14:35.20  dur 175.5s  Gap Analysis
-s8  17:30.67  dur 64.4s  Benefits & Challenges
-s9  18:35.09  dur 84.9s  Conclusion
+GAP=0.224s  TOTAL=1200.0s
+s1  00:07.40  dur 122.5s  Introduction
+s2  02:09.94  dur 178.7s  Horizon Scanning
+s3  05:08.65  dur 146.6s  Internal Audit · Current Workflow
+s4  07:35.24  dur 182.7s  Internal Audit · Existing Digital Systems
+s5  10:37.98  dur 149.7s  New Model Generation · LMU-MoWA 2.0
+s6  13:07.72  dur 104.9s  New Model · LMU-MoWA 2.0 Workflow
+s7  14:52.61  dur 154.6s  Gap Analysis
+s8  17:27.19  dur 63.6s  Benefits & Challenges
+s9  18:30.77  dur 89.2s  Conclusion
