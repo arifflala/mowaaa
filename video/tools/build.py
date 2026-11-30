@@ -403,7 +403,7 @@ def s1(S):
     # ---- HOOK: 4.9 hours -> 0.84 hours over real footage
     t_end_hook = bend("h3") + 0.4
     S.video("hook_earth", 0, 5.0, "full", kb=True)
-    S.video("hook_sat", 5.0, t_end_hook + 2.5, "full", kb=True)
+    S.video("hook_sat", 5.0, t_end_hook + 0.3, "full", kb=True)
     inner = (
         '<div class="abs" style="left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,rgba(3,11,24,.88),rgba(3,11,24,.35) 70%,rgba(3,11,24,.2))"></div>'
         '<div class="abs" style="left:140px;top:190px">'
